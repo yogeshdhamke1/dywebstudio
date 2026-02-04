@@ -1,0 +1,81 @@
+Prompt:
+
+Act as a senior UI/UX designer, SEO expert, and web agency founder.
+
+Create a minimal, modern, mobile-first website for a web design agency named “Dy Web Studio” using:
+
+HTML5
+
+Bootstrap 5.3
+
+CSS (with CSS variables for colors)
+
+JavaScript + jQuery
+
+Design requirements:
+
+Minimal, clean, premium agency look
+
+Use CSS variables for all colors
+
+Use free stock images only (Unsplash / Pexels style placeholders)
+
+Navbar must have glassmorphism blur effect
+
+Smooth scroll & subtle animations
+
+SEO-friendly HTML structure
+
+Fully responsive (mobile-first)
+
+Pages & sections to include:
+
+Homepage
+
+Glass blur sticky navbar
+
+Hero section with strong headline + CTA
+
+Services section
+
+Why Choose Us (bullet points)
+
+Portfolio showcase
+
+Pricing section
+
+Testimonials
+
+Blog preview section
+
+Google Ads placeholder section (blog only)
+
+Final CTA
+
+SEO-optimized footer
+
+Business goals:
+
+Target global + small businesses
+
+Generate leads via contact form & WhatsApp
+
+Convert visitors into paying clients
+
+Deliver:
+
+Homepage HTML structure
+
+SEO-ready meta tags
+
+Content copy (headlines + text)
+
+Pricing strategy
+
+Blog topic plan
+
+Website wireframe explanation
+
+Clean, production-ready code
+
+Output should be professional, scalable, and agency-grade.
