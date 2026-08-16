@@ -1,0 +1,8 @@
+# robots.txt — Magnolia Boutique Studio
+# https://www.magnoliaboutiquestudio.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://www.magnoliaboutiquestudio.com/sitemap.xml
