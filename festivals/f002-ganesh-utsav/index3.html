@@ -1,0 +1,2630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- =========================================================
+       GANESH UTSAV — SINGLE FILE WEBSITE
+       Save this file as: index.html
+       ========================================================= -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Ganesh Utsav | गणपती बाप्पा मोरया</title>
+
+  <meta
+    name="description"
+    content="Celebrate Ganesh Chaturthi with devotion, culture, aarti, festive moments and the spirit of Ganpati Bappa Morya."
+  >
+
+  <meta
+    name="keywords"
+    content="Ganesh Chaturthi, Ganpati, Ganesh Utsav, Ganpati Bappa Morya, Ganesh Festival, Aarti, Modak, Maharashtra"
+  >
+
+  <meta name="author" content="Ganesh Utsav">
+
+  <meta name="theme-color" content="#e94b19">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Ganesh Utsav | गणपती बाप्पा मोरया">
+  <meta
+    property="og:description"
+    content="A bold digital celebration of Ganesh Chaturthi."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:image"
+        content="https://images.unsplash.com/photo-1606293926075-69a00dbfde81?auto=format&fit=crop&w=1600&q=85">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ganesh Utsav">
+  <meta
+    name="twitter:description"
+    content="Ganpati Bappa Morya — celebrate devotion, culture and togetherness."
+  >
+
+  <!-- Canonical -->
+  <link rel="canonical" href="./">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800;900&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap 5.3.8 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  >
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  >
+
+  <!-- =========================================================
+       CUSTOM CSS
+       ========================================================= -->
+  <style>
+
+    :root {
+      --saffron: #f05a20;
+      --saffron-dark: #bd3511;
+      --vermilion: #e53918;
+      --maroon: #54151a;
+      --deep: #190b0b;
+      --cream: #fff7e7;
+      --cream-2: #ffedd0;
+      --gold: #f8bd45;
+      --gold-light: #ffe2a1;
+      --green: #177245;
+      --white: #ffffff;
+
+      --shadow-soft:
+        0 20px 60px rgba(64, 17, 7, .12);
+
+      --shadow-card:
+        0 16px 45px rgba(80, 24, 5, .14);
+
+      --radius-xl: 34px;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+
+      --font-heading: "Playfair Display", serif;
+      --font-body: "DM Sans", sans-serif;
+      --font-devanagari: "Tiro Devanagari Hindi", serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--deep);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+    }
+
+    body.reduced-motion * {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+
+    ::selection {
+      color: #fff;
+      background: var(--saffron);
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    /* Accessibility */
+    .skip-link {
+      position: fixed;
+      left: 12px;
+      top: -100px;
+      z-index: 9999;
+      padding: 12px 18px;
+      color: #fff;
+      background: var(--deep);
+      border-radius: 10px;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    :focus-visible {
+      outline: 4px solid rgba(248, 189, 69, .9);
+      outline-offset: 4px;
+    }
+
+    /* =========================================================
+       NAVBAR
+       ========================================================= */
+
+    .site-nav {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      padding: 22px 0;
+    }
+
+    .navbar-brand {
+      color: #fff !important;
+      font-weight: 800;
+      letter-spacing: -.03em;
+      font-size: 1.35rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-symbol {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px 14px 14px 4px;
+      background: var(--gold);
+      color: var(--maroon);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-devanagari);
+      font-size: 1.35rem;
+      box-shadow: 0 7px 25px rgba(0,0,0,.15);
+    }
+
+    .navbar-nav .nav-link {
+      color: rgba(255,255,255,.82);
+      font-weight: 600;
+      font-size: .9rem;
+      padding: 10px 14px !important;
+      border-radius: 999px;
+      transition: .25s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: #fff;
+      background: rgba(255,255,255,.12);
+    }
+
+    .nav-pill {
+      color: var(--maroon) !important;
+      background: var(--gold);
+      padding: 11px 18px !important;
+    }
+
+    .nav-pill:hover {
+      background: #fff0c7 !important;
+      color: var(--maroon) !important;
+    }
+
+    .navbar-toggler {
+      border-color: rgba(255,255,255,.35);
+    }
+
+    .navbar-toggler-icon {
+      filter: brightness(0) invert(1);
+    }
+
+    /* =========================================================
+       HERO
+       ========================================================= */
+
+    .hero {
+      min-height: 850px;
+      position: relative;
+      overflow: hidden;
+      color: #fff;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(255,211,105,.25), transparent 20%),
+        radial-gradient(circle at 15% 85%, rgba(244,89,27,.35), transparent 25%),
+        linear-gradient(135deg, #7e1b12 0%, #d74416 47%, #f17825 100%);
+      isolation: isolate;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background:
+        linear-gradient(90deg, rgba(58,10,7,.55), transparent 65%),
+        url("https://images.unsplash.com/photo-1606293926075-69a00dbfde81?auto=format&fit=crop&w=2000&q=85")
+        center/cover no-repeat;
+      opacity: .28;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -10% -170px;
+      height: 350px;
+      background: var(--cream);
+      border-radius: 50% 50% 0 0;
+      z-index: -1;
+    }
+
+    .hero-content {
+      padding-top: 190px;
+      padding-bottom: 180px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 14px;
+      border: 1px solid rgba(255,255,255,.25);
+      background: rgba(255,255,255,.08);
+      border-radius: 999px;
+      backdrop-filter: blur(12px);
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      border-radius: 50%;
+      box-shadow: 0 0 15px var(--gold);
+    }
+
+    .hero-title {
+      margin-top: 25px;
+      font-family: var(--font-heading);
+      font-size: clamp(4rem, 9vw, 8.5rem);
+      line-height: .84;
+      letter-spacing: -.065em;
+      font-weight: 900;
+      max-width: 900px;
+    }
+
+    .hero-title .outline {
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(255,255,255,.75);
+    }
+
+    .hero-mantra {
+      margin-top: 32px;
+      font-family: var(--font-devanagari);
+      color: var(--gold-light);
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+    }
+
+    .hero-copy {
+      max-width: 590px;
+      color: rgba(255,255,255,.78);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-top: 18px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn-festival {
+      padding: 14px 22px;
+      border-radius: 999px;
+      font-weight: 800;
+      color: var(--maroon);
+      background: var(--gold);
+      border: none;
+      box-shadow: 0 12px 35px rgba(0,0,0,.16);
+    }
+
+    .btn-festival:hover {
+      background: #fff1c7;
+      color: var(--maroon);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost {
+      padding: 13px 21px;
+      border-radius: 999px;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,.35);
+      background: rgba(255,255,255,.07);
+      backdrop-filter: blur(10px);
+      font-weight: 700;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255,255,255,.16);
+      color: #fff;
+    }
+
+    /* Decorative Om */
+    .hero-om {
+      position: absolute;
+      right: 5%;
+      top: 25%;
+      width: min(40vw, 500px);
+      aspect-ratio: 1;
+      border: 1px solid rgba(255,255,255,.14);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      opacity: .7;
+      pointer-events: none;
+    }
+
+    .hero-om::before,
+    .hero-om::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(255,218,130,.13);
+      border-radius: 50%;
+    }
+
+    .hero-om::before {
+      inset: 12%;
+    }
+
+    .hero-om::after {
+      inset: 24%;
+    }
+
+    .om-text {
+      font-family: var(--font-devanagari);
+      color: rgba(255,225,152,.4);
+      font-size: clamp(8rem, 22vw, 19rem);
+      line-height: 1;
+    }
+
+    /* Floating dots */
+    .floating-dot {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 25px rgba(248,189,69,.7);
+      animation: float 5s ease-in-out infinite;
+    }
+
+    .dot-1 {
+      top: 27%;
+      left: 6%;
+    }
+
+    .dot-2 {
+      top: 65%;
+      right: 8%;
+      animation-delay: 1s;
+    }
+
+    .dot-3 {
+      top: 45%;
+      left: 42%;
+      animation-delay: 2s;
+    }
+
+    @keyframes float {
+      0%,100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    /* =========================================================
+       COUNTDOWN
+       ========================================================= */
+
+    .countdown-wrap {
+      margin-top: -95px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .countdown-card {
+      background: rgba(255,250,239,.95);
+      border: 1px solid rgba(130,45,15,.1);
+      box-shadow: var(--shadow-soft);
+      border-radius: var(--radius-xl);
+      padding: 25px;
+      backdrop-filter: blur(20px);
+    }
+
+    .countdown-label {
+      color: var(--saffron-dark);
+      font-weight: 800;
+      font-size: .76rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .timer {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .timer-item {
+      text-align: center;
+      min-width: 72px;
+    }
+
+    .timer-number {
+      display: block;
+      font-family: var(--font-heading);
+      color: var(--maroon);
+      font-size: 2.3rem;
+      line-height: 1;
+      font-weight: 800;
+    }
+
+    .timer-name {
+      color: #946c53;
+      text-transform: uppercase;
+      font-size: .62rem;
+      letter-spacing: .12em;
+      font-weight: 800;
+      margin-top: 5px;
+    }
+
+    .timer-separator {
+      color: var(--gold);
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      margin-top: -15px;
+    }
+
+    /* =========================================================
+       SECTION SYSTEM
+       ========================================================= */
+
+    section {
+      scroll-margin-top: 80px;
+    }
+
+    .section {
+      padding: 110px 0;
+    }
+
+    .section-kicker {
+      color: var(--saffron);
+      font-size: .74rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      font-weight: 900;
+      margin-bottom: 13px;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      color: var(--maroon);
+      font-weight: 900;
+      letter-spacing: -.04em;
+      font-size: clamp(2.7rem, 5vw, 5rem);
+      line-height: .95;
+    }
+
+    .section-copy {
+      color: #725e52;
+      line-height: 1.8;
+      max-width: 650px;
+    }
+
+    /* =========================================================
+       FESTIVAL INTRO
+       ========================================================= */
+
+    .intro-art {
+      position: relative;
+      min-height: 500px;
+    }
+
+    .intro-image {
+      width: 82%;
+      height: 450px;
+      object-fit: cover;
+      border-radius: 42px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .intro-badge {
+      position: absolute;
+      right: 0;
+      bottom: 25px;
+      width: 180px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--gold);
+      color: var(--maroon);
+      border: 12px solid var(--cream);
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      font-weight: 900;
+      text-align: center;
+      transform: rotate(9deg);
+    }
+
+    .intro-note {
+      margin-top: 35px;
+      padding: 20px;
+      border-left: 4px solid var(--saffron);
+      color: #725e52;
+      background: rgba(255,255,255,.55);
+      border-radius: 0 16px 16px 0;
+    }
+
+    /* =========================================================
+       VALUES / CARDS
+       ========================================================= */
+
+    .value-card {
+      height: 100%;
+      padding: 30px;
+      border-radius: var(--radius-lg);
+      background: #fffaf0;
+      border: 1px solid rgba(125,48,14,.08);
+      transition: .3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .value-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-card);
+    }
+
+    .value-card::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: var(--gold-light);
+      right: -55px;
+      top: -55px;
+      opacity: .4;
+    }
+
+    .value-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: var(--saffron);
+      font-size: 1.35rem;
+      margin-bottom: 25px;
+    }
+
+    .value-card h3 {
+      font-family: var(--font-heading);
+      color: var(--maroon);
+      font-size: 1.55rem;
+      font-weight: 800;
+    }
+
+    .value-card p {
+      color: #776459;
+      line-height: 1.75;
+      margin: 0;
+    }
+
+    /* =========================================================
+       TIMELINE
+       ========================================================= */
+
+    .timeline-section {
+      background: var(--maroon);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .timeline-section .section-title {
+      color: #fff;
+    }
+
+    .timeline-section .section-copy {
+      color: rgba(255,255,255,.65);
+    }
+
+    .timeline-line {
+      position: absolute;
+      left: 50%;
+      top: 250px;
+      bottom: 100px;
+      width: 1px;
+      background: rgba(255,255,255,.14);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 70px;
+    }
+
+    .timeline-dot {
+      width: 18px;
+      height: 18px;
+      border: 5px solid var(--maroon);
+      background: var(--gold);
+      border-radius: 50%;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      top: 15px;
+      z-index: 2;
+    }
+
+    .timeline-content {
+      width: 44%;
+      padding: 28px;
+      border-radius: 24px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.09);
+    }
+
+    .timeline-item:nth-child(odd) .timeline-content {
+      margin-right: auto;
+    }
+
+    .timeline-item:nth-child(even) .timeline-content {
+      margin-left: auto;
+    }
+
+    .timeline-number {
+      font-family: var(--font-heading);
+      color: var(--gold);
+      font-size: .85rem;
+      font-weight: 800;
+    }
+
+    .timeline-content h3 {
+      margin: 8px 0 10px;
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+    }
+
+    .timeline-content p {
+      margin: 0;
+      color: rgba(255,255,255,.62);
+      line-height: 1.7;
+    }
+
+    /* =========================================================
+       AARTI / MANTRA
+       ========================================================= */
+
+    .mantra-box {
+      padding: 65px 40px;
+      background:
+        radial-gradient(circle at center, rgba(248,189,69,.16), transparent 45%),
+        #fffaf0;
+      border-radius: 40px;
+      border: 1px solid rgba(115,40,13,.08);
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mantra-box::before {
+      content: "ॐ";
+      position: absolute;
+      font-family: var(--font-devanagari);
+      color: rgba(225,75,24,.05);
+      font-size: 18rem;
+      line-height: 1;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -45%);
+      pointer-events: none;
+    }
+
+    .mantra {
+      position: relative;
+      font-family: var(--font-devanagari);
+      color: var(--maroon);
+      font-size: clamp(1.5rem, 4vw, 2.8rem);
+      line-height: 1.7;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .mantra-sub {
+      position: relative;
+      margin-top: 22px;
+      color: var(--saffron);
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-size: .75rem;
+    }
+
+    /* =========================================================
+       GALLERY
+       ========================================================= */
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-auto-rows: 95px;
+      gap: 15px;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 25px;
+      background: #ddd;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: .5s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-item:nth-child(1) {
+      grid-column: span 7;
+      grid-row: span 5;
+    }
+
+    .gallery-item:nth-child(2) {
+      grid-column: span 5;
+      grid-row: span 3;
+    }
+
+    .gallery-item:nth-child(3) {
+      grid-column: span 5;
+      grid-row: span 2;
+    }
+
+    .gallery-item:nth-child(4) {
+      grid-column: span 4;
+      grid-row: span 3;
+    }
+
+    .gallery-item:nth-child(5) {
+      grid-column: span 4;
+      grid-row: span 3;
+    }
+
+    .gallery-item:nth-child(6) {
+      grid-column: span 4;
+      grid-row: span 3;
+    }
+
+    .gallery-label {
+      position: absolute;
+      left: 15px;
+      bottom: 15px;
+      color: #fff;
+      padding: 8px 13px;
+      background: rgba(30,10,7,.58);
+      backdrop-filter: blur(10px);
+      border-radius: 999px;
+      font-size: .72rem;
+      font-weight: 800;
+    }
+
+    /* =========================================================
+       MODAK / PARTICIPATION
+       ========================================================= */
+
+    .modak-section {
+      background: #f7e4c2;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .modak-shape {
+      width: 280px;
+      height: 280px;
+      background:
+        radial-gradient(circle at 50% 25%, #fff3cf 0 8%, transparent 9%),
+        linear-gradient(145deg, #ffd46c, #e8991f);
+      clip-path: polygon(
+        50% 0,
+        62% 13%,
+        76% 20%,
+        84% 34%,
+        96% 48%,
+        88% 65%,
+        75% 79%,
+        62% 91%,
+        50% 100%,
+        38% 91%,
+        25% 79%,
+        12% 65%,
+        4% 48%,
+        16% 34%,
+        24% 20%,
+        38% 13%
+      );
+      filter: drop-shadow(0 25px 30px rgba(111,52,4,.18));
+      margin: auto;
+    }
+
+    .modak-content {
+      padding: 20px;
+    }
+
+    .mini-stat {
+      padding: 20px;
+      background: rgba(255,255,255,.58);
+      border-radius: 20px;
+      height: 100%;
+    }
+
+    .mini-stat strong {
+      display: block;
+      color: var(--maroon);
+      font-family: var(--font-heading);
+      font-size: 2rem;
+    }
+
+    .mini-stat span {
+      color: #806654;
+      font-size: .85rem;
+    }
+
+    /* =========================================================
+       FAQ
+       ========================================================= */
+
+    .faq .accordion-item {
+      border: 1px solid rgba(107,39,13,.09);
+      border-radius: 18px !important;
+      overflow: hidden;
+      margin-bottom: 12px;
+      background: #fffaf1;
+    }
+
+    .faq .accordion-button {
+      font-weight: 800;
+      color: var(--maroon);
+      background: #fffaf1;
+      box-shadow: none;
+      padding: 22px;
+    }
+
+    .faq .accordion-button:not(.collapsed) {
+      color: var(--saffron-dark);
+      background: #fff1d8;
+    }
+
+    .faq .accordion-body {
+      color: #766255;
+      line-height: 1.8;
+      padding: 0 22px 22px;
+    }
+
+    /* =========================================================
+       CTA
+       ========================================================= */
+
+    .cta {
+      padding: 100px 0;
+      background:
+        radial-gradient(circle at 15% 50%, rgba(248,189,69,.25), transparent 25%),
+        linear-gradient(135deg, #d94018, #9b2113);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta::after {
+      content: "गणपती";
+      position: absolute;
+      right: -40px;
+      bottom: -70px;
+      color: rgba(255,255,255,.05);
+      font-family: var(--font-devanagari);
+      font-size: 14rem;
+      font-weight: 900;
+      transform: rotate(-8deg);
+    }
+
+    .cta-title {
+      font-family: var(--font-heading);
+      font-size: clamp(3rem, 6vw, 6rem);
+      line-height: .95;
+      font-weight: 900;
+      letter-spacing: -.05em;
+    }
+
+    /* =========================================================
+       FOOTER
+       ========================================================= */
+
+    footer {
+      color: rgba(255,255,255,.65);
+      background: #180908;
+      padding: 60px 0 30px;
+    }
+
+    footer a {
+      color: rgba(255,255,255,.65);
+    }
+
+    footer a:hover {
+      color: var(--gold);
+    }
+
+    .footer-brand {
+      color: #fff;
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 900;
+    }
+
+    .footer-mantra {
+      color: var(--gold);
+      font-family: var(--font-devanagari);
+      font-size: 1.3rem;
+    }
+
+    .footer-bottom {
+      margin-top: 45px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,.08);
+      font-size: .8rem;
+    }
+
+    /* =========================================================
+       BACK TO TOP
+       ========================================================= */
+
+    .back-top {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: var(--maroon);
+      border: 1px solid rgba(255,255,255,.15);
+      z-index: 900;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: .25s ease;
+    }
+
+    .back-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    /* =========================================================
+       MOBILE
+       ========================================================= */
+
+    @media (max-width: 991.98px) {
+
+      .site-nav {
+        padding: 12px 0;
+      }
+
+      .navbar-collapse {
+        margin-top: 12px;
+        padding: 12px;
+        background: rgba(37,9,7,.95);
+        border-radius: 20px;
+        backdrop-filter: blur(18px);
+      }
+
+      .hero {
+        min-height: 780px;
+      }
+
+      .hero-content {
+        padding-top: 150px;
+        padding-bottom: 150px;
+      }
+
+      .hero-om {
+        width: 480px;
+        right: -150px;
+        top: 42%;
+        opacity: .4;
+      }
+
+      .countdown-wrap {
+        margin-top: -70px;
+      }
+
+      .timer {
+        justify-content: flex-start;
+        margin-top: 20px;
+      }
+
+      .timeline-line {
+        left: 20px;
+      }
+
+      .timeline-dot {
+        left: 20px;
+      }
+
+      .timeline-content {
+        width: calc(100% - 55px);
+        margin-left: 55px !important;
+        margin-right: 0 !important;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+
+      .hero {
+        min-height: 760px;
+      }
+
+      .hero-content {
+        padding-top: 140px;
+      }
+
+      .hero-title {
+        font-size: clamp(3.6rem, 19vw, 6rem);
+      }
+
+      .hero-copy {
+        font-size: .96rem;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-actions .btn {
+        text-align: center;
+      }
+
+      .hero-om {
+        width: 350px;
+        right: -150px;
+        top: 52%;
+      }
+
+      .countdown-card {
+        padding: 20px;
+      }
+
+      .timer {
+        justify-content: space-between;
+        gap: 2px;
+      }
+
+      .timer-item {
+        min-width: 55px;
+      }
+
+      .timer-number {
+        font-size: 1.65rem;
+      }
+
+      .timer-separator {
+        font-size: 1.4rem;
+      }
+
+      .section {
+        padding: 75px 0;
+      }
+
+      .intro-image {
+        width: 100%;
+        height: 360px;
+      }
+
+      .intro-art {
+        min-height: 430px;
+        margin-bottom: 20px;
+      }
+
+      .intro-badge {
+        width: 145px;
+        border-width: 8px;
+        font-size: 1rem;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 180px;
+      }
+
+      .gallery-item:nth-child(n) {
+        grid-column: span 1;
+        grid-row: span 1;
+      }
+
+      .gallery-item:nth-child(1) {
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+
+      .gallery-item:nth-child(2) {
+        grid-column: span 2;
+      }
+
+      .modak-shape {
+        width: 210px;
+        height: 210px;
+      }
+
+      .cta {
+        padding: 75px 0;
+      }
+    }
+
+    @media (max-width: 420px) {
+
+      .hero-title {
+        font-size: 3.4rem;
+      }
+
+      .timer-name {
+        font-size: .52rem;
+      }
+
+      .timer-number {
+        font-size: 1.4rem;
+      }
+
+      .timer-separator {
+        display: none;
+      }
+
+      .brand-symbol {
+        width: 38px;
+        height: 38px;
+      }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+  </style>
+
+  <!-- =========================================================
+       STRUCTURED DATA / SEO
+       ========================================================= -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Festival",
+    "name": "Ganesh Utsav",
+    "alternateName": "Ganesh Chaturthi",
+    "description": "A celebration of Ganesh Chaturthi, devotion, culture and togetherness.",
+    "inLanguage": ["en", "hi"],
+    "keywords": [
+      "Ganesh Chaturthi",
+      "Ganpati",
+      "Ganesh Festival",
+      "Ganpati Bappa Morya"
+    ]
+  }
+  </script>
+
+</head>
+
+<body>
+
+  <!-- Skip navigation -->
+  <a href="#main-content" class="skip-link">
+    Skip to main content
+  </a>
+
+  <!-- =========================================================
+       NAVIGATION
+       ========================================================= -->
+
+  <header class="site-nav">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+
+        <a class="navbar-brand" href="#top" aria-label="Ganesh Utsav home">
+          <span class="brand-symbol" aria-hidden="true">ग</span>
+          <span>GANESH<span style="color:#f8bd45;">.</span></span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#journey">Journey</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
+            </li>
+
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="nav-link nav-pill" href="#celebrate">
+                Celebrate <i class="bi bi-arrow-up-right ms-1"></i>
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================================================
+       HERO
+       ========================================================= -->
+
+  <main id="main-content">
+
+    <section id="home" class="hero">
+
+      <div class="hero-om" aria-hidden="true">
+        <span class="om-text">ॐ</span>
+      </div>
+
+      <span class="floating-dot dot-1" aria-hidden="true"></span>
+      <span class="floating-dot dot-2" aria-hidden="true"></span>
+      <span class="floating-dot dot-3" aria-hidden="true"></span>
+
+      <div class="container hero-content">
+
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          The Festival of New Beginnings
+        </div>
+
+        <h1 class="hero-title">
+          GANESH
+          <br>
+          <span class="outline">UTSAV</span>
+        </h1>
+
+        <div class="hero-mantra">
+          गणपती बाप्पा मोरया!
+        </div>
+
+        <p class="hero-copy">
+          Where devotion meets celebration. A digital home for the
+          colors, rituals, stories, music and unforgettable spirit
+          of Ganesh Chaturthi.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#about" class="btn btn-festival">
+            Discover the Festival
+            <i class="bi bi-arrow-down ms-1"></i>
+          </a>
+
+          <a href="#journey" class="btn btn-ghost">
+            Explore the Journey
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         COUNTDOWN
+         ======================================================= -->
+
+    <section class="countdown-wrap" aria-label="Festival countdown">
+
+      <div class="container">
+
+        <div class="countdown-card">
+
+          <div class="row align-items-center">
+
+            <div class="col-lg-5">
+
+              <div class="countdown-label">
+                <i class="bi bi-sun me-2"></i>
+                Next Celebration
+              </div>
+
+              <h2 class="h4 fw-bold mt-2 mb-0" style="color:#54151a;">
+                Ganesh Chaturthi
+              </h2>
+
+              <p class="small text-secondary mb-0 mt-1">
+                The countdown to a new beginning.
+              </p>
+
+            </div>
+
+            <div class="col-lg-7">
+
+              <div
+                class="timer"
+                id="countdown"
+                aria-live="polite"
+              >
+
+                <div class="timer-item">
+                  <span class="timer-number" id="days">00</span>
+                  <span class="timer-name">Days</span>
+                </div>
+
+                <span class="timer-separator">:</span>
+
+                <div class="timer-item">
+                  <span class="timer-number" id="hours">00</span>
+                  <span class="timer-name">Hours</span>
+                </div>
+
+                <span class="timer-separator">:</span>
+
+                <div class="timer-item">
+                  <span class="timer-number" id="minutes">00</span>
+                  <span class="timer-name">Minutes</span>
+                </div>
+
+                <span class="timer-separator">:</span>
+
+                <div class="timer-item">
+                  <span class="timer-number" id="seconds">00</span>
+                  <span class="timer-name">Seconds</span>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         ABOUT
+         ======================================================= -->
+
+    <section id="about" class="section">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6">
+
+            <div class="intro-art">
+
+              <img
+                class="intro-image"
+                src="https://images.unsplash.com/photo-1599032909756-5deb9d3b5e3c?auto=format&fit=crop&w=1200&q=85"
+                alt="Decorative Ganesh festival scene"
+                loading="lazy"
+              >
+
+              <div class="intro-badge">
+                BAPPA<br>
+                IS<br>
+                HOME
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-6">
+
+            <div class="section-kicker">
+              01 — The Spirit
+            </div>
+
+            <h2 class="section-title">
+              More than a festival.
+              <br>
+              A feeling.
+            </h2>
+
+            <p class="section-copy mt-4">
+              Ganesh Chaturthi brings communities together in a
+              celebration of faith, art, music, food and fresh
+              beginnings. Every idol, every aarti and every
+              “Ganpati Bappa Morya” becomes part of one shared
+              memory.
+            </p>
+
+            <div class="intro-note">
+              <strong style="color:#54151a;">
+                Why Ganesh?
+              </strong>
+              <br>
+              Lord Ganesha is traditionally revered as the
+              remover of obstacles and the symbol of wisdom,
+              prosperity and auspicious beginnings.
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         VALUES
+         ======================================================= -->
+
+    <section class="section pt-0">
+
+      <div class="container">
+
+        <div class="row g-4">
+
+          <div class="col-md-4">
+
+            <article class="value-card">
+
+              <div class="value-icon">
+                <i class="bi bi-heart-fill"></i>
+              </div>
+
+              <h3>Devotion</h3>
+
+              <p>
+                Begin with gratitude, prayer and the belief that
+                every new beginning can carry a little more
+                goodness.
+              </p>
+
+            </article>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <article class="value-card">
+
+              <div class="value-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+
+              <h3>Togetherness</h3>
+
+              <p>
+                From neighborhood mandals to family homes,
+                Ganesh Utsav turns shared spaces into shared
+                memories.
+              </p>
+
+            </article>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <article class="value-card">
+
+              <div class="value-icon">
+                <i class="bi bi-stars"></i>
+              </div>
+
+              <h3>New Beginnings</h3>
+
+              <p>
+                The festival reminds us to welcome change,
+                remove obstacles and move forward with
+                optimism.
+              </p>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         JOURNEY
+         ======================================================= -->
+
+    <section id="journey" class="section timeline-section">
+
+      <div class="container">
+
+        <div class="row mb-5">
+
+          <div class="col-lg-7">
+
+            <div class="section-kicker" style="color:#f8bd45;">
+              02 — The Journey
+            </div>
+
+            <h2 class="section-title">
+              Ten days.
+              <br>
+              Countless memories.
+            </h2>
+
+          </div>
+
+          <div class="col-lg-5 align-self-end">
+
+            <p class="section-copy">
+              Every stage of the festival carries its own rhythm,
+              from bringing Bappa home to the emotional farewell.
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="timeline-line" aria-hidden="true"></div>
+
+        <div class="timeline">
+
+          <article class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+
+              <div class="timeline-number">
+                DAY 01
+              </div>
+
+              <h3>Welcome Bappa</h3>
+
+              <p>
+                The idol arrives with music, flowers,
+                celebration and prayers. The home transforms
+                into a sacred space.
+              </p>
+
+            </div>
+
+          </article>
+
+          <article class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+
+              <div class="timeline-number">
+                DAYS 02 — 08
+              </div>
+
+              <h3>Aarti & Celebration</h3>
+
+              <p>
+                Morning prayers, evening aarti, delicious
+                prasad, cultural programs and moments shared
+                with family and friends.
+              </p>
+
+            </div>
+
+          </article>
+
+          <article class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+
+              <div class="timeline-number">
+                DAY 09
+              </div>
+
+              <h3>The Final Aarti</h3>
+
+              <p>
+                A quieter moment of gratitude before the
+                farewell. The memories feel bigger than the
+                celebration itself.
+              </p>
+
+            </div>
+
+          </article>
+
+          <article class="timeline-item">
+
+            <div class="timeline-dot"></div>
+
+            <div class="timeline-content">
+
+              <div class="timeline-number">
+                VISARJAN
+              </div>
+
+              <h3>Until We Meet Again</h3>
+
+              <p>
+                With chants of Ganpati Bappa Morya, the idol
+                begins its journey. The farewell carries a
+                promise — Bappa will return.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         MANTRA
+         ======================================================= -->
+
+    <section class="section">
+
+      <div class="container">
+
+        <div class="mantra-box">
+
+          <div class="mantra">
+            वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।
+            <br>
+            निर्विघ्नं कुरु मे देव शुभकार्येषु सर्वदा ॥
+          </div>
+
+          <div class="mantra-sub">
+            A Prayer for an Auspicious Beginning
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         GALLERY
+         ======================================================= -->
+
+    <section id="gallery" class="section pt-0">
+
+      <div class="container">
+
+        <div class="row align-items-end mb-5">
+
+          <div class="col-lg-7">
+
+            <div class="section-kicker">
+              03 — Festival Frames
+            </div>
+
+            <h2 class="section-title">
+              Color.
+              <br>
+              Culture. Bappa.
+            </h2>
+
+          </div>
+
+          <div class="col-lg-5">
+
+            <p class="section-copy mb-0">
+              A visual moodboard inspired by the energy,
+              craftsmanship and warmth of Ganesh celebrations.
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="gallery">
+
+          <figure class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1606293926075-69a00dbfde81?auto=format&fit=crop&w=1400&q=85"
+              alt="Ganesh festival decoration"
+              loading="lazy"
+            >
+
+            <figcaption class="gallery-label">
+              Sacred Details
+            </figcaption>
+
+          </figure>
+
+          <figure class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=85"
+              alt="Indian festive decorations"
+              loading="lazy"
+            >
+
+            <figcaption class="gallery-label">
+              Festival Colors
+            </figcaption>
+
+          </figure>
+
+          <figure class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1604917877934-07d8d248d396?auto=format&fit=crop&w=1200&q=85"
+              alt="Traditional Indian sweets"
+              loading="lazy"
+            >
+
+            <figcaption class="gallery-label">
+              Prasad
+            </figcaption>
+
+          </figure>
+
+          <figure class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1578926287932-8a57a543d0b6?auto=format&fit=crop&w=1000&q=85"
+              alt="Traditional festival flowers"
+              loading="lazy"
+            >
+
+            <figcaption class="gallery-label">
+              Flowers
+            </figcaption>
+
+          </figure>
+
+          <figure class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1000&q=85"
+              alt="Colorful cultural celebration"
+              loading="lazy"
+            >
+
+            <figcaption class="gallery-label">
+              Celebration
+            </figcaption>
+
+          </figure>
+
+          <figure class="gallery-item">
+
+            <img
+              src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=85"
+              alt="People celebrating together"
+              loading="lazy"
+            >
+
+            <figcaption class="gallery-label">
+              Together
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         MODAK SECTION
+         ======================================================= -->
+
+    <section class="section modak-section">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-5 text-center">
+
+            <div
+              class="modak-shape"
+              aria-label="Decorative modak illustration"
+              role="img"
+            ></div>
+
+          </div>
+
+          <div class="col-lg-7">
+
+            <div class="modak-content">
+
+              <div class="section-kicker">
+                04 — The Sweet Side
+              </div>
+
+              <h2 class="section-title">
+                A little sweetness
+                <br>
+                for Bappa.
+              </h2>
+
+              <p class="section-copy mt-4">
+                Modak is closely associated with Lord Ganesha and
+                is traditionally offered as prasad. Its soft,
+                sweet center and delicate shape make it one of
+                the most loved festival treats.
+              </p>
+
+              <div class="row g-3 mt-3">
+
+                <div class="col-sm-4">
+                  <div class="mini-stat">
+                    <strong>01</strong>
+                    <span>Iconic Festival Sweet</span>
+                  </div>
+                </div>
+
+                <div class="col-sm-4">
+                  <div class="mini-stat">
+                    <strong>∞</strong>
+                    <span>Ways to Share Joy</span>
+                  </div>
+                </div>
+
+                <div class="col-sm-4">
+                  <div class="mini-stat">
+                    <strong>♥</strong>
+                    <span>Made With Love</span>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         FAQ
+         ======================================================= -->
+
+    <section id="faq" class="section faq">
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-9">
+
+            <div class="text-center mb-5">
+
+              <div class="section-kicker">
+                05 — Good to Know
+              </div>
+
+              <h2 class="section-title">
+                Festival FAQ
+              </h2>
+
+              <p class="section-copy mx-auto mt-3">
+                Quick answers for visitors exploring the meaning
+                and traditions behind Ganesh Chaturthi.
+              </p>
+
+            </div>
+
+            <div class="accordion" id="festivalFaq">
+
+              <div class="accordion-item">
+
+                <h3 class="accordion-header">
+
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqOne"
+                    aria-expanded="true"
+                    aria-controls="faqOne"
+                  >
+                    What is Ganesh Chaturthi?
+                  </button>
+
+                </h3>
+
+                <div
+                  id="faqOne"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#festivalFaq"
+                >
+
+                  <div class="accordion-body">
+                    Ganesh Chaturthi is a Hindu festival celebrating
+                    the birth of Lord Ganesha. It is observed with
+                    prayers, idol installations, aarti, cultural
+                    activities and community celebrations.
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="accordion-item">
+
+                <h3 class="accordion-header">
+
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqTwo"
+                    aria-expanded="false"
+                    aria-controls="faqTwo"
+                  >
+                    Why is Ganesha worshipped first?
+                  </button>
+
+                </h3>
+
+                <div
+                  id="faqTwo"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#festivalFaq"
+                >
+
+                  <div class="accordion-body">
+                    In Hindu tradition, Lord Ganesha is associated
+                    with wisdom and the removal of obstacles, so
+                    prayers to him are often made before beginning
+                    important activities.
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="accordion-item">
+
+                <h3 class="accordion-header">
+
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqThree"
+                    aria-expanded="false"
+                    aria-controls="faqThree"
+                  >
+                    What does Ganpati Bappa Morya mean?
+                  </button>
+
+                </h3>
+
+                <div
+                  id="faqThree"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#festivalFaq"
+                >
+
+                  <div class="accordion-body">
+                    “Ganpati Bappa Morya” is a beloved devotional
+                    chant used during Ganesh celebrations,
+                    especially during processions and farewell
+                    ceremonies.
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="accordion-item">
+
+                <h3 class="accordion-header">
+
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqFour"
+                    aria-expanded="false"
+                    aria-controls="faqFour"
+                  >
+                    What is Visarjan?
+                  </button>
+
+                </h3>
+
+                <div
+                  id="faqFour"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#festivalFaq"
+                >
+
+                  <div class="accordion-body">
+                    Visarjan refers to the ceremonial farewell and
+                    immersion of the Ganesh idol. It symbolizes
+                    impermanence, renewal and the hope of Bappa's
+                    return.
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         CTA
+         ======================================================= -->
+
+    <section id="celebrate" class="cta">
+
+      <div class="container position-relative" style="z-index:2;">
+
+        <div class="row align-items-end g-4">
+
+          <div class="col-lg-8">
+
+            <div class="section-kicker" style="color:#f8bd45;">
+              Until Next Year
+            </div>
+
+            <h2 class="cta-title">
+              Bring home
+              <br>
+              the good vibes.
+            </h2>
+
+          </div>
+
+          <div class="col-lg-4">
+
+            <p class="text-white-50 lh-lg">
+              Celebrate responsibly, share kindness,
+              choose eco-conscious traditions and keep the
+              spirit of togetherness alive.
+            </p>
+
+            <a
+              href="#home"
+              class="btn btn-festival mt-2"
+            >
+              Back to Bappa
+              <i class="bi bi-arrow-up ms-1"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="row g-5">
+
+        <div class="col-lg-6">
+
+          <div class="footer-brand">
+            GANESH<span style="color:#f8bd45;">.</span>
+          </div>
+
+          <p class="mt-3 mb-3" style="max-width:480px;">
+            A digital celebration of Ganesh Chaturthi —
+            built around devotion, culture, creativity and
+            togetherness.
+          </p>
+
+          <div class="footer-mantra">
+            गणपती बाप्पा मोरया!
+          </div>
+
+        </div>
+
+        <div class="col-6 col-lg-3">
+
+          <h2 class="h6 text-white fw-bold mb-3">
+            Explore
+          </h2>
+
+          <ul class="list-unstyled lh-lg mb-0">
+
+            <li>
+              <a href="#about">About</a>
+            </li>
+
+            <li>
+              <a href="#journey">Journey</a>
+            </li>
+
+            <li>
+              <a href="#gallery">Gallery</a>
+            </li>
+
+            <li>
+              <a href="#faq">FAQ</a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <div class="col-6 col-lg-3">
+
+          <h2 class="h6 text-white fw-bold mb-3">
+            Spirit
+          </h2>
+
+          <ul class="list-unstyled lh-lg mb-0">
+
+            <li>
+              <a href="#home">Devotion</a>
+            </li>
+
+            <li>
+              <a href="#about">Togetherness</a>
+            </li>
+
+            <li>
+              <a href="#celebrate">New Beginnings</a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+
+        <span>
+          © <span id="currentYear"></span> Ganesh Utsav.
+          Crafted with devotion.
+        </span>
+
+        <span>
+          गणपती बाप्पा मोरया • मंगलमूर्ती मोरया
+        </span>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- Back to top -->
+  <button
+    type="button"
+    class="back-top"
+    id="backTop"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+
+  <!-- =========================================================
+       BOOTSTRAP JS 5.3.8
+       ========================================================= -->
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwxHj09JcYn3nv7wiPVlz7YYJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+
+
+  <!-- =========================================================
+       CUSTOM JAVASCRIPT
+       ========================================================= -->
+
+  <script>
+
+    "use strict";
+
+    /* =========================================================
+       1. FESTIVAL COUNTDOWN
+       =========================================================
+
+       Update the date below whenever you want.
+
+       Format:
+       YYYY-MM-DDTHH:MM:SS+05:30
+
+       Current example:
+       2027 Ganesh Chaturthi
+    */
+
+    const festivalDate =
+      new Date("2027-09-04T00:00:00+05:30").getTime();
+
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+
+    function updateCountdown() {
+
+      const now = new Date().getTime();
+      const distance = festivalDate - now;
+
+      if (distance <= 0) {
+
+        daysEl.textContent = "00";
+        hoursEl.textContent = "00";
+        minutesEl.textContent = "00";
+        secondsEl.textContent = "00";
+
+        return;
+      }
+
+      const days =
+        Math.floor(distance / (1000 * 60 * 60 * 24));
+
+      const hours =
+        Math.floor(
+          (distance % (1000 * 60 * 60 * 24)) /
+          (1000 * 60 * 60)
+        );
+
+      const minutes =
+        Math.floor(
+          (distance % (1000 * 60 * 60)) /
+          (1000 * 60)
+        );
+
+      const seconds =
+        Math.floor(
+          (distance % (1000 * 60)) /
+          1000
+        );
+
+      daysEl.textContent =
+        String(days).padStart(2, "0");
+
+      hoursEl.textContent =
+        String(hours).padStart(2, "0");
+
+      minutesEl.textContent =
+        String(minutes).padStart(2, "0");
+
+      secondsEl.textContent =
+        String(seconds).padStart(2, "0");
+    }
+
+    updateCountdown();
+
+    setInterval(updateCountdown, 1000);
+
+
+    /* =========================================================
+       2. CURRENT YEAR
+       ========================================================= */
+
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+
+
+    /* =========================================================
+       3. ACTIVE NAVIGATION
+       ========================================================= */
+
+    const sections =
+      document.querySelectorAll("main section[id]");
+
+    const navLinks =
+      document.querySelectorAll(".navbar-nav .nav-link");
+
+    const observer =
+      new IntersectionObserver(
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+              navLinks.forEach(link => {
+                link.classList.remove("active");
+              });
+
+              const activeLink =
+                document.querySelector(
+                  `.navbar-nav .nav-link[href="#${entry.target.id}"]`
+                );
+
+              if (activeLink) {
+                activeLink.classList.add("active");
+              }
+
+            }
+
+          });
+
+        },
+        {
+          threshold: 0.25,
+          rootMargin: "-100px 0px -40% 0px"
+        }
+      );
+
+    sections.forEach(section => {
+      observer.observe(section);
+    });
+
+
+    /* =========================================================
+       4. CLOSE MOBILE NAV AFTER CLICK
+       ========================================================= */
+
+    document
+      .querySelectorAll("#mainNav .nav-link")
+      .forEach(link => {
+
+        link.addEventListener("click", () => {
+
+          const nav =
+            document.getElementById("mainNav");
+
+          if (nav.classList.contains("show")) {
+
+            const collapse =
+              bootstrap.Collapse.getOrCreateInstance(nav);
+
+            collapse.hide();
+
+          }
+
+        });
+
+      });
+
+
+    /* =========================================================
+       5. BACK TO TOP
+       ========================================================= */
+
+    const backTop =
+      document.getElementById("backTop");
+
+    function toggleBackTop() {
+
+      if (window.scrollY > 600) {
+        backTop.classList.add("show");
+      } else {
+        backTop.classList.remove("show");
+      }
+
+    }
+
+    window.addEventListener(
+      "scroll",
+      toggleBackTop,
+      { passive: true }
+    );
+
+    backTop.addEventListener("click", () => {
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    });
+
+
+    /* =========================================================
+       6. REDUCED MOTION SUPPORT
+       ========================================================= */
+
+    const reduceMotion =
+      window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      );
+
+    function handleMotionPreference() {
+
+      document.body.classList.toggle(
+        "reduced-motion",
+        reduceMotion.matches
+      );
+
+    }
+
+    handleMotionPreference();
+
+    if (reduceMotion.addEventListener) {
+
+      reduceMotion.addEventListener(
+        "change",
+        handleMotionPreference
+      );
+
+    }
+
+
+    /* =========================================================
+       7. IMAGE ERROR FALLBACK
+       ========================================================= */
+
+    document
+      .querySelectorAll("img")
+      .forEach(img => {
+
+        img.addEventListener("error", () => {
+
+          img.style.background =
+            "linear-gradient(135deg,#f05a20,#54151a)";
+
+          img.removeAttribute("src");
+
+        });
+
+      });
+
+
+    /* =========================================================
+       8. DYNAMIC YEAR-SAFE FESTIVAL MESSAGE
+       ========================================================= */
+
+    function getNextFestivalYear() {
+
+      const now = new Date();
+
+      const configuredDate =
+        new Date("2027-09-04T00:00:00+05:30");
+
+      if (now < configuredDate) {
+        return 2027;
+      }
+
+      return 2028;
+    }
+
+    /*
+      To update the festival date every year,
+      simply change:
+
+      const festivalDate =
+        new Date("YYYY-MM-DDTHH:MM:SS+05:30").getTime();
+
+      Example:
+
+      const festivalDate =
+        new Date("2028-08-25T00:00:00+05:30").getTime();
+    */
+
+
+    /* =========================================================
+       9. KEYBOARD FRIENDLY ESCAPE
+       ========================================================= */
+
+    document.addEventListener("keydown", event => {
+
+      if (event.key === "Escape") {
+
+        const nav =
+          document.getElementById("mainNav");
+
+        if (
+          nav.classList.contains("show") &&
+          window.innerWidth < 992
+        ) {
+
+          const collapse =
+            bootstrap.Collapse.getOrCreateInstance(nav);
+
+          collapse.hide();
+
+        }
+
+      }
+
+    });
+
+  </script>
+
+</body>
+</html>

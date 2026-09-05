@@ -1,0 +1,3867 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Lavender Wellness | Calm. Restore. Bloom.</title>
+
+  <meta
+    name="description"
+    content="Lavender Wellness is a peaceful natural spa offering restorative massages, facials, aromatherapy and holistic wellness treatments."
+  >
+
+  <meta
+    name="keywords"
+    content="Lavender Wellness, spa, wellness, massage, facial, aromatherapy, natural spa, wellness center"
+  >
+
+  <meta name="author" content="Lavender Wellness">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#685678">
+
+  <link rel="canonical" href="https://www.example.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lavender Wellness | Calm. Restore. Bloom.">
+  <meta
+    property="og:description"
+    content="A peaceful wellness sanctuary inspired by lavender, nature and mindful living."
+  >
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=85">
+
+  <!-- Bootstrap 5.3.8 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  >
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+
+    /* =========================================================
+       ROOT / BRAND
+    ========================================================= */
+
+    :root {
+      --lavender-950: #302638;
+      --lavender-900: #40334b;
+      --lavender-800: #51405e;
+      --lavender-700: #675477;
+      --lavender-600: #78648a;
+      --lavender-500: #927ca3;
+      --lavender-400: #aa96b8;
+      --lavender-300: #c7b6d2;
+      --lavender-200: #ded4e5;
+      --lavender-100: #eee8f2;
+      --lavender-50: #f8f5fa;
+
+      --sage-700: #53665a;
+      --sage-600: #64796a;
+      --sage-100: #e7eee8;
+
+      --cream: #fbf9f6;
+      --white: #ffffff;
+
+      --text: #302c31;
+      --muted: #716a73;
+
+      --border: rgba(103, 84, 119, .13);
+
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 32px;
+      --radius-pill: 999px;
+
+      --shadow-sm: 0 8px 25px rgba(48, 38, 56, .06);
+      --shadow-md: 0 18px 50px rgba(48, 38, 56, .09);
+
+      --transition: .3s ease;
+    }
+
+
+    /* =========================================================
+       RESET
+    ========================================================= */
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      margin: 0;
+      font-family: "DM Sans", sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    ::selection {
+      color: white;
+      background: var(--lavender-700);
+    }
+
+
+    /* =========================================================
+       ACCESSIBILITY
+    ========================================================= */
+
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 15px;
+      z-index: 9999;
+      background: var(--lavender-950);
+      color: white;
+      padding: 12px 18px;
+      border-radius: 0 0 10px 10px;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+
+    :focus-visible {
+      outline: 3px solid #b79ac7;
+      outline-offset: 3px;
+    }
+
+
+    /* =========================================================
+       GLOBAL HELPERS
+    ========================================================= */
+
+    .container-xl-custom {
+      width: min(100% - 40px, 1240px);
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-soft {
+      background: var(--lavender-50);
+    }
+
+    .serif {
+      font-family: "Playfair Display", serif;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--lavender-700);
+      font-size: .72rem;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow-line {
+      display: inline-block;
+      width: 35px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin-bottom: 55px;
+    }
+
+    .section-heading.center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      margin: 14px 0 18px;
+      color: var(--lavender-950);
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.5rem, 5vw, 4.3rem);
+      line-height: 1.05;
+      letter-spacing: -.04em;
+    }
+
+    .section-heading h2 em {
+      color: var(--lavender-600);
+      font-style: italic;
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+
+    /* =========================================================
+       BUTTONS
+    ========================================================= */
+
+    .btn-lavender {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 12px 24px;
+
+      color: white;
+      background: var(--lavender-700);
+      border: 1px solid var(--lavender-700);
+      border-radius: var(--radius-pill);
+
+      font-size: .86rem;
+      font-weight: 700;
+
+      box-shadow: 0 10px 25px rgba(103, 84, 119, .18);
+
+      transition:
+        background var(--transition),
+        transform var(--transition),
+        box-shadow var(--transition);
+    }
+
+    .btn-lavender:hover {
+      color: white;
+      background: var(--lavender-950);
+      border-color: var(--lavender-950);
+      transform: translateY(-2px);
+      box-shadow: 0 15px 30px rgba(103, 84, 119, .24);
+    }
+
+    .btn-outline-lavender {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      min-height: 50px;
+      padding: 12px 24px;
+
+      color: var(--lavender-700);
+      background: transparent;
+      border: 1px solid var(--lavender-300);
+      border-radius: var(--radius-pill);
+
+      font-size: .86rem;
+      font-weight: 700;
+
+      transition: var(--transition);
+    }
+
+    .btn-outline-lavender:hover {
+      color: white;
+      background: var(--lavender-700);
+      border-color: var(--lavender-700);
+    }
+
+
+    /* =========================================================
+       NAVBAR
+    ========================================================= */
+
+    .site-navbar {
+      min-height: 78px;
+      background: rgba(251, 249, 246, .96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: var(--transition);
+    }
+
+    .site-navbar.scrolled {
+      box-shadow: 0 8px 30px rgba(48, 38, 56, .08);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+
+      color: var(--lavender-950);
+      font-family: "Playfair Display", serif;
+      font-size: 1.4rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .brand:hover {
+      color: var(--lavender-700);
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      flex: 0 0 40px;
+
+      display: grid;
+      place-items: center;
+
+      color: white;
+      background:
+        linear-gradient(
+          135deg,
+          var(--lavender-700),
+          var(--lavender-500)
+        );
+
+      border-radius: 50%;
+      box-shadow: 0 7px 20px rgba(103, 84, 119, .2);
+    }
+
+    .navbar-nav {
+      align-items: center;
+      gap: 3px;
+    }
+
+    .navbar .nav-link {
+      position: relative;
+
+      padding: 10px 14px !important;
+
+      color: #554d58 !important;
+      font-size: .84rem;
+      font-weight: 600;
+    }
+
+    .navbar .nav-link::after {
+      content: "";
+
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 3px;
+
+      height: 2px;
+
+      background: var(--lavender-600);
+
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+
+    .navbar .nav-link:hover::after,
+    .navbar .nav-link.active::after {
+      transform: scaleX(1);
+    }
+
+
+    /* =========================================================
+       HERO
+    ========================================================= */
+
+    .hero {
+      position: relative;
+      min-height: 760px;
+
+      display: flex;
+      align-items: center;
+
+      color: white;
+
+      background:
+        linear-gradient(
+          90deg,
+          rgba(39, 30, 44, .88) 0%,
+          rgba(39, 30, 44, .70) 38%,
+          rgba(39, 30, 44, .30) 72%,
+          rgba(39, 30, 44, .10) 100%
+        ),
+        url("https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=2200&q=85")
+        center / cover no-repeat;
+    }
+
+    .hero-content {
+      width: min(100%, 720px);
+      padding-top: 90px;
+    }
+
+    .hero .eyebrow {
+      color: #e1d4e7;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      max-width: 680px;
+
+      margin: 0 0 25px;
+
+      color: white;
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(3.4rem, 7vw, 6.5rem);
+      line-height: .96;
+      letter-spacing: -.055em;
+    }
+
+    .hero h1 em {
+      color: #d9c4e3;
+      font-style: italic;
+    }
+
+    .hero-text {
+      max-width: 600px;
+      margin: 0 0 32px;
+
+      color: rgba(255,255,255,.82);
+      font-size: 1.05rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero .btn-lavender {
+      background: #79618c;
+      border-color: #79618c;
+    }
+
+    .hero .btn-lavender:hover {
+      background: var(--lavender-950);
+      border-color: var(--lavender-950);
+    }
+
+    .hero-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      min-height: 50px;
+      padding: 12px 24px;
+
+      color: white;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.38);
+      border-radius: var(--radius-pill);
+
+      font-size: .86rem;
+      font-weight: 700;
+
+      backdrop-filter: blur(8px);
+      transition: var(--transition);
+    }
+
+    .hero-outline:hover {
+      color: var(--lavender-950);
+      background: white;
+      border-color: white;
+    }
+
+    .hero-note {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      margin-top: 40px;
+
+      color: rgba(255,255,255,.65);
+      font-size: .78rem;
+    }
+
+    .hero-note i {
+      color: #d9c6e2;
+      font-size: 1rem;
+    }
+
+
+    /* =========================================================
+       BENEFIT BAR
+    ========================================================= */
+
+    .benefit-bar {
+      background: var(--lavender-950);
+      color: white;
+    }
+
+    .benefit-item {
+      min-height: 130px;
+
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      padding: 25px 20px;
+
+      border-right: 1px solid rgba(255,255,255,.1);
+    }
+
+    .benefit-item:last-child {
+      border-right: 0;
+    }
+
+    .benefit-icon {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+
+      display: grid;
+      place-items: center;
+
+      color: #d7c3df;
+      background: rgba(255,255,255,.08);
+
+      border-radius: 50%;
+      font-size: 1.2rem;
+    }
+
+    .benefit-item h3 {
+      margin: 0 0 3px;
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    .benefit-item p {
+      margin: 0;
+      color: rgba(255,255,255,.55);
+      font-size: .76rem;
+    }
+
+
+    /* =========================================================
+       ABOUT
+    ========================================================= */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 70px;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+      padding: 0 30px 30px 0;
+    }
+
+    .about-visual::after {
+      content: "";
+
+      position: absolute;
+      right: 0;
+      bottom: 0;
+
+      width: 70%;
+      height: 65%;
+
+      background: var(--lavender-100);
+      border-radius: var(--radius-lg);
+
+      z-index: 0;
+    }
+
+    .about-image {
+      position: relative;
+      z-index: 1;
+
+      width: 100%;
+      height: 570px;
+
+      object-fit: cover;
+
+      border-radius: var(--radius-lg);
+    }
+
+    .about-badge {
+      position: absolute;
+      z-index: 2;
+      left: -20px;
+      bottom: 65px;
+
+      width: 120px;
+      height: 120px;
+
+      display: grid;
+      place-items: center;
+
+      text-align: center;
+
+      color: white;
+      background: var(--lavender-700);
+
+      border-radius: 50%;
+      box-shadow: var(--shadow-md);
+
+      font-size: .72rem;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .about-badge i {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 1.25rem;
+    }
+
+    .about-content {
+      max-width: 580px;
+    }
+
+    .about-content > p {
+      margin-bottom: 15px;
+      color: var(--muted);
+    }
+
+    .features {
+      display: grid;
+      gap: 17px;
+      margin-top: 30px;
+    }
+
+    .feature {
+      display: flex;
+      gap: 14px;
+    }
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      flex: 0 0 44px;
+
+      display: grid;
+      place-items: center;
+
+      color: var(--lavender-700);
+      background: var(--lavender-100);
+
+      border-radius: 50%;
+    }
+
+    .feature h3 {
+      margin: 0 0 2px;
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .79rem;
+    }
+
+
+    /* =========================================================
+       SERVICES
+    ========================================================= */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      position: relative;
+      height: 100%;
+
+      display: flex;
+      flex-direction: column;
+
+      padding: 32px;
+
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+
+      box-shadow: var(--shadow-sm);
+
+      overflow: hidden;
+
+      transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-7px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card.featured {
+      color: white;
+      background: var(--lavender-900);
+      border-color: var(--lavender-900);
+    }
+
+    .service-number {
+      position: absolute;
+      top: 8px;
+      right: 20px;
+
+      color: rgba(103,84,119,.08);
+
+      font-family: "Playfair Display", serif;
+      font-size: 5rem;
+      line-height: 1;
+    }
+
+    .featured .service-number {
+      color: rgba(255,255,255,.06);
+    }
+
+    .service-icon {
+      width: 55px;
+      height: 55px;
+
+      display: grid;
+      place-items: center;
+
+      margin-bottom: 25px;
+
+      color: var(--lavender-700);
+      background: var(--lavender-100);
+
+      border-radius: 16px;
+
+      font-size: 1.25rem;
+    }
+
+    .featured .service-icon {
+      color: #ddc9e6;
+      background: rgba(255,255,255,.1);
+    }
+
+    .service-card h3 {
+      margin: 0 0 10px;
+
+      font-family: "Playfair Display", serif;
+      font-size: 1.45rem;
+      line-height: 1.2;
+    }
+
+    .service-card > p {
+      margin: 0 0 25px;
+
+      color: var(--muted);
+      font-size: .83rem;
+    }
+
+    .featured > p {
+      color: rgba(255,255,255,.68);
+    }
+
+    .service-meta {
+      margin-top: auto;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      padding-top: 18px;
+
+      border-top: 1px solid var(--border);
+
+      font-size: .76rem;
+      font-weight: 600;
+    }
+
+    .featured .service-meta {
+      border-color: rgba(255,255,255,.13);
+    }
+
+    .service-price {
+      color: var(--lavender-700);
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .featured .service-price {
+      color: #dfc9e7;
+    }
+
+
+    /* =========================================================
+       EXPERIENCE
+    ========================================================= */
+
+    .experience {
+      position: relative;
+
+      color: white;
+
+      background:
+        linear-gradient(
+          rgba(48, 38, 56, .82),
+          rgba(48, 38, 56, .82)
+        ),
+        url("https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=2000&q=85")
+        center / cover no-repeat;
+    }
+
+    .experience-content {
+      width: min(100%, 780px);
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .experience .eyebrow {
+      color: #d9c7e1;
+    }
+
+    .experience h2 {
+      margin: 16px 0 20px;
+
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.7rem, 5vw, 4.5rem);
+      line-height: 1.05;
+      letter-spacing: -.04em;
+    }
+
+    .experience h2 em {
+      color: #d8c3e0;
+    }
+
+    .experience p {
+      max-width: 650px;
+      margin: 0 auto 30px;
+
+      color: rgba(255,255,255,.7);
+    }
+
+
+    /* =========================================================
+       PRICING
+    ========================================================= */
+
+    .price-table {
+      overflow: hidden;
+
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+
+      box-shadow: var(--shadow-sm);
+    }
+
+    .price-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 25px;
+      align-items: center;
+
+      padding: 24px 30px;
+
+      border-bottom: 1px solid var(--lavender-100);
+    }
+
+    .price-row:last-child {
+      border-bottom: 0;
+    }
+
+    .price-name {
+      margin-bottom: 3px;
+
+      color: var(--lavender-900);
+      font-family: "Playfair Display", serif;
+      font-size: 1.15rem;
+    }
+
+    .price-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: .76rem;
+    }
+
+    .price {
+      color: var(--lavender-700);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+
+    /* =========================================================
+       TESTIMONIALS
+    ========================================================= */
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .testimonial {
+      height: 100%;
+
+      padding: 32px;
+
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stars {
+      margin-bottom: 20px;
+      color: #aa8854;
+      letter-spacing: 3px;
+      font-size: .8rem;
+    }
+
+    .testimonial blockquote {
+      margin: 0 0 25px;
+
+      color: var(--lavender-900);
+      font-family: "Playfair Display", serif;
+      font-size: 1.08rem;
+      line-height: 1.6;
+    }
+
+    .person {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .person img {
+      width: 42px;
+      height: 42px;
+
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .person strong {
+      display: block;
+      font-size: .8rem;
+    }
+
+    .person span {
+      color: var(--muted);
+      font-size: .7rem;
+    }
+
+
+    /* =========================================================
+       GALLERY
+    ========================================================= */
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 15px;
+    }
+
+    .gallery-column {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .gallery-item {
+      position: relative;
+      min-height: 300px;
+      overflow: hidden;
+      border-radius: 20px;
+    }
+
+    .gallery-item.large {
+      min-height: 500px;
+    }
+
+    .gallery-item img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-label {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      left: 18px;
+
+      padding: 11px 15px;
+
+      color: white;
+      background: rgba(48,38,56,.68);
+
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 12px;
+
+      font-size: .75rem;
+
+      backdrop-filter: blur(10px);
+    }
+
+
+    /* =========================================================
+       BOOKING
+    ========================================================= */
+
+    .booking {
+      color: white;
+      background: var(--lavender-900);
+    }
+
+    .booking-layout {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .booking-content {
+      max-width: 480px;
+    }
+
+    .booking-content .eyebrow {
+      color: #d9c5e1;
+    }
+
+    .booking-content h2 {
+      margin: 16px 0 20px;
+
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.7rem, 5vw, 4.3rem);
+      line-height: 1.05;
+      letter-spacing: -.04em;
+    }
+
+    .booking-content h2 em {
+      color: #d6c0df;
+    }
+
+    .booking-content > p {
+      color: rgba(255,255,255,.67);
+    }
+
+    .booking-perks {
+      display: grid;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .booking-perk {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      color: rgba(255,255,255,.75);
+      font-size: .8rem;
+    }
+
+    .booking-perk i {
+      color: #d9c5e1;
+    }
+
+    .booking-card {
+      padding: 38px;
+
+      color: var(--text);
+      background: white;
+
+      border-radius: var(--radius-lg);
+
+      box-shadow: 0 30px 80px rgba(0,0,0,.2);
+    }
+
+    .booking-card h3 {
+      margin: 0 0 25px;
+
+      color: var(--lavender-900);
+      font-family: "Playfair Display", serif;
+      font-size: 1.8rem;
+    }
+
+    .form-label {
+      margin-bottom: 6px;
+
+      color: #554d57;
+      font-size: .76rem;
+      font-weight: 700;
+    }
+
+    .form-control,
+    .form-select {
+      min-height: 49px;
+
+      border: 1px solid #ddd5e1;
+      border-radius: 11px;
+
+      font-size: .83rem;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--lavender-500);
+      box-shadow: 0 0 0 .22rem rgba(146,124,163,.14);
+    }
+
+    textarea.form-control {
+      min-height: 105px;
+    }
+
+
+    /* =========================================================
+       FAQ
+    ========================================================= */
+
+    .faq-container {
+      max-width: 850px;
+      margin-inline: auto;
+    }
+
+    .accordion-item {
+      margin-bottom: 10px;
+
+      background: white;
+      border: 1px solid var(--border) !important;
+      border-radius: 14px !important;
+
+      overflow: hidden;
+    }
+
+    .accordion-button {
+      padding: 20px 22px;
+
+      color: var(--lavender-900);
+      background: white;
+
+      font-size: .88rem;
+      font-weight: 700;
+
+      box-shadow: none !important;
+    }
+
+    .accordion-button:not(.collapsed) {
+      color: var(--lavender-700);
+      background: var(--lavender-50);
+    }
+
+    .accordion-body {
+      padding: 0 22px 22px;
+
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+
+    /* =========================================================
+       NEWSLETTER
+    ========================================================= */
+
+    .newsletter {
+      background: var(--sage-100);
+    }
+
+    .newsletter-content {
+      max-width: 720px;
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .newsletter h2 {
+      margin: 14px 0 15px;
+
+      color: var(--lavender-950);
+      font-family: "Playfair Display", serif;
+      font-size: clamp(2.4rem, 5vw, 3.7rem);
+      line-height: 1.05;
+    }
+
+    .newsletter h2 em {
+      color: var(--lavender-600);
+    }
+
+    .newsletter p {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .newsletter-form {
+      max-width: 550px;
+      margin: 25px auto 0;
+    }
+
+    .newsletter-form .form-control {
+      min-height: 52px;
+      border-radius: 999px 0 0 999px;
+      padding-left: 20px;
+    }
+
+    .newsletter-form .btn {
+      min-width: 125px;
+      border-radius: 0 999px 999px 0;
+    }
+
+
+    /* =========================================================
+       CONTACT
+    ========================================================= */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .contact-card {
+      height: 100%;
+      padding: 30px;
+
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-icon {
+      width: 48px;
+      height: 48px;
+
+      display: grid;
+      place-items: center;
+
+      margin-bottom: 17px;
+
+      color: var(--lavender-700);
+      background: var(--lavender-100);
+
+      border-radius: 14px;
+    }
+
+    .contact-card h3 {
+      margin: 0 0 8px;
+
+      color: var(--lavender-900);
+      font-family: "Playfair Display", serif;
+      font-size: 1.2rem;
+    }
+
+    .contact-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .8rem;
+    }
+
+    .contact-card a {
+      color: var(--muted);
+    }
+
+    .contact-card a:hover {
+      color: var(--lavender-700);
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    footer {
+      padding: 70px 0 25px;
+      color: white;
+      background: var(--lavender-950);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.8fr 1fr 1fr 1.3fr;
+      gap: 45px;
+    }
+
+    .footer-brand {
+      margin-bottom: 15px;
+
+      color: white;
+      font-family: "Playfair Display", serif;
+      font-size: 1.55rem;
+    }
+
+    .footer-description {
+      max-width: 350px;
+      margin: 0;
+
+      color: rgba(255,255,255,.53);
+      font-size: .78rem;
+    }
+
+    .footer-title {
+      margin-bottom: 16px;
+
+      color: #d7c6df;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 8px;
+
+      padding: 0;
+      margin: 0;
+
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,.55);
+      font-size: .78rem;
+      transition: color var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .socials {
+      display: flex;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .social {
+      width: 37px;
+      height: 37px;
+
+      display: grid;
+      place-items: center;
+
+      color: rgba(255,255,255,.65);
+
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 50%;
+
+      transition: var(--transition);
+    }
+
+    .social:hover {
+      color: white;
+      background: var(--lavender-700);
+      border-color: var(--lavender-700);
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      margin-top: 55px;
+      padding-top: 20px;
+
+      color: rgba(255,255,255,.38);
+      font-size: .7rem;
+
+      border-top: 1px solid rgba(255,255,255,.1);
+    }
+
+
+    /* =========================================================
+       BACK TO TOP
+    ========================================================= */
+
+    .back-top {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 1000;
+
+      width: 45px;
+      height: 45px;
+
+      display: grid;
+      place-items: center;
+
+      color: white;
+      background: var(--lavender-700);
+
+      border: 0;
+      border-radius: 50%;
+
+      box-shadow: 0 10px 25px rgba(48,38,56,.2);
+
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+
+      transition: var(--transition);
+    }
+
+    .back-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+
+    /* =========================================================
+       REVEAL
+    ========================================================= */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition:
+        opacity .65s ease,
+        transform .65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+    @media (max-width: 1199.98px) {
+
+      .about-grid {
+        gap: 45px;
+      }
+
+      .booking-layout {
+        gap: 45px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+      }
+
+      .footer-grid > :last-child {
+        grid-column: span 3;
+      }
+
+    }
+
+
+    @media (max-width: 991.98px) {
+
+      .container-xl-custom {
+        width: min(100% - 32px, 1240px);
+      }
+
+      .site-navbar {
+        min-height: 72px;
+      }
+
+      .navbar-collapse {
+        padding: 15px 0 20px;
+      }
+
+      .navbar-nav {
+        align-items: stretch;
+      }
+
+      .navbar .nav-link {
+        padding: 11px 0 !important;
+      }
+
+      .navbar .nav-link::after {
+        left: 0;
+        right: auto;
+        width: 30px;
+        bottom: 4px;
+      }
+
+      .navbar .btn-lavender {
+        width: 100%;
+        margin-top: 8px;
+      }
+
+      .hero {
+        min-height: 700px;
+      }
+
+      .benefit-item {
+        min-height: 105px;
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,.1);
+      }
+
+      .benefit-item:last-child {
+        border-bottom: 0;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+      }
+
+      .about-content {
+        max-width: none;
+      }
+
+      .about-image {
+        height: 520px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .testimonial-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .testimonial {
+        min-height: auto;
+      }
+
+      .booking-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+      }
+
+      .booking-content {
+        max-width: 700px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid > :last-child {
+        grid-column: span 2;
+      }
+
+    }
+
+
+    @media (max-width: 767.98px) {
+
+      .section {
+        padding: 70px 0;
+      }
+
+      .container-xl-custom {
+        width: min(100% - 28px, 1240px);
+      }
+
+      .hero {
+        min-height: 680px;
+
+        background-position: 65% center;
+      }
+
+      .hero-content {
+        padding-top: 80px;
+      }
+
+      .hero h1 {
+        font-size: clamp(3rem, 16vw, 4.6rem);
+      }
+
+      .hero-text {
+        font-size: .94rem;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-buttons a {
+        width: 100%;
+      }
+
+      .hero-note {
+        align-items: flex-start;
+      }
+
+      .section-heading {
+        margin-bottom: 38px;
+      }
+
+      .section-heading h2 {
+        font-size: 2.7rem;
+      }
+
+      .about-visual {
+        padding: 0 18px 18px 0;
+      }
+
+      .about-image {
+        height: 430px;
+        border-radius: 24px;
+      }
+
+      .about-badge {
+        left: -3px;
+        bottom: 40px;
+
+        width: 100px;
+        height: 100px;
+
+        font-size: .65rem;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        padding: 28px;
+      }
+
+      .price-row {
+        grid-template-columns: 1fr;
+        gap: 7px;
+        padding: 21px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-item,
+      .gallery-item.large {
+        min-height: 300px;
+      }
+
+      .booking-card {
+        padding: 25px;
+      }
+
+      .newsletter-form .input-group {
+        display: block;
+      }
+
+      .newsletter-form .form-control,
+      .newsletter-form .btn {
+        width: 100%;
+        border-radius: 999px;
+      }
+
+      .newsletter-form .btn {
+        margin-top: 8px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+      }
+
+      .footer-grid > :last-child {
+        grid-column: span 2;
+      }
+
+    }
+
+
+    @media (max-width: 480px) {
+
+      .container-xl-custom {
+        width: min(100% - 24px, 1240px);
+      }
+
+      .brand {
+        font-size: 1.15rem;
+      }
+
+      .brand-icon {
+        width: 36px;
+        height: 36px;
+        flex-basis: 36px;
+      }
+
+      .hero {
+        min-height: 650px;
+      }
+
+      .hero h1 {
+        font-size: 3.25rem;
+      }
+
+      .hero-note {
+        font-size: .7rem;
+      }
+
+      .benefit-item {
+        padding: 20px 10px;
+      }
+
+      .booking-card {
+        padding: 21px;
+      }
+
+      .booking-card h3 {
+        font-size: 1.55rem;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid > :last-child {
+        grid-column: auto;
+      }
+
+      .footer-bottom {
+        text-align: center;
+      }
+
+    }
+
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+
+    }
+
+  </style>
+
+
+  <!-- =========================================================
+       SEO STRUCTURED DATA
+  ========================================================= -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Lavender Wellness",
+    "description": "A peaceful natural wellness and spa sanctuary.",
+    "url": "https://www.example.com/",
+    "telephone": "+91-98765-43210",
+    "priceRange": "₹₹",
+    "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=85",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Serenity Lane",
+      "addressLocality": "Your City",
+      "addressRegion": "Your State",
+      "postalCode": "000000",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Sa 09:00-20:00"
+  }
+  </script>
+
+</head>
+
+
+<body>
+
+  <a href="#main-content" class="skip-link">
+    Skip to main content
+  </a>
+
+
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================= -->
+
+  <header>
+
+    <nav
+      id="siteNavbar"
+      class="navbar navbar-expand-lg fixed-top site-navbar"
+      aria-label="Main navigation"
+    >
+
+      <div class="container-xl-custom">
+
+        <a
+          href="#home"
+          class="brand"
+          aria-label="Lavender Wellness home"
+        >
+
+          <span class="brand-icon">
+            <i class="bi bi-flower1" aria-hidden="true"></i>
+          </span>
+
+          <span>Lavender Wellness</span>
+
+        </a>
+
+
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Open navigation"
+        >
+          <i class="bi bi-list fs-2 text-dark"></i>
+        </button>
+
+
+        <div
+          id="mainNav"
+          class="collapse navbar-collapse"
+        >
+
+          <ul class="navbar-nav ms-auto">
+
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">
+                Home
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">
+                Our Story
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#services">
+                Treatments
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#experience">
+                Experience
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">
+                FAQ
+              </a>
+            </li>
+
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-lavender" href="#booking">
+                Book a Visit
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+  <!-- =========================================================
+       MAIN
+  ========================================================= -->
+
+  <main id="main-content">
+
+
+    <!-- HERO -->
+
+    <section id="home" class="hero">
+
+      <div class="container-xl-custom">
+
+        <div class="hero-content reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            A quieter way to feel well
+          </div>
+
+          <h1>
+            Come back to
+            <em>yourself.</em>
+          </h1>
+
+          <p class="hero-text">
+            A peaceful sanctuary for body, mind and spirit.
+            Slow down, breathe deeply and let nature-inspired
+            wellness restore your balance.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a href="#booking" class="btn btn-lavender">
+              Reserve Your Moment
+              <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+            <a href="#services" class="hero-outline">
+              Explore Treatments
+            </a>
+
+          </div>
+
+          <div class="hero-note">
+            <i class="bi bi-flower1"></i>
+            Thoughtful treatments · Natural rituals · Gentle care
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- BENEFITS -->
+
+    <section class="benefit-bar">
+
+      <div class="container-xl-custom">
+
+        <div class="row g-0">
+
+          <div class="col-lg-3 col-md-6">
+
+            <div class="benefit-item">
+
+              <div class="benefit-icon">
+                <i class="bi bi-flower1"></i>
+              </div>
+
+              <div>
+                <h3>Nature Inspired</h3>
+                <p>Botanical rituals and gentle ingredients.</p>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-lg-3 col-md-6">
+
+            <div class="benefit-item">
+
+              <div class="benefit-icon">
+                <i class="bi bi-heart"></i>
+              </div>
+
+              <div>
+                <h3>Whole-Person Care</h3>
+                <p>Wellness that considers your complete self.</p>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-lg-3 col-md-6">
+
+            <div class="benefit-item">
+
+              <div class="benefit-icon">
+                <i class="bi bi-stars"></i>
+              </div>
+
+              <div>
+                <h3>Quiet Luxury</h3>
+                <p>Beautiful details without the noise.</p>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-lg-3 col-md-6">
+
+            <div class="benefit-item">
+
+              <div class="benefit-icon">
+                <i class="bi bi-cup-hot"></i>
+              </div>
+
+              <div>
+                <h3>Slow Living</h3>
+                <p>Time to pause, breathe and simply be.</p>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section id="about" class="section section-soft">
+
+      <div class="container-xl-custom">
+
+        <div class="about-grid">
+
+          <div class="about-visual reveal">
+
+            <img
+              class="about-image"
+              src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=1200&q=85"
+              alt="Peaceful spa treatment room"
+              loading="lazy"
+            >
+
+            <div class="about-badge">
+              <div>
+                <i class="bi bi-flower1"></i>
+                Since<br>
+                2016
+              </div>
+            </div>
+
+          </div>
+
+
+          <div class="about-content reveal">
+
+            <div class="section-heading">
+
+              <div class="eyebrow">
+                <span class="eyebrow-line"></span>
+                Our philosophy
+              </div>
+
+              <h2>
+                Wellness should feel
+                <em>like coming home.</em>
+              </h2>
+
+            </div>
+
+            <p>
+              Lavender Wellness was created around a simple idea:
+              caring for yourself should never feel like another
+              task on your list.
+            </p>
+
+            <p>
+              Our spaces, treatments and rituals are intentionally
+              designed to help you slow down. We combine traditional
+              wellness practices with modern spa care, botanical
+              ingredients and genuine human connection.
+            </p>
+
+
+            <div class="features">
+
+              <div class="feature">
+
+                <div class="feature-icon">
+                  <i class="bi bi-leaf"></i>
+                </div>
+
+                <div>
+                  <h3>Plant-led rituals</h3>
+                  <p>
+                    Thoughtfully selected botanical oils,
+                    herbs and natural aromas.
+                  </p>
+                </div>
+
+              </div>
+
+
+              <div class="feature">
+
+                <div class="feature-icon">
+                  <i class="bi bi-moon-stars"></i>
+                </div>
+
+                <div>
+                  <h3>Peaceful environment</h3>
+                  <p>
+                    Soft light, calming textures and space
+                    to breathe.
+                  </p>
+                </div>
+
+              </div>
+
+
+              <div class="feature">
+
+                <div class="feature-icon">
+                  <i class="bi bi-person-heart"></i>
+                </div>
+
+                <div>
+                  <h3>Personal attention</h3>
+                  <p>
+                    Every visit begins with listening to
+                    what you need today.
+                  </p>
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <a
+              href="#booking"
+              class="btn btn-lavender mt-4"
+            >
+              Begin Your Wellness Journey
+              <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section id="services" class="section">
+
+      <div class="container-xl-custom">
+
+        <div class="section-heading center reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Our treatments
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h2>
+            Rituals for your
+            <em>whole self.</em>
+          </h2>
+
+          <p>
+            Choose a treatment that meets you where you are,
+            whether you need deep restoration, gentle renewal
+            or simply an hour to breathe.
+          </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+          <article class="service-card reveal">
+
+            <span class="service-number">01</span>
+
+            <div class="service-icon">
+              <i class="bi bi-droplet-half"></i>
+            </div>
+
+            <h3>Lavender Calm Massage</h3>
+
+            <p>
+              A slow, flowing full-body massage with lavender
+              essential oil to encourage deep relaxation.
+            </p>
+
+            <div class="service-meta">
+              <span>60 minutes</span>
+              <span class="service-price">₹2,800</span>
+            </div>
+
+          </article>
+
+
+          <article class="service-card featured reveal">
+
+            <span class="service-number">02</span>
+
+            <div class="service-icon">
+              <i class="bi bi-stars"></i>
+            </div>
+
+            <h3>Botanical Glow Facial</h3>
+
+            <p>
+              A nourishing facial ritual combining gentle
+              exfoliation, botanical masks and facial massage.
+            </p>
+
+            <div class="service-meta">
+              <span>75 minutes</span>
+              <span class="service-price">₹3,400</span>
+            </div>
+
+          </article>
+
+
+          <article class="service-card reveal">
+
+            <span class="service-number">03</span>
+
+            <div class="service-icon">
+              <i class="bi bi-sunrise"></i>
+            </div>
+
+            <h3>Mindful Reset</h3>
+
+            <p>
+              A restorative combination of massage,
+              aromatherapy and guided breathwork.
+            </p>
+
+            <div class="service-meta">
+              <span>90 minutes</span>
+              <span class="service-price">₹4,200</span>
+            </div>
+
+          </article>
+
+
+          <article class="service-card reveal">
+
+            <span class="service-number">04</span>
+
+            <div class="service-icon">
+              <i class="bi bi-flower2"></i>
+            </div>
+
+            <h3>Head & Scalp Ritual</h3>
+
+            <p>
+              A soothing scalp treatment designed to release
+              tension around the head, neck and shoulders.
+            </p>
+
+            <div class="service-meta">
+              <span>45 minutes</span>
+              <span class="service-price">₹2,100</span>
+            </div>
+
+          </article>
+
+
+          <article class="service-card reveal">
+
+            <span class="service-number">05</span>
+
+            <div class="service-icon">
+              <i class="bi bi-water"></i>
+            </div>
+
+            <h3>Purifying Body Ritual</h3>
+
+            <p>
+              A renewing body treatment with botanical
+              exfoliation, warm oils and hydrating care.
+            </p>
+
+            <div class="service-meta">
+              <span>80 minutes</span>
+              <span class="service-price">₹3,700</span>
+            </div>
+
+          </article>
+
+
+          <article class="service-card reveal">
+
+            <span class="service-number">06</span>
+
+            <div class="service-icon">
+              <i class="bi bi-cup-hot"></i>
+            </div>
+
+            <h3>Tea & Stillness</h3>
+
+            <p>
+              A gentle wellness pause with herbal tea,
+              guided breathing and quiet reflection.
+            </p>
+
+            <div class="service-meta">
+              <span>30 minutes</span>
+              <span class="service-price">₹1,200</span>
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- EXPERIENCE -->
+
+    <section id="experience" class="section experience">
+
+      <div class="container-xl-custom">
+
+        <div class="experience-content reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            The Lavender experience
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h2>
+            Leave the outside world
+            <em>at the door.</em>
+          </h2>
+
+          <p>
+            From the moment you arrive, every detail is designed
+            to encourage you to slow down. Warm herbal tea.
+            Soft lavender notes. Quiet rooms. Unhurried care.
+          </p>
+
+          <a href="#booking" class="hero-outline">
+            Plan Your Escape
+            <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PRICING -->
+
+    <section class="section section-soft">
+
+      <div class="container-xl-custom">
+
+        <div class="section-heading reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Treatment menu
+          </div>
+
+          <h2>
+            Choose your
+            <em>moment.</em>
+          </h2>
+
+          <p>
+            All treatments begin with a short consultation
+            so we can tailor your experience.
+          </p>
+
+        </div>
+
+
+        <div class="price-table reveal">
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">
+                Lavender Calm Massage
+              </div>
+              <p class="price-desc">
+                Relaxation-focused full body massage · 60 min
+              </p>
+            </div>
+            <div class="price">₹2,800</div>
+          </div>
+
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">
+                Botanical Glow Facial
+              </div>
+              <p class="price-desc">
+                Botanical facial ritual · 75 min
+              </p>
+            </div>
+            <div class="price">₹3,400</div>
+          </div>
+
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">
+                Mindful Reset
+              </div>
+              <p class="price-desc">
+                Massage + aromatherapy + breathwork · 90 min
+              </p>
+            </div>
+            <div class="price">₹4,200</div>
+          </div>
+
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">
+                Head & Scalp Ritual
+              </div>
+              <p class="price-desc">
+                Scalp, neck and shoulder release · 45 min
+              </p>
+            </div>
+            <div class="price">₹2,100</div>
+          </div>
+
+
+          <div class="price-row">
+            <div>
+              <div class="price-name">
+                Purifying Body Ritual
+              </div>
+              <p class="price-desc">
+                Botanical exfoliation + hydration · 80 min
+              </p>
+            </div>
+            <div class="price">₹3,700</div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- TESTIMONIALS -->
+
+    <section class="section">
+
+      <div class="container-xl-custom">
+
+        <div class="section-heading center reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Kind words
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h2>
+            A little more
+            <em>peace.</em>
+          </h2>
+
+          <p>
+            The best wellness experiences stay with you
+            long after you leave.
+          </p>
+
+        </div>
+
+
+        <div class="testimonial-grid">
+
+
+          <article class="testimonial reveal">
+
+            <div class="stars">
+              ★★★★★
+            </div>
+
+            <blockquote>
+              “The moment I walked in, I felt my shoulders
+              drop. Everything was beautiful, quiet and
+              incredibly thoughtful.”
+            </blockquote>
+
+            <div class="person">
+
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80"
+                alt=""
+                loading="lazy"
+              >
+
+              <div>
+                <strong>Ananya M.</strong>
+                <span>Regular guest</span>
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <article class="testimonial reveal">
+
+            <div class="stars">
+              ★★★★★
+            </div>
+
+            <blockquote>
+              “The Mindful Reset was exactly what I needed.
+              I left feeling lighter, calmer and genuinely
+              rested.”
+            </blockquote>
+
+            <div class="person">
+
+              <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80"
+                alt=""
+                loading="lazy"
+              >
+
+              <div>
+                <strong>Rohan K.</strong>
+                <span>Wellness guest</span>
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <article class="testimonial reveal">
+
+            <div class="stars">
+              ★★★★★
+            </div>
+
+            <blockquote>
+              “The attention to detail is exceptional.
+              Lavender Wellness has become my little
+              monthly ritual.”
+            </blockquote>
+
+            <div class="person">
+
+              <img
+                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80"
+                alt=""
+                loading="lazy"
+              >
+
+              <div>
+                <strong>Maya S.</strong>
+                <span>Monthly guest</span>
+              </div>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- GALLERY -->
+
+    <section class="section section-soft">
+
+      <div class="container-xl-custom">
+
+        <div class="section-heading center reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            A glimpse inside
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h2>
+            Soft spaces.
+            <em>Slow moments.</em>
+          </h2>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+
+          <div class="gallery-column">
+
+            <div class="gallery-item large reveal">
+
+              <img
+                src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1000&q=85"
+                alt="Relaxing massage treatment"
+                loading="lazy"
+              >
+
+              <div class="gallery-label">
+                Restorative massage
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="gallery-column">
+
+            <div class="gallery-item reveal">
+
+              <img
+                src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1000&q=85"
+                alt="Natural wellness environment"
+                loading="lazy"
+              >
+
+              <div class="gallery-label">
+                Natural rituals
+              </div>
+
+            </div>
+
+
+            <div class="gallery-item reveal">
+
+              <img
+                src="https://images.unsplash.com/photo-1596178060810-72e0f3b4f2c1?auto=format&fit=crop&w=1000&q=85"
+                alt="Calm spa interior"
+                loading="lazy"
+              >
+
+              <div class="gallery-label">
+                Quiet corners
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="gallery-column">
+
+            <div class="gallery-item large reveal">
+
+              <img
+                src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85"
+                alt="Peaceful spa interior"
+                loading="lazy"
+              >
+
+              <div class="gallery-label">
+                Your time to breathe
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- BOOKING -->
+
+    <section id="booking" class="section booking">
+
+      <div class="container-xl-custom">
+
+        <div class="booking-layout">
+
+
+          <div class="booking-content reveal">
+
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span>
+              Your moment starts here
+            </div>
+
+            <h2>
+              Make space for
+              <em>yourself.</em>
+            </h2>
+
+            <p>
+              Tell us what you need and we'll help you find
+              the right treatment and time for your visit.
+            </p>
+
+
+            <div class="booking-perks">
+
+              <div class="booking-perk">
+                <i class="bi bi-check-circle-fill"></i>
+                Personalised treatment recommendations
+              </div>
+
+              <div class="booking-perk">
+                <i class="bi bi-check-circle-fill"></i>
+                Complimentary herbal tea
+              </div>
+
+              <div class="booking-perk">
+                <i class="bi bi-check-circle-fill"></i>
+                Private, peaceful treatment rooms
+              </div>
+
+              <div class="booking-perk">
+                <i class="bi bi-check-circle-fill"></i>
+                Flexible appointment times
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="booking-card reveal">
+
+            <h3>
+              Request an appointment
+            </h3>
+
+            <form id="bookingForm" novalidate>
+
+              <div class="row g-3">
+
+
+                <div class="col-md-6">
+
+                  <label
+                    class="form-label"
+                    for="name"
+                  >
+                    Your name
+                  </label>
+
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    class="form-control"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                    required
+                  >
+
+                  <div class="invalid-feedback">
+                    Please enter your name.
+                  </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                  <label
+                    class="form-label"
+                    for="phone"
+                  >
+                    Phone
+                  </label>
+
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    class="form-control"
+                    placeholder="+91"
+                    autocomplete="tel"
+                    required
+                  >
+
+                  <div class="invalid-feedback">
+                    Please enter your phone number.
+                  </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                  <label
+                    class="form-label"
+                    for="email"
+                  >
+                    Email
+                  </label>
+
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    class="form-control"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  >
+
+                  <div class="invalid-feedback">
+                    Please enter a valid email.
+                  </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                  <label
+                    class="form-label"
+                    for="service"
+                  >
+                    Treatment
+                  </label>
+
+                  <select
+                    id="service"
+                    name="service"
+                    class="form-select"
+                    required
+                  >
+
+                    <option value="" selected disabled>
+                      Choose treatment
+                    </option>
+
+                    <option>
+                      Lavender Calm Massage
+                    </option>
+
+                    <option>
+                      Botanical Glow Facial
+                    </option>
+
+                    <option>
+                      Mindful Reset
+                    </option>
+
+                    <option>
+                      Head & Scalp Ritual
+                    </option>
+
+                    <option>
+                      Purifying Body Ritual
+                    </option>
+
+                  </select>
+
+                  <div class="invalid-feedback">
+                    Please choose a treatment.
+                  </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                  <label
+                    class="form-label"
+                    for="date"
+                  >
+                    Preferred date
+                  </label>
+
+                  <input
+                    id="date"
+                    name="date"
+                    type="date"
+                    class="form-control"
+                    required
+                  >
+
+                  <div class="invalid-feedback">
+                    Please select a date.
+                  </div>
+
+                </div>
+
+
+                <div class="col-md-6">
+
+                  <label
+                    class="form-label"
+                    for="time"
+                  >
+                    Preferred time
+                  </label>
+
+                  <select
+                    id="time"
+                    name="time"
+                    class="form-select"
+                    required
+                  >
+
+                    <option value="" selected disabled>
+                      Choose time
+                    </option>
+
+                    <option>09:00 AM</option>
+                    <option>10:30 AM</option>
+                    <option>12:00 PM</option>
+                    <option>02:00 PM</option>
+                    <option>03:30 PM</option>
+                    <option>05:00 PM</option>
+                    <option>06:30 PM</option>
+
+                  </select>
+
+                  <div class="invalid-feedback">
+                    Please choose a time.
+                  </div>
+
+                </div>
+
+
+                <div class="col-12">
+
+                  <label
+                    class="form-label"
+                    for="message"
+                  >
+                    Anything you'd like us to know?
+                  </label>
+
+                  <textarea
+                    id="message"
+                    name="message"
+                    class="form-control"
+                    placeholder="Tell us about your wellness goals..."
+                  ></textarea>
+
+                </div>
+
+
+                <div class="col-12">
+
+                  <button
+                    class="btn btn-lavender w-100"
+                    type="submit"
+                  >
+                    Request My Appointment
+                    <i class="bi bi-arrow-right ms-2"></i>
+                  </button>
+
+                </div>
+
+              </div>
+
+            </form>
+
+
+            <div
+              id="bookingSuccess"
+              class="alert alert-success mt-4 d-none"
+              role="status"
+            >
+              Thank you. Your appointment request has been
+              received. Our team will contact you shortly.
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FAQ -->
+
+    <section id="faq" class="section">
+
+      <div class="container-xl-custom">
+
+        <div class="section-heading center reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Good to know
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h2>
+            Your questions,
+            <em>answered.</em>
+          </h2>
+
+        </div>
+
+
+        <div class="faq-container reveal">
+
+          <div class="accordion" id="faqAccordion">
+
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header">
+
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq1"
+                  aria-expanded="true"
+                >
+                  How early should I arrive?
+                </button>
+
+              </h3>
+
+              <div
+                id="faq1"
+                class="accordion-collapse collapse show"
+                data-bs-parent="#faqAccordion"
+              >
+
+                <div class="accordion-body">
+                  We recommend arriving 10–15 minutes before
+                  your treatment so you have time to settle in,
+                  enjoy herbal tea and complete your consultation.
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header">
+
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq2"
+                >
+                  Can I customise my treatment?
+                </button>
+
+              </h3>
+
+              <div
+                id="faq2"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion"
+              >
+
+                <div class="accordion-body">
+                  Yes. Every treatment begins with a short
+                  conversation about how you're feeling and
+                  what you'd like from your visit.
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header">
+
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq3"
+                >
+                  What should I wear?
+                </button>
+
+              </h3>
+
+              <div
+                id="faq3"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion"
+              >
+
+                <div class="accordion-body">
+                  Comfortable clothing is ideal. For massage
+                  and body treatments, our therapists explain
+                  everything and ensure appropriate privacy.
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header">
+
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq4"
+                >
+                  Do you offer gift cards?
+                </button>
+
+              </h3>
+
+              <div
+                id="faq4"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion"
+              >
+
+                <div class="accordion-body">
+                  Yes. Gift cards can be arranged for individual
+                  treatments or customised wellness experiences.
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="accordion-item">
+
+              <h3 class="accordion-header">
+
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq5"
+                >
+                  What is your cancellation policy?
+                </button>
+
+              </h3>
+
+              <div
+                id="faq5"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion"
+              >
+
+                <div class="accordion-body">
+                  We kindly ask for at least 24 hours' notice
+                  when changing or cancelling an appointment.
+                </div>
+
+              </div>
+
+            </div>
+
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+
+    <section class="section newsletter">
+
+      <div class="container-xl-custom">
+
+        <div class="newsletter-content reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            The lavender letter
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h2>
+            A little calm,
+            <em>in your inbox.</em>
+          </h2>
+
+          <p>
+            Receive occasional wellness rituals, seasonal
+            self-care ideas and studio news. No noise.
+            Just good things.
+          </p>
+
+
+          <form
+            id="newsletterForm"
+            class="newsletter-form"
+          >
+
+            <div class="input-group">
+
+              <label
+                for="newsletterEmail"
+                class="visually-hidden"
+              >
+                Email address
+              </label>
+
+              <input
+                id="newsletterEmail"
+                type="email"
+                class="form-control"
+                placeholder="Your email address"
+                autocomplete="email"
+                required
+              >
+
+              <button
+                type="submit"
+                class="btn btn-lavender"
+              >
+                Subscribe
+              </button>
+
+            </div>
+
+          </form>
+
+
+          <div
+            id="newsletterMessage"
+            class="small text-success mt-3 d-none"
+            role="status"
+          >
+            You're on the list. Welcome to the Lavender circle.
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="section section-soft">
+
+      <div class="container-xl-custom">
+
+        <div class="section-heading center reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            Visit Lavender
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h2>
+            Come as you are.
+            <em>Stay awhile.</em>
+          </h2>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+          <div class="contact-card reveal">
+
+            <div class="contact-icon">
+              <i class="bi bi-geo-alt"></i>
+            </div>
+
+            <h3>Our sanctuary</h3>
+
+            <p>
+              123 Serenity Lane<br>
+              Your City, Your State 000000
+            </p>
+
+          </div>
+
+
+          <div class="contact-card reveal">
+
+            <div class="contact-icon">
+              <i class="bi bi-clock"></i>
+            </div>
+
+            <h3>Opening hours</h3>
+
+            <p>
+              Monday – Saturday<br>
+              9:00 AM – 8:00 PM<br>
+              Sunday · By appointment
+            </p>
+
+          </div>
+
+
+          <div class="contact-card reveal">
+
+            <div class="contact-icon">
+              <i class="bi bi-chat-heart"></i>
+            </div>
+
+            <h3>Let's talk</h3>
+
+            <p>
+              <a href="tel:+919876543210">
+                +91 98765 43210
+              </a>
+              <br>
+              <a href="mailto:hello@lavenderwellness.com">
+                hello@lavenderwellness.com
+              </a>
+            </p>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+
+  <footer>
+
+    <div class="container-xl-custom">
+
+      <div class="footer-grid">
+
+
+        <div>
+
+          <div class="footer-brand">
+            Lavender Wellness
+          </div>
+
+          <p class="footer-description">
+            A quiet sanctuary for body, mind and spirit.
+            Come slow down, breathe deeply and reconnect
+            with yourself.
+          </p>
+
+
+          <div class="socials">
+
+            <a
+              href="#"
+              class="social"
+              aria-label="Instagram"
+            >
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a
+              href="#"
+              class="social"
+              aria-label="Facebook"
+            >
+              <i class="bi bi-facebook"></i>
+            </a>
+
+            <a
+              href="#"
+              class="social"
+              aria-label="Pinterest"
+            >
+              <i class="bi bi-pinterest"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <div>
+
+          <div class="footer-title">
+            Explore
+          </div>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#about">Our Story</a>
+            </li>
+
+            <li>
+              <a href="#services">Treatments</a>
+            </li>
+
+            <li>
+              <a href="#experience">Experience</a>
+            </li>
+
+            <li>
+              <a href="#contact">Contact</a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div>
+
+          <div class="footer-title">
+            Support
+          </div>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#faq">FAQ</a>
+            </li>
+
+            <li>
+              <a href="#booking">Appointments</a>
+            </li>
+
+            <li>
+              <a href="#contact">Location</a>
+            </li>
+
+            <li>
+              <a href="#">Gift Cards</a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div>
+
+          <div class="footer-title">
+            Stay connected
+          </div>
+
+          <p class="footer-description">
+            Receive occasional notes about wellness,
+            seasonal rituals and studio news.
+          </p>
+
+          <a
+            href="#"
+            class="btn btn-outline-lavender mt-3"
+            style="color:#fff;border-color:rgba(255,255,255,.25);"
+          >
+            Join the Lavender Letter
+          </a>
+
+        </div>
+
+
+      </div>
+
+
+      <div class="footer-bottom">
+
+        <div class="row">
+
+          <div class="col-md-6">
+            © <span id="year"></span>
+            Lavender Wellness. All rights reserved.
+          </div>
+
+          <div class="col-md-6 text-md-end mt-2 mt-md-0">
+            Made with calm, care & intention.
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- BACK TO TOP -->
+
+  <button
+    id="backTop"
+    class="back-top"
+    type="button"
+    aria-label="Back to top"
+  >
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+
+  <!-- =========================================================
+       BOOTSTRAP JS
+  ========================================================= -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- =========================================================
+       CUSTOM JS
+  ========================================================= -->
+
+  <script>
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+      /* -------------------------------------------------------
+         YEAR
+      ------------------------------------------------------- */
+
+      document.getElementById("year").textContent =
+        new Date().getFullYear();
+
+
+      /* -------------------------------------------------------
+         NAVBAR SHADOW
+      ------------------------------------------------------- */
+
+      const navbar =
+        document.getElementById("siteNavbar");
+
+      function updateNavbar() {
+
+        if (window.scrollY > 20) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+
+      }
+
+      updateNavbar();
+
+      window.addEventListener(
+        "scroll",
+        updateNavbar,
+        { passive: true }
+      );
+
+
+      /* -------------------------------------------------------
+         MOBILE MENU CLOSE
+      ------------------------------------------------------- */
+
+      const nav =
+        document.getElementById("mainNav");
+
+      const navLinks =
+        document.querySelectorAll("#mainNav .nav-link");
+
+      navLinks.forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+          if (
+            window.innerWidth < 992 &&
+            nav.classList.contains("show")
+          ) {
+
+            const collapse =
+              bootstrap.Collapse.getInstance(nav);
+
+            if (collapse) {
+              collapse.hide();
+            }
+
+          }
+
+        });
+
+      });
+
+
+      /* -------------------------------------------------------
+         ACTIVE NAV
+      ------------------------------------------------------- */
+
+      const sections =
+        document.querySelectorAll(
+          "main section[id]"
+        );
+
+      const observer =
+        new IntersectionObserver(
+          function (entries) {
+
+            entries.forEach(function (entry) {
+
+              if (!entry.isIntersecting) {
+                return;
+              }
+
+              navLinks.forEach(function (link) {
+                link.classList.remove("active");
+              });
+
+              const active =
+                document.querySelector(
+                  '#mainNav .nav-link[href="#' +
+                  entry.target.id +
+                  '"]'
+                );
+
+              if (active) {
+                active.classList.add("active");
+              }
+
+            });
+
+          },
+          {
+            rootMargin: "-40% 0px -55% 0px"
+          }
+        );
+
+      sections.forEach(function (section) {
+        observer.observe(section);
+      });
+
+
+      /* -------------------------------------------------------
+         REVEAL ANIMATION
+      ------------------------------------------------------- */
+
+      const reveal =
+        document.querySelectorAll(".reveal");
+
+      const revealObserver =
+        new IntersectionObserver(
+          function (entries, observer) {
+
+            entries.forEach(function (entry) {
+
+              if (!entry.isIntersecting) {
+                return;
+              }
+
+              entry.target.classList.add("visible");
+
+              observer.unobserve(entry.target);
+
+            });
+
+          },
+          {
+            threshold: .08
+          }
+        );
+
+      reveal.forEach(function (item) {
+        revealObserver.observe(item);
+      });
+
+
+      /* -------------------------------------------------------
+         BACK TO TOP
+      ------------------------------------------------------- */
+
+      const backTop =
+        document.getElementById("backTop");
+
+      function toggleBackTop() {
+
+        if (window.scrollY > 500) {
+          backTop.classList.add("show");
+        } else {
+          backTop.classList.remove("show");
+        }
+
+      }
+
+      window.addEventListener(
+        "scroll",
+        toggleBackTop,
+        { passive: true }
+      );
+
+      backTop.addEventListener(
+        "click",
+        function () {
+
+          window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+          });
+
+        }
+      );
+
+
+      /* -------------------------------------------------------
+         BOOKING DATE
+      ------------------------------------------------------- */
+
+      const dateInput =
+        document.getElementById("date");
+
+      if (dateInput) {
+
+        const today = new Date();
+
+        const year =
+          today.getFullYear();
+
+        const month =
+          String(today.getMonth() + 1)
+            .padStart(2, "0");
+
+        const day =
+          String(today.getDate())
+            .padStart(2, "0");
+
+        dateInput.min =
+          `${year}-${month}-${day}`;
+
+      }
+
+
+      /* -------------------------------------------------------
+         BOOKING FORM
+      ------------------------------------------------------- */
+
+      const bookingForm =
+        document.getElementById("bookingForm");
+
+      const bookingSuccess =
+        document.getElementById("bookingSuccess");
+
+      bookingForm.addEventListener(
+        "submit",
+        function (event) {
+
+          event.preventDefault();
+
+          if (!bookingForm.checkValidity()) {
+
+            bookingForm.classList.add(
+              "was-validated"
+            );
+
+            return;
+
+          }
+
+          bookingForm.classList.remove(
+            "was-validated"
+          );
+
+          bookingSuccess.classList.remove(
+            "d-none"
+          );
+
+          bookingForm.reset();
+
+          bookingSuccess.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+
+        }
+      );
+
+
+      /* -------------------------------------------------------
+         NEWSLETTER
+      ------------------------------------------------------- */
+
+      const newsletterForm =
+        document.getElementById(
+          "newsletterForm"
+        );
+
+      const newsletterMessage =
+        document.getElementById(
+          "newsletterMessage"
+        );
+
+      newsletterForm.addEventListener(
+        "submit",
+        function (event) {
+
+          event.preventDefault();
+
+          if (!newsletterForm.checkValidity()) {
+
+            newsletterForm.reportValidity();
+
+            return;
+
+          }
+
+          newsletterForm.reset();
+
+          newsletterMessage.classList.remove(
+            "d-none"
+          );
+
+        }
+      );
+
+    });
+
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,3399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Basil Restaurant | Fresh Food & Warm Moments</title>
+
+  <meta name="description"
+        content="Basil Restaurant — fresh seasonal food, handmade dishes and warm hospitality. Explore our menu and reserve your table.">
+
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#214d32">
+
+  <!-- Replace with your real domain -->
+  <link rel="canonical" href="https://example.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Basil Restaurant">
+  <meta property="og:description"
+        content="Fresh ingredients, thoughtful cooking and warm hospitality.">
+  <meta property="og:image"
+        content="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1600&q=85">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    rel="stylesheet">
+
+  <style>
+
+    /* =========================================================
+       ROOT
+    ========================================================= */
+
+    :root {
+      --green: #244e34;
+      --green-dark: #173724;
+      --green-soft: #e7efe4;
+
+      --cream: #faf7ef;
+      --cream-dark: #f0eadb;
+
+      --orange: #c96e49;
+      --orange-dark: #a95635;
+
+      --gold: #c69a52;
+
+      --text: #1d281f;
+      --muted: #6b756d;
+
+      --white: #ffffff;
+
+      --border: rgba(36, 78, 52, .12);
+
+      --shadow-sm: 0 8px 25px rgba(30, 55, 38, .08);
+      --shadow: 0 20px 55px rgba(30, 55, 38, .13);
+
+      --radius: 24px;
+      --radius-lg: 34px;
+
+      --transition: .3s ease;
+    }
+
+
+    /* =========================================================
+       RESET
+    ========================================================= */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "DM Sans", sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    section {
+      overflow: hidden;
+    }
+
+    .container {
+      width: 100%;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: "Playfair Display", serif;
+      color: var(--green-dark);
+    }
+
+
+    /* =========================================================
+       ACCESSIBILITY
+    ========================================================= */
+
+    .skip-link {
+      position: fixed;
+      left: 15px;
+      top: -100px;
+      z-index: 9999;
+      background: var(--green);
+      color: white;
+      padding: 12px 18px;
+      border-radius: 8px;
+    }
+
+    .skip-link:focus {
+      top: 15px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--orange);
+      outline-offset: 3px;
+    }
+
+
+    /* =========================================================
+       COMMON
+    ========================================================= */
+
+    .section-padding {
+      padding: 100px 0;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--orange);
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      font-size: .78rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .section-label::before {
+      content: "";
+      width: 27px;
+      height: 2px;
+      background: currentColor;
+    }
+
+    .section-title {
+      font-size: clamp(2.3rem, 5vw, 4rem);
+      line-height: 1.05;
+      letter-spacing: -.035em;
+      margin: 0 0 20px;
+    }
+
+    .section-text {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 1rem;
+    }
+
+    .btn {
+      min-height: 48px;
+      border-radius: 50px;
+      padding: 12px 22px;
+      font-weight: 700;
+      transition: var(--transition);
+    }
+
+    .btn-green {
+      background: var(--green);
+      border: 2px solid var(--green);
+      color: white;
+    }
+
+    .btn-green:hover {
+      background: var(--green-dark);
+      border-color: var(--green-dark);
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-green {
+      background: transparent;
+      color: var(--green);
+      border: 2px solid var(--green);
+    }
+
+    .btn-outline-green:hover {
+      background: var(--green);
+      color: white;
+    }
+
+    .btn-orange {
+      background: var(--orange);
+      border: 2px solid var(--orange);
+      color: white;
+    }
+
+    .btn-orange:hover {
+      background: var(--orange-dark);
+      border-color: var(--orange-dark);
+      color: white;
+    }
+
+
+    /* =========================================================
+       NAVBAR
+    ========================================================= */
+
+    .navbar {
+      min-height: 78px;
+      background: rgba(250, 247, 239, .96);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid transparent;
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      min-height: 68px;
+      box-shadow: var(--shadow-sm);
+      border-color: var(--border);
+    }
+
+    .navbar-brand {
+      color: var(--green) !important;
+      font-family: "Playfair Display", serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 70% 30% 70% 30%;
+      background: var(--green);
+      color: white;
+      transform: rotate(-18deg);
+    }
+
+    .brand-icon i {
+      transform: rotate(18deg);
+    }
+
+    .navbar-nav {
+      gap: 5px;
+    }
+
+    .nav-link {
+      color: #47544b !important;
+      font-size: .92rem;
+      font-weight: 600;
+      padding: 9px 13px !important;
+      border-radius: 50px;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--green) !important;
+      background: var(--green-soft);
+    }
+
+    .navbar-toggler {
+      border: 0;
+    }
+
+
+    /* =========================================================
+       HERO
+    ========================================================= */
+
+    .hero {
+      background:
+        radial-gradient(
+          circle at 5% 20%,
+          rgba(93,139,85,.13),
+          transparent 35%
+        ),
+        var(--cream);
+      padding: 145px 0 90px;
+    }
+
+    .hero-row {
+      min-height: 650px;
+    }
+
+    .hero-copy {
+      max-width: 610px;
+    }
+
+    .hero-kicker {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--green);
+      font-size: .86rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .hero-kicker span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .hero-title {
+      font-size: clamp(3.2rem, 7vw, 6.5rem);
+      line-height: .92;
+      letter-spacing: -.06em;
+      margin-bottom: 27px;
+    }
+
+    .hero-title em {
+      color: var(--orange);
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    .hero-description {
+      max-width: 560px;
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 1.08rem;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-visual {
+      position: relative;
+      width: min(100%, 570px);
+      margin-left: auto;
+      padding: 18px;
+    }
+
+    .hero-visual::before {
+      content: "";
+      position: absolute;
+      inset: 0 3% 4% 9%;
+      background: var(--green-soft);
+      border-radius: 48% 48% 25px 25px;
+      transform: rotate(5deg);
+    }
+
+    .hero-image {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      aspect-ratio: .84;
+      object-fit: cover;
+      border-radius: 48% 48% 24px 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-badge {
+      position: absolute;
+      z-index: 3;
+      left: -5px;
+      bottom: 30px;
+      width: 110px;
+      height: 110px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      background: var(--orange);
+      border: 7px solid var(--cream);
+      color: white;
+      border-radius: 50%;
+      font-family: "Playfair Display", serif;
+      line-height: 1.05;
+      transform: rotate(-10deg);
+    }
+
+    .hero-note {
+      position: absolute;
+      z-index: 4;
+      top: 25px;
+      right: -3px;
+      padding: 10px 15px;
+      background: white;
+      color: var(--green);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+      font-size: .78rem;
+      font-weight: 700;
+    }
+
+
+    /* =========================================================
+       FEATURE BAR
+    ========================================================= */
+
+    .feature-bar {
+      background: var(--green);
+      color: white;
+    }
+
+    .feature {
+      min-height: 115px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 20px 12px;
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #e2efd9;
+      background: rgba(255,255,255,.12);
+      font-size: 1.2rem;
+    }
+
+    .feature h3 {
+      color: white;
+      font-family: "DM Sans", sans-serif;
+      font-size: .98rem;
+      margin: 0 0 3px;
+    }
+
+    .feature p {
+      color: rgba(255,255,255,.68);
+      margin: 0;
+      font-size: .83rem;
+    }
+
+
+    /* =========================================================
+       ABOUT
+    ========================================================= */
+
+    .about {
+      background: white;
+    }
+
+    .about-visual {
+      position: relative;
+      min-height: 570px;
+      padding-right: 60px;
+    }
+
+    .about-main-image {
+      width: 82%;
+      height: 520px;
+      object-fit: cover;
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-small-image {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 46%;
+      height: 250px;
+      object-fit: cover;
+      border: 9px solid white;
+      border-radius: 25px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-copy {
+      max-width: 570px;
+      padding-left: 25px;
+    }
+
+    .about-list {
+      padding: 0;
+      margin: 28px 0;
+      list-style: none;
+    }
+
+    .about-list li {
+      display: flex;
+      gap: 11px;
+      color: #536057;
+      margin-bottom: 13px;
+    }
+
+    .about-list i {
+      color: var(--orange);
+    }
+
+    .signature {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+
+    .signature img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .signature-name {
+      color: var(--green);
+      font-family: "Playfair Display", serif;
+    }
+
+    .signature-role {
+      color: var(--muted);
+      font-size: .76rem;
+    }
+
+
+    /* =========================================================
+       MENU
+    ========================================================= */
+
+    .menu-section {
+      background: var(--cream);
+    }
+
+    .menu-tabs {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 38px 0;
+    }
+
+    .menu-filter {
+      border: 1px solid var(--border);
+      background: white;
+      color: var(--green);
+      border-radius: 50px;
+      padding: 10px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .menu-filter:hover,
+    .menu-filter.active {
+      background: var(--green);
+      border-color: var(--green);
+      color: white;
+    }
+
+    .menu-card {
+      height: 100%;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+
+    .menu-image {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1.25;
+      overflow: hidden;
+      border-radius: 18px;
+      flex-shrink: 0;
+    }
+
+    .menu-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .menu-card:hover .menu-image img {
+      transform: scale(1.06);
+    }
+
+    .menu-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: white;
+      color: var(--green);
+      border-radius: 50px;
+      padding: 6px 10px;
+      font-size: .68rem;
+      font-weight: 800;
+    }
+
+    .menu-content {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 19px 8px 8px;
+    }
+
+    .menu-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .menu-heading h3 {
+      font-size: 1.22rem;
+      margin: 0;
+    }
+
+    .menu-price {
+      flex-shrink: 0;
+      color: var(--orange);
+      font-weight: 800;
+    }
+
+    .menu-description {
+      color: var(--muted);
+      font-size: .85rem;
+      line-height: 1.65;
+      margin: 9px 0 12px;
+    }
+
+    .menu-meta {
+      margin-top: auto;
+      color: var(--green);
+      font-size: .73rem;
+      font-weight: 700;
+    }
+
+    .menu-item.hidden {
+      display: none;
+    }
+
+
+    /* =========================================================
+       SPECIAL
+    ========================================================= */
+
+    .special {
+      background: var(--green-dark);
+      color: white;
+    }
+
+    .special h2 {
+      color: white;
+    }
+
+    .special-copy {
+      max-width: 580px;
+    }
+
+    .special-copy p {
+      color: rgba(255,255,255,.68);
+      line-height: 1.8;
+    }
+
+    .special-price {
+      color: #e5c27f;
+      font-family: "Playfair Display", serif;
+      font-size: 2.2rem;
+      margin: 20px 0;
+    }
+
+    .special-image {
+      width: 100%;
+      aspect-ratio: 1.25;
+      object-fit: cover;
+      border-radius: 28px;
+    }
+
+
+    /* =========================================================
+       RESERVATION
+    ========================================================= */
+
+    .reservation {
+      background: white;
+    }
+
+    .reservation-box {
+      background: var(--cream);
+      border-radius: var(--radius-lg);
+      padding: 60px;
+    }
+
+    .reservation-copy {
+      max-width: 500px;
+    }
+
+    .form-label {
+      color: var(--green);
+      font-size: .8rem;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    .form-control,
+    .form-select {
+      min-height: 50px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 .2rem rgba(36,78,52,.1);
+    }
+
+    textarea.form-control {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+
+    /* =========================================================
+       TESTIMONIALS
+    ========================================================= */
+
+    .testimonials {
+      background: var(--green-soft);
+    }
+
+    .quote-card {
+      height: 100%;
+      background: white;
+      padding: 30px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(36,78,52,.08);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .quote {
+      font-family: "Playfair Display", serif;
+      color: var(--green-dark);
+      font-size: 1.2rem;
+      line-height: 1.55;
+      margin-bottom: 25px;
+    }
+
+    .author {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-top: auto;
+    }
+
+    .author img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .author strong {
+      color: var(--green);
+      display: block;
+    }
+
+    .author small {
+      color: var(--muted);
+    }
+
+
+    /* =========================================================
+       GALLERY
+    ========================================================= */
+
+    .gallery {
+      background: white;
+    }
+
+    .gallery-image {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 260px;
+      overflow: hidden;
+      border-radius: 20px;
+    }
+
+    .gallery-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s ease;
+    }
+
+    .gallery-image:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      padding: 20px;
+      background: linear-gradient(
+        transparent 45%,
+        rgba(0,0,0,.55)
+      );
+      opacity: 0;
+      transition: var(--transition);
+    }
+
+    .gallery-image:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-overlay span {
+      color: white;
+      font-weight: 700;
+    }
+
+    .gallery-large {
+      min-height: 540px;
+    }
+
+
+    /* =========================================================
+       CONTACT
+    ========================================================= */
+
+    .contact {
+      background: var(--cream);
+    }
+
+    .contact-card {
+      height: 100%;
+      background: white;
+      padding: 28px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+
+    .contact-icon {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      background: var(--green);
+      color: white;
+      border-radius: 13px;
+      margin-bottom: 17px;
+    }
+
+    .contact-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .contact-card a {
+      color: var(--green);
+    }
+
+    .map {
+      height: 100%;
+      min-height: 360px;
+      border-radius: var(--radius);
+      background:
+        linear-gradient(
+          135deg,
+          #dce8d8,
+          #f3ead8
+        );
+      position: relative;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+
+    .map::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .3;
+      background-image:
+        linear-gradient(
+          30deg,
+          transparent 47%,
+          white 48%,
+          white 52%,
+          transparent 53%
+        ),
+        linear-gradient(
+          90deg,
+          transparent 47%,
+          white 48%,
+          white 52%,
+          transparent 53%
+        );
+      background-size: 90px 90px;
+    }
+
+    .map-pin {
+      position: relative;
+      z-index: 2;
+      width: 70px;
+      height: 70px;
+      display: grid;
+      place-items: center;
+      color: white;
+      background: var(--orange);
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(-45deg);
+      box-shadow: var(--shadow);
+    }
+
+    .map-pin i {
+      transform: rotate(45deg);
+      font-size: 1.5rem;
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    footer {
+      background: var(--green-dark);
+      color: white;
+    }
+
+    .footer-main {
+      padding: 75px 0 50px;
+    }
+
+    .footer-brand {
+      color: white;
+      font-family: "Playfair Display", serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .footer-text {
+      color: rgba(255,255,255,.65);
+      max-width: 420px;
+      line-height: 1.8;
+      margin-top: 17px;
+    }
+
+    .footer-title {
+      color: white;
+      font-family: "DM Sans", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      font-size: .78rem;
+      margin-bottom: 18px;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+      color: rgba(255,255,255,.62);
+      font-size: .9rem;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,.62);
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .social {
+      display: flex;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .social a {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      background: rgba(255,255,255,.08);
+      color: white;
+      border-radius: 50%;
+      transition: var(--transition);
+    }
+
+    .social a:hover {
+      background: white;
+      color: var(--green);
+      transform: translateY(-2px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding: 20px 0;
+      color: rgba(255,255,255,.45);
+      font-size: .8rem;
+    }
+
+
+    /* =========================================================
+       BACK TO TOP
+    ========================================================= */
+
+    .back-top {
+      position: fixed;
+      z-index: 1000;
+      right: 20px;
+      bottom: 20px;
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      background: var(--green);
+      color: white;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: var(--transition);
+    }
+
+    .back-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+
+    /* =========================================================
+       REVEAL
+    ========================================================= */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition:
+        opacity .7s ease,
+        transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+
+    /* =========================================================
+       TABLET
+    ========================================================= */
+
+    @media (max-width: 991.98px) {
+
+      .section-padding {
+        padding: 80px 0;
+      }
+
+      .navbar-collapse {
+        padding: 15px 0;
+      }
+
+      .hero {
+        padding-top: 125px;
+      }
+
+      .hero-row {
+        min-height: auto;
+      }
+
+      .hero-copy {
+        max-width: 100%;
+      }
+
+      .hero-visual {
+        margin: 50px auto 0;
+      }
+
+      .about-copy {
+        padding-left: 0;
+        margin-top: 45px;
+      }
+
+      .reservation-box {
+        padding: 45px 30px;
+      }
+
+      .gallery-large {
+        min-height: 400px;
+      }
+
+    }
+
+
+    /* =========================================================
+       MOBILE
+    ========================================================= */
+
+    @media (max-width: 767.98px) {
+
+      .section-padding {
+        padding: 65px 0;
+      }
+
+      .hero {
+        padding: 110px 0 65px;
+      }
+
+      .hero-title {
+        font-size: clamp(3rem, 15vw, 4.3rem);
+      }
+
+      .hero-description {
+        font-size: .98rem;
+      }
+
+      .hero-buttons {
+        width: 100%;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+
+      .hero-visual {
+        padding: 12px;
+      }
+
+      .hero-image {
+        aspect-ratio: .9;
+      }
+
+      .hero-badge {
+        width: 95px;
+        height: 95px;
+        font-size: .85rem;
+        bottom: 20px;
+      }
+
+      .hero-note {
+        top: 10px;
+        right: -3px;
+      }
+
+      .feature {
+        min-height: auto;
+        padding: 18px 5px;
+      }
+
+      .about-visual {
+        min-height: 430px;
+        padding-right: 30px;
+      }
+
+      .about-main-image {
+        width: 84%;
+        height: 390px;
+      }
+
+      .about-small-image {
+        width: 47%;
+        height: 190px;
+        border-width: 7px;
+      }
+
+      .reservation-box {
+        padding: 32px 20px;
+      }
+
+      .gallery-large {
+        min-height: 320px;
+      }
+
+      .gallery-image {
+        min-height: 220px;
+      }
+
+      .map {
+        min-height: 280px;
+      }
+
+    }
+
+
+    /* =========================================================
+       SMALL MOBILE
+    ========================================================= */
+
+    @media (max-width: 575.98px) {
+
+      .section-title {
+        font-size: 2.45rem;
+      }
+
+      .hero-title {
+        font-size: 3.25rem;
+      }
+
+      .hero-visual {
+        width: 100%;
+      }
+
+      .hero-badge {
+        left: -2px;
+      }
+
+      .about-visual {
+        min-height: 380px;
+      }
+
+      .about-main-image {
+        height: 340px;
+      }
+
+      .about-small-image {
+        height: 155px;
+      }
+
+      .menu-heading h3 {
+        font-size: 1.08rem;
+      }
+
+      .menu-description {
+        font-size: .82rem;
+      }
+
+      .quote-card {
+        padding: 24px;
+      }
+
+      .footer-main {
+        padding: 60px 0 40px;
+      }
+
+    }
+
+
+    /* =========================================================
+       REDUCED MOTION
+    ========================================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+
+    }
+
+  </style>
+
+
+  <!-- =========================================================
+       STRUCTURED DATA
+  ========================================================= -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Basil Restaurant",
+    "description": "Fresh seasonal food and warm hospitality.",
+    "url": "https://example.com/",
+    "telephone": "+91-9876543210",
+    "priceRange": "₹₹",
+    "servesCuisine": [
+      "Italian",
+      "Mediterranean",
+      "Contemporary"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 Garden Lane",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "postalCode": "400001",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+
+</head>
+
+
+<body>
+
+<a href="#main" class="skip-link">
+  Skip to content
+</a>
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+
+<nav
+  id="navbar"
+  class="navbar navbar-expand-lg fixed-top"
+  aria-label="Main navigation">
+
+  <div class="container">
+
+    <a
+      class="navbar-brand"
+      href="#home"
+      aria-label="Basil Restaurant">
+
+      <span class="brand-icon">
+        <i class="bi bi-leaf-fill"></i>
+      </span>
+
+      Basil
+
+    </a>
+
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navigation"
+      aria-controls="navigation"
+      aria-expanded="false"
+      aria-label="Open navigation">
+
+      <i class="bi bi-list fs-2"></i>
+
+    </button>
+
+
+    <div
+      id="navigation"
+      class="collapse navbar-collapse">
+
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#home">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#about">
+            Our Story
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#menu">
+            Menu
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#gallery">
+            Gallery
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">
+            Contact
+          </a>
+        </li>
+
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+          <a
+            href="#reservation"
+            class="btn btn-green">
+            Reserve a Table
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+
+
+<main id="main">
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section
+  id="home"
+  class="hero">
+
+  <div class="container">
+
+    <div class="row hero-row align-items-center g-5">
+
+      <div class="col-lg-6">
+
+        <div class="hero-copy reveal">
+
+          <div class="hero-kicker">
+            <span></span>
+            Fresh from our kitchen
+          </div>
+
+          <h1 class="hero-title">
+            Good food.<br>
+            <em>Good mood.</em>
+          </h1>
+
+          <p class="hero-description">
+            Welcome to Basil — a warm neighborhood restaurant
+            where fresh ingredients, thoughtful cooking and
+            genuine hospitality meet around the table.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a
+              href="#menu"
+              class="btn btn-green">
+
+              Explore Our Menu
+
+              <i class="bi bi-arrow-right ms-2"></i>
+
+            </a>
+
+            <a
+              href="#reservation"
+              class="btn btn-outline-green">
+
+              Book a Table
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-lg-6">
+
+        <div class="hero-visual reveal">
+
+          <div class="hero-note">
+            <i class="bi bi-star-fill me-1"></i>
+            Made with love
+          </div>
+
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1000&q=85"
+            alt="Fresh food served at a restaurant table"
+            fetchpriority="high">
+
+          <div class="hero-badge">
+            Fresh<br>
+            Local<br>
+            Daily
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     FEATURES
+========================================================= -->
+
+<section class="feature-bar">
+
+  <div class="container">
+
+    <div class="row g-0">
+
+      <div class="col-md-4">
+
+        <div class="feature">
+
+          <div class="feature-icon">
+            <i class="bi bi-flower1"></i>
+          </div>
+
+          <div>
+            <h3>Fresh Ingredients</h3>
+            <p>Seasonal produce, thoughtfully sourced.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-md-4">
+
+        <div class="feature">
+
+          <div class="feature-icon">
+            <i class="bi bi-heart"></i>
+          </div>
+
+          <div>
+            <h3>Made With Care</h3>
+            <p>Simple recipes with lots of flavor.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-md-4">
+
+        <div class="feature">
+
+          <div class="feature-icon">
+            <i class="bi bi-cup-hot"></i>
+          </div>
+
+          <div>
+            <h3>Warm Hospitality</h3>
+            <p>Come as guests, leave as friends.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT
+========================================================= -->
+
+<section
+  id="about"
+  class="about section-padding">
+
+  <div class="container">
+
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-6">
+
+        <div class="about-visual reveal">
+
+          <img
+            class="about-main-image"
+            src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=85"
+            alt="Warm Basil Restaurant interior"
+            loading="lazy">
+
+          <img
+            class="about-small-image"
+            src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=85"
+            alt="Restaurant chef preparing food"
+            loading="lazy">
+
+        </div>
+
+      </div>
+
+
+      <div class="col-lg-6">
+
+        <div class="about-copy reveal">
+
+          <span class="section-label">
+            Our Story
+          </span>
+
+          <h2 class="section-title">
+            A little green leaf with a lot of heart.
+          </h2>
+
+          <p class="section-text">
+            Basil began with a simple idea: food doesn't need
+            to be complicated to be memorable.
+          </p>
+
+          <p class="section-text">
+            We cook with ingredients we love, recipes inspired
+            by the Mediterranean and a belief that the best
+            meals are meant to be shared.
+          </p>
+
+          <ul class="about-list">
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Seasonal ingredients chosen at their freshest.
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              Handmade dishes prepared fresh every day.
+            </li>
+
+            <li>
+              <i class="bi bi-check-circle-fill"></i>
+              A relaxed dining room designed to feel like home.
+            </li>
+
+          </ul>
+
+
+          <div class="signature">
+
+            <img
+              src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=120&q=80"
+              alt="Basil chef"
+              loading="lazy">
+
+            <div>
+
+              <div class="signature-name">
+                Marco &amp; the Basil team
+              </div>
+
+              <div class="signature-role">
+                Cooking with heart since 2018
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     MENU
+========================================================= -->
+
+<section
+  id="menu"
+  class="menu-section section-padding">
+
+  <div class="container">
+
+    <div class="row justify-content-center text-center">
+
+      <div class="col-lg-7 reveal">
+
+        <span class="section-label">
+          From Our Kitchen
+        </span>
+
+        <h2 class="section-title">
+          Our favorites
+        </h2>
+
+        <p class="section-text">
+          A colorful menu built around fresh produce,
+          comforting classics and delicious surprises.
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div
+      class="menu-tabs"
+      role="tablist"
+      aria-label="Menu categories">
+
+      <button
+        class="menu-filter active"
+        data-filter="all"
+        type="button">
+        All
+      </button>
+
+      <button
+        class="menu-filter"
+        data-filter="starter"
+        type="button">
+        Starters
+      </button>
+
+      <button
+        class="menu-filter"
+        data-filter="main"
+        type="button">
+        Mains
+      </button>
+
+      <button
+        class="menu-filter"
+        data-filter="dessert"
+        type="button">
+        Desserts
+      </button>
+
+      <button
+        class="menu-filter"
+        data-filter="drink"
+        type="button">
+        Drinks
+      </button>
+
+    </div>
+
+
+    <div class="row g-4">
+
+
+      <!-- MENU 1 -->
+
+      <div
+        class="col-sm-6 col-lg-4 menu-item"
+        data-category="starter">
+
+        <article class="menu-card">
+
+          <div class="menu-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85"
+              alt="Fresh roasted vegetables"
+              loading="lazy">
+
+            <span class="menu-tag">
+              Vegetarian
+            </span>
+
+          </div>
+
+          <div class="menu-content">
+
+            <div class="menu-heading">
+
+              <h3>
+                Garden Bruschetta
+              </h3>
+
+              <span class="menu-price">
+                ₹420
+              </span>
+
+            </div>
+
+            <p class="menu-description">
+              Grilled sourdough, tomatoes, basil,
+              garlic and aged balsamic.
+            </p>
+
+            <div class="menu-meta">
+              <i class="bi bi-leaf-fill"></i>
+              Fresh from the garden
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <!-- MENU 2 -->
+
+      <div
+        class="col-sm-6 col-lg-4 menu-item"
+        data-category="starter">
+
+        <article class="menu-card">
+
+          <div class="menu-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=85"
+              alt="Creamy vegetable soup"
+              loading="lazy">
+
+            <span class="menu-tag">
+              Chef's Pick
+            </span>
+
+          </div>
+
+          <div class="menu-content">
+
+            <div class="menu-heading">
+
+              <h3>
+                Basil Soup
+              </h3>
+
+              <span class="menu-price">
+                ₹390
+              </span>
+
+            </div>
+
+            <p class="menu-description">
+              Seasonal vegetables, fragrant basil,
+              cream and toasted sourdough.
+            </p>
+
+            <div class="menu-meta">
+              <i class="bi bi-heart-fill"></i>
+              Comfort in a bowl
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <!-- MENU 3 -->
+
+      <div
+        class="col-sm-6 col-lg-4 menu-item"
+        data-category="main">
+
+        <article class="menu-card">
+
+          <div class="menu-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85"
+              alt="Fresh handmade pasta"
+              loading="lazy">
+
+            <span class="menu-tag">
+              Popular
+            </span>
+
+          </div>
+
+          <div class="menu-content">
+
+            <div class="menu-heading">
+
+              <h3>
+                Basil Tagliatelle
+              </h3>
+
+              <span class="menu-price">
+                ₹680
+              </span>
+
+            </div>
+
+            <p class="menu-description">
+              Handmade pasta, basil pesto, roasted tomatoes,
+              parmesan and toasted pine nuts.
+            </p>
+
+            <div class="menu-meta">
+              <i class="bi bi-star-fill"></i>
+              House favorite
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <!-- MENU 4 -->
+
+      <div
+        class="col-sm-6 col-lg-4 menu-item"
+        data-category="main">
+
+        <article class="menu-card">
+
+          <div class="menu-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=85"
+              alt="Healthy colorful grain bowl"
+              loading="lazy">
+
+            <span class="menu-tag">
+              Vegan
+            </span>
+
+          </div>
+
+          <div class="menu-content">
+
+            <div class="menu-heading">
+
+              <h3>
+                Green Harvest Bowl
+              </h3>
+
+              <span class="menu-price">
+                ₹590
+              </span>
+
+            </div>
+
+            <p class="menu-description">
+              Herbed grains, roasted vegetables,
+              chickpeas, greens and lemon tahini.
+            </p>
+
+            <div class="menu-meta">
+              <i class="bi bi-flower1"></i>
+              Plant-powered
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <!-- MENU 5 -->
+
+      <div
+        class="col-sm-6 col-lg-4 menu-item"
+        data-category="dessert">
+
+        <article class="menu-card">
+
+          <div class="menu-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=85"
+              alt="Fresh sweet dessert"
+              loading="lazy">
+
+            <span class="menu-tag">
+              Sweet
+            </span>
+
+          </div>
+
+          <div class="menu-content">
+
+            <div class="menu-heading">
+
+              <h3>
+                Lemon Panna Cotta
+              </h3>
+
+              <span class="menu-price">
+                ₹350
+              </span>
+
+            </div>
+
+            <p class="menu-description">
+              Silky lemon panna cotta with berry compote,
+              basil sugar and almond crumble.
+            </p>
+
+            <div class="menu-meta">
+              <i class="bi bi-sun-fill"></i>
+              Bright &amp; fresh
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <!-- MENU 6 -->
+
+      <div
+        class="col-sm-6 col-lg-4 menu-item"
+        data-category="drink">
+
+        <article class="menu-card">
+
+          <div class="menu-image">
+
+            <img
+              src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=85"
+              alt="Refreshing basil citrus drink"
+              loading="lazy">
+
+            <span class="menu-tag">
+              Refreshing
+            </span>
+
+          </div>
+
+          <div class="menu-content">
+
+            <div class="menu-heading">
+
+              <h3>
+                Basil Spritz
+              </h3>
+
+              <span class="menu-price">
+                ₹280
+              </span>
+
+            </div>
+
+            <p class="menu-description">
+              Fresh basil, citrus, sparkling water
+              and house botanical syrup.
+            </p>
+
+            <div class="menu-meta">
+              <i class="bi bi-droplet-fill"></i>
+              Served chilled
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+
+    <div class="text-center mt-5">
+
+      <a
+        href="#reservation"
+        class="btn btn-outline-green">
+
+        Reserve a Table
+
+        <i class="bi bi-arrow-right ms-2"></i>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     SPECIAL
+========================================================= -->
+
+<section class="special section-padding">
+
+  <div class="container">
+
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-6">
+
+        <div class="special-copy reveal">
+
+          <span class="section-label text-white">
+            Tonight at Basil
+          </span>
+
+          <h2 class="section-title">
+            The Garden Table
+          </h2>
+
+          <p>
+            Our seasonal sharing menu changes with the market.
+            Expect colorful vegetables, handmade pasta,
+            warm bread and something sweet to finish.
+          </p>
+
+          <div class="special-price">
+            ₹1,850
+            <small class="fs-6 text-white-50">
+              per person
+            </small>
+          </div>
+
+          <a
+            href="#reservation"
+            class="btn btn-orange">
+
+            Reserve the Garden Table
+
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-lg-6">
+
+        <div class="reveal">
+
+          <img
+            class="special-image"
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85"
+            alt="Elegant restaurant dinner table"
+            loading="lazy">
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     RESERVATION
+========================================================= -->
+
+<section
+  id="reservation"
+  class="reservation section-padding">
+
+  <div class="container">
+
+    <div class="reservation-box">
+
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-5">
+
+          <div class="reservation-copy reveal">
+
+            <span class="section-label">
+              Come Join Us
+            </span>
+
+            <h2 class="section-title">
+              Save a seat at the table.
+            </h2>
+
+            <p class="section-text">
+              Whether it's dinner for two, a family celebration
+              or simply a good excuse for pasta — we'd love
+              to have you.
+            </p>
+
+            <div class="mt-4 text-muted small">
+
+              <div class="mb-2">
+                <i class="bi bi-clock me-2"></i>
+                Mon–Fri: 11:30 AM–11 PM
+              </div>
+
+              <div>
+                <i class="bi bi-clock me-2"></i>
+                Sat–Sun: 10:30 AM–11:30 PM
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-lg-7">
+
+          <form id="reservationForm" novalidate>
+
+            <div class="row g-3">
+
+              <div class="col-md-6">
+
+                <label
+                  for="name"
+                  class="form-label">
+                  Your name
+                </label>
+
+                <input
+                  id="name"
+                  type="text"
+                  class="form-control"
+                  placeholder="Your name"
+                  autocomplete="name"
+                  required>
+
+              </div>
+
+
+              <div class="col-md-6">
+
+                <label
+                  for="email"
+                  class="form-label">
+                  Email
+                </label>
+
+                <input
+                  id="email"
+                  type="email"
+                  class="form-control"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required>
+
+              </div>
+
+
+              <div class="col-md-6">
+
+                <label
+                  for="date"
+                  class="form-label">
+                  Date
+                </label>
+
+                <input
+                  id="date"
+                  type="date"
+                  class="form-control"
+                  required>
+
+              </div>
+
+
+              <div class="col-md-6">
+
+                <label
+                  for="time"
+                  class="form-label">
+                  Time
+                </label>
+
+                <select
+                  id="time"
+                  class="form-select"
+                  required>
+
+                  <option value="">
+                    Choose time
+                  </option>
+
+                  <option>12:00 PM</option>
+                  <option>12:30 PM</option>
+                  <option>1:00 PM</option>
+                  <option>1:30 PM</option>
+                  <option>6:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                  <option>9:30 PM</option>
+
+                </select>
+
+              </div>
+
+
+              <div class="col-md-6">
+
+                <label
+                  for="guests"
+                  class="form-label">
+                  Guests
+                </label>
+
+                <select
+                  id="guests"
+                  class="form-select"
+                  required>
+
+                  <option value="">
+                    Number of guests
+                  </option>
+
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5 Guests</option>
+                  <option>6 Guests</option>
+                  <option>7 Guests</option>
+                  <option>8+ Guests</option>
+
+                </select>
+
+              </div>
+
+
+              <div class="col-md-6">
+
+                <label
+                  for="occasion"
+                  class="form-label">
+                  Occasion
+                </label>
+
+                <select
+                  id="occasion"
+                  class="form-select">
+
+                  <option value="">
+                    Optional
+                  </option>
+
+                  <option>Birthday</option>
+                  <option>Anniversary</option>
+                  <option>Date Night</option>
+                  <option>Family Dinner</option>
+                  <option>Business Dinner</option>
+
+                </select>
+
+              </div>
+
+
+              <div class="col-12">
+
+                <label
+                  for="message"
+                  class="form-label">
+                  Special request
+                </label>
+
+                <textarea
+                  id="message"
+                  class="form-control"
+                  placeholder="Allergies, celebrations or seating preferences..."></textarea>
+
+              </div>
+
+
+              <div class="col-12">
+
+                <button
+                  type="submit"
+                  class="btn btn-green w-100">
+
+                  Request a Reservation
+
+                  <i class="bi bi-arrow-right ms-2"></i>
+
+                </button>
+
+              </div>
+
+            </div>
+
+          </form>
+
+
+          <div
+            id="formMessage"
+            class="alert mt-3 d-none"
+            role="status">
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     TESTIMONIALS
+========================================================= -->
+
+<section class="testimonials section-padding">
+
+  <div class="container">
+
+    <div class="row justify-content-center text-center">
+
+      <div class="col-lg-7 reveal">
+
+        <span class="section-label">
+          Kind Words
+        </span>
+
+        <h2 class="section-title">
+          From our table to yours.
+        </h2>
+
+      </div>
+
+    </div>
+
+
+    <div class="row g-4 mt-3">
+
+      <div class="col-md-4">
+
+        <article class="quote-card reveal">
+
+          <div class="stars">
+            ★★★★★
+          </div>
+
+          <p class="quote">
+            “The kind of restaurant where everything feels
+            effortless — the food, the service and the atmosphere.”
+          </p>
+
+          <div class="author">
+
+            <img
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80"
+              alt=""
+              loading="lazy">
+
+            <div>
+              <strong>Priya M.</strong>
+              <small>Local guide</small>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <div class="col-md-4">
+
+        <article class="quote-card reveal">
+
+          <div class="stars">
+            ★★★★★
+          </div>
+
+          <p class="quote">
+            “The basil pasta is absolutely worth ordering.
+            Fresh, bright and incredibly comforting.”
+          </p>
+
+          <div class="author">
+
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80"
+              alt=""
+              loading="lazy">
+
+            <div>
+              <strong>Daniel R.</strong>
+              <small>Regular guest</small>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <div class="col-md-4">
+
+        <article class="quote-card reveal">
+
+          <div class="stars">
+            ★★★★★
+          </div>
+
+          <p class="quote">
+            “A beautiful little escape in the city. We stayed
+            for dinner and ended up talking for three hours.”
+          </p>
+
+          <div class="author">
+
+            <img
+              src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=120&q=80"
+              alt=""
+              loading="lazy">
+
+            <div>
+              <strong>Ananya K.</strong>
+              <small>Weekend guest</small>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     GALLERY
+========================================================= -->
+
+<section
+  id="gallery"
+  class="gallery section-padding">
+
+  <div class="container">
+
+    <div class="row align-items-end mb-5">
+
+      <div class="col-lg-8 reveal">
+
+        <span class="section-label">
+          Around Basil
+        </span>
+
+        <h2 class="section-title mb-0">
+          Good food looks good on you.
+        </h2>
+
+      </div>
+
+      <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+
+        <a
+          href="#contact"
+          class="btn btn-outline-green">
+          Find Us
+          <i class="bi bi-geo-alt ms-1"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="row g-3">
+
+      <div class="col-lg-5">
+
+        <div class="gallery-image gallery-large reveal">
+
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+            alt="Basil restaurant dining room"
+            loading="lazy">
+
+          <div class="gallery-overlay">
+            <span>Our dining room</span>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-lg-7">
+
+        <div class="row g-3 h-100">
+
+          <div class="col-6">
+
+            <div class="gallery-image reveal">
+
+              <img
+                src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=85"
+                alt="Freshly plated restaurant food"
+                loading="lazy">
+
+              <div class="gallery-overlay">
+                <span>Fresh from the kitchen</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-6">
+
+            <div class="gallery-image reveal">
+
+              <img
+                src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=85"
+                alt="Fresh vegetables and herbs"
+                loading="lazy">
+
+              <div class="gallery-overlay">
+                <span>Fresh ingredients</span>
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-12">
+
+            <div class="gallery-image reveal">
+
+              <img
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85"
+                alt="Colorful healthy restaurant salad"
+                loading="lazy">
+
+              <div class="gallery-overlay">
+                <span>Color on every plate</span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section
+  id="contact"
+  class="contact section-padding">
+
+  <div class="container">
+
+    <div class="row justify-content-center text-center">
+
+      <div class="col-lg-7 reveal">
+
+        <span class="section-label">
+          Come Say Hello
+        </span>
+
+        <h2 class="section-title">
+          Find your way to Basil.
+        </h2>
+
+      </div>
+
+    </div>
+
+
+    <div class="row g-4 mt-4">
+
+      <div class="col-lg-4">
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-12">
+
+            <div class="contact-card reveal">
+
+              <div class="contact-icon">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+
+              <h3>
+                Visit us
+              </h3>
+
+              <p>
+                12 Garden Lane<br>
+                Fort, Mumbai<br>
+                Maharashtra 400001
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-md-6 col-lg-12">
+
+            <div class="contact-card reveal">
+
+              <div class="contact-icon">
+                <i class="bi bi-telephone-fill"></i>
+              </div>
+
+              <h3>
+                Call us
+              </h3>
+
+              <p>
+
+                <a href="tel:+919876543210">
+                  +91 98765 43210
+                </a>
+
+                <br>
+
+                <a href="mailto:hello@basilrestaurant.com">
+                  hello@basilrestaurant.com
+                </a>
+
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="col-lg-8">
+
+        <div
+          class="map reveal"
+          role="img"
+          aria-label="Basil Restaurant location map">
+
+          <div class="map-pin">
+            <i class="bi bi-geo-alt-fill"></i>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+  <div class="footer-main">
+
+    <div class="container">
+
+      <div class="row g-5">
+
+        <div class="col-lg-5">
+
+          <a
+            href="#home"
+            class="footer-brand">
+
+            <i class="bi bi-leaf-fill me-2"></i>
+            Basil
+
+          </a>
+
+          <p class="footer-text">
+            Fresh ingredients. Simple cooking. Warm people.
+            A neighborhood restaurant made for long lunches,
+            easy dinners and good conversations.
+          </p>
+
+          <div class="social">
+
+            <a href="#" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+              <i class="bi bi-youtube"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-6 col-lg-2">
+
+          <h3 class="footer-title">
+            Explore
+          </h3>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#about">
+                Our Story
+              </a>
+            </li>
+
+            <li>
+              <a href="#menu">
+                Menu
+              </a>
+            </li>
+
+            <li>
+              <a href="#gallery">
+                Gallery
+              </a>
+            </li>
+
+            <li>
+              <a href="#reservation">
+                Reservations
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="col-6 col-lg-2">
+
+          <h3 class="footer-title">
+            Visit
+          </h3>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#contact">
+                Location
+              </a>
+            </li>
+
+            <li>
+              <a href="#contact">
+                Contact
+              </a>
+            </li>
+
+            <li>
+              <a href="#reservation">
+                Book a table
+              </a>
+            </li>
+
+            <li>
+              <a href="#menu">
+                Our menu
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="col-lg-3">
+
+          <h3 class="footer-title">
+            Hours
+          </h3>
+
+          <ul class="footer-links">
+
+            <li>
+              Mon–Fri: 11:30 AM–11 PM
+            </li>
+
+            <li>
+              Sat–Sun: 10:30 AM–11:30 PM
+            </li>
+
+          </ul>
+
+          <a
+            href="#reservation"
+            class="btn btn-orange mt-2">
+
+            Reserve a Table
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div class="footer-bottom">
+
+    <div class="container">
+
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2">
+
+        <span>
+          © <span id="year"></span>
+          Basil Restaurant. All rights reserved.
+        </span>
+
+        <span>
+          Fresh food. Warm moments.
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button
+  id="backTop"
+  class="back-top"
+  type="button"
+  aria-label="Back to top">
+
+  <i class="bi bi-arrow-up"></i>
+
+</button>
+
+
+<!-- =========================================================
+     BOOTSTRAP JS
+========================================================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+
+"use strict";
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+const navbar =
+  document.getElementById("navbar");
+
+function navbarScroll() {
+
+  navbar.classList.toggle(
+    "scrolled",
+    window.scrollY > 25
+  );
+
+}
+
+window.addEventListener(
+  "scroll",
+  navbarScroll,
+  { passive: true }
+);
+
+navbarScroll();
+
+
+/* =========================================================
+   MOBILE NAV CLOSE
+========================================================= */
+
+const navCollapse =
+  document.getElementById("navigation");
+
+document
+  .querySelectorAll("#navigation a")
+  .forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+      if (
+        window.innerWidth < 992 &&
+        navCollapse.classList.contains("show")
+      ) {
+
+        const instance =
+          bootstrap.Collapse.getInstance(navCollapse);
+
+        if (instance) {
+          instance.hide();
+        }
+
+      }
+
+    });
+
+  });
+
+
+/* =========================================================
+   MENU FILTER
+========================================================= */
+
+const filterButtons =
+  document.querySelectorAll(".menu-filter");
+
+const menuItems =
+  document.querySelectorAll(".menu-item");
+
+
+filterButtons.forEach(function(button) {
+
+  button.addEventListener("click", function() {
+
+    const filter =
+      button.dataset.filter;
+
+
+    filterButtons.forEach(function(btn) {
+      btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+
+    menuItems.forEach(function(item) {
+
+      const category =
+        item.dataset.category;
+
+      if (
+        filter === "all" ||
+        category === filter
+      ) {
+
+        item.classList.remove("hidden");
+
+      } else {
+
+        item.classList.add("hidden");
+
+      }
+
+    });
+
+  });
+
+});
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+const revealElements =
+  document.querySelectorAll(".reveal");
+
+
+if ("IntersectionObserver" in window) {
+
+  const observer =
+    new IntersectionObserver(
+      function(entries, observer) {
+
+        entries.forEach(function(entry) {
+
+          if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            observer.unobserve(entry.target);
+
+          }
+
+        });
+
+      },
+      {
+        threshold: .12
+      }
+    );
+
+
+  revealElements.forEach(function(element) {
+    observer.observe(element);
+  });
+
+} else {
+
+  revealElements.forEach(function(element) {
+    element.classList.add("visible");
+  });
+
+}
+
+
+/* =========================================================
+   DATE MINIMUM
+========================================================= */
+
+const dateInput =
+  document.getElementById("date");
+
+const today =
+  new Date().toISOString().split("T")[0];
+
+dateInput.min = today;
+
+
+/* =========================================================
+   RESERVATION FORM
+========================================================= */
+
+const reservationForm =
+  document.getElementById("reservationForm");
+
+const formMessage =
+  document.getElementById("formMessage");
+
+
+reservationForm.addEventListener(
+  "submit",
+  function(event) {
+
+    event.preventDefault();
+
+
+    if (!reservationForm.checkValidity()) {
+
+      reservationForm.classList.add(
+        "was-validated"
+      );
+
+      formMessage.className =
+        "alert alert-danger mt-3";
+
+      formMessage.textContent =
+        "Please complete all required fields.";
+
+      return;
+
+    }
+
+
+    const name =
+      document.getElementById("name").value;
+
+
+    formMessage.className =
+      "alert alert-success mt-3";
+
+    formMessage.innerHTML =
+      "<strong>Thank you, " +
+      escapeHTML(name) +
+      "!</strong> Your reservation request has been received.";
+
+
+    reservationForm.reset();
+
+    reservationForm.classList.remove(
+      "was-validated"
+    );
+
+  }
+);
+
+
+/* =========================================================
+   ESCAPE HTML
+========================================================= */
+
+function escapeHTML(value) {
+
+  return value
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+
+}
+
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+
+const backTop =
+  document.getElementById("backTop");
+
+
+function updateBackTop() {
+
+  backTop.classList.toggle(
+    "show",
+    window.scrollY > 500
+  );
+
+}
+
+
+window.addEventListener(
+  "scroll",
+  updateBackTop,
+  { passive: true }
+);
+
+
+backTop.addEventListener(
+  "click",
+  function() {
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+
+  }
+);
+
+
+/* =========================================================
+   CURRENT YEAR
+========================================================= */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+
+/* =========================================================
+   ACTIVE NAV
+========================================================= */
+
+const pageSections =
+  document.querySelectorAll(
+    "main section[id]"
+  );
+
+const navLinks =
+  document.querySelectorAll(
+    ".navbar .nav-link"
+  );
+
+
+function updateActiveNav() {
+
+  const position =
+    window.scrollY + 160;
+
+
+  pageSections.forEach(function(section) {
+
+    const top =
+      section.offsetTop;
+
+    const bottom =
+      top + section.offsetHeight;
+
+    if (
+      position >= top &&
+      position < bottom
+    ) {
+
+      navLinks.forEach(function(link) {
+        link.classList.remove("active");
+      });
+
+
+      const current =
+        document.querySelector(
+          '.nav-link[href="#' +
+          section.id +
+          '"]'
+        );
+
+
+      if (current) {
+        current.classList.add("active");
+      }
+
+    }
+
+  });
+
+}
+
+
+window.addEventListener(
+  "scroll",
+  updateActiveNav,
+  { passive: true }
+);
+
+updateActiveNav();
+
+</script>
+
+</body>
+</html>

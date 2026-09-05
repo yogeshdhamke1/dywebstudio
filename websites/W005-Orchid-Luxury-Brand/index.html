@@ -1,0 +1,2996 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>ORCHID — Maison of Modern Luxury</title>
+
+  <meta
+    name="description"
+    content="ORCHID is a modern luxury maison inspired by the rare beauty of orchids. Discover refined fragrance, beauty, accessories and timeless collections."
+  >
+
+  <meta
+    name="keywords"
+    content="Orchid luxury brand, luxury beauty, luxury fragrance, orchid perfume, luxury accessories, premium lifestyle"
+  >
+
+  <meta name="author" content="ORCHID Maison">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#130b14">
+
+  <link rel="canonical" href="https://example.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ORCHID — Maison of Modern Luxury">
+  <meta
+    property="og:description"
+    content="A rare expression of beauty, crafted for those who appreciate the extraordinary."
+  >
+  <meta property="og:url" content="https://example.com/">
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  >
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Brand",
+    "name": "ORCHID",
+    "description": "Modern luxury maison inspired by the rare beauty of orchids.",
+    "url": "https://example.com/"
+  }
+  </script>
+
+  <style>
+
+    /* =========================================================
+       ORCHID DESIGN SYSTEM
+       ========================================================= */
+
+    :root {
+      --orchid-black: #100a11;
+      --orchid-dark: #190f1b;
+      --orchid-deep: #28152c;
+      --orchid: #68416d;
+      --orchid-light: #a981a9;
+
+      --cream: #f5f0ea;
+      --white: #fffdfa;
+
+      --gold: #c9a96b;
+      --gold-light: #e5cd9a;
+
+      --text: #241d23;
+      --muted: #777077;
+
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Montserrat", Arial, sans-serif;
+
+      --shadow: 0 25px 80px rgba(25, 13, 28, .12);
+      --transition: .4s cubic-bezier(.2,.65,.2,1);
+    }
+
+    /* =========================================================
+       GLOBAL
+       ========================================================= */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      background: var(--white);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    button,
+    input {
+      font-family: inherit;
+    }
+
+    ::selection {
+      background: var(--orchid);
+      color: white;
+    }
+
+    .serif {
+      font-family: var(--serif);
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: .64rem;
+      font-weight: 600;
+      letter-spacing: .28em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
+
+    .luxury-line {
+      width: 58px;
+      height: 1px;
+      margin: 20px 0;
+      background: var(--gold);
+    }
+
+    .luxury-line.center {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(3rem, 6vw, 5.6rem);
+      font-weight: 400;
+      line-height: .92;
+      letter-spacing: -.025em;
+    }
+
+    .section-title em {
+      font-weight: 300;
+    }
+
+    .section-copy {
+      max-width: 600px;
+      color: var(--muted);
+      font-size: .84rem;
+      line-height: 1.9;
+    }
+
+    .btn-orchid {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 50px;
+      padding: 0 25px;
+      border: 1px solid var(--gold);
+      border-radius: 0;
+      background: transparent;
+      color: white;
+      font-size: .62rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      transition: var(--transition);
+    }
+
+    .btn-orchid:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--orchid-black);
+      transform: translateY(-2px);
+    }
+
+    .btn-orchid-dark {
+      border-color: var(--orchid-dark);
+      color: var(--orchid-dark);
+    }
+
+    .btn-orchid-dark:hover {
+      background: var(--orchid-dark);
+      border-color: var(--orchid-dark);
+      color: white;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    /* =========================================================
+       ACCESSIBILITY
+       ========================================================= */
+
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 20px;
+      z-index: 9999;
+      padding: 12px 18px;
+      background: var(--gold);
+      color: var(--orchid-black);
+      font-size: .75rem;
+    }
+
+    .skip-link:focus {
+      top: 20px;
+    }
+
+    /* =========================================================
+       TOP BAR
+       ========================================================= */
+
+    .top-bar {
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--orchid-black);
+      color: rgba(255,255,255,.65);
+      font-size: .52rem;
+      letter-spacing: .22em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    /* =========================================================
+       NAVIGATION
+       ========================================================= */
+
+    .site-header {
+      position: absolute;
+      top: 34px;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+    }
+
+    .navbar-orchid {
+      padding: 25px 0;
+      transition: var(--transition);
+    }
+
+    .navbar-orchid.scrolled {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 13px 0;
+      background: rgba(16,10,17,.96);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 8px 35px rgba(0,0,0,.2);
+    }
+
+    .brand {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      color: white;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 500;
+      letter-spacing: .15em;
+      line-height: .8;
+    }
+
+    .brand-subtitle {
+      margin-top: 9px;
+      color: var(--gold-light);
+      font-size: .39rem;
+      letter-spacing: .4em;
+      text-transform: uppercase;
+    }
+
+    .navbar-orchid .nav-link {
+      position: relative;
+      margin: 0 11px;
+      padding: 7px 0 !important;
+      color: rgba(255,255,255,.78);
+      font-size: .59rem;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+
+    .navbar-orchid .nav-link::after {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--gold);
+      content: "";
+      transition: width .3s ease;
+    }
+
+    .navbar-orchid .nav-link:hover::after,
+    .navbar-orchid .nav-link.active::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .nav-action {
+      color: white;
+      font-size: 1rem;
+      transition: color .25s ease;
+    }
+
+    .nav-action:hover {
+      color: var(--gold);
+    }
+
+    .navbar-toggler {
+      padding: 8px 10px;
+      border: 1px solid rgba(255,255,255,.35);
+      border-radius: 0;
+    }
+
+    .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+    /* =========================================================
+       HERO
+       ========================================================= */
+
+    .hero {
+      position: relative;
+      min-height: calc(100svh - 34px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(13,7,14,.96) 0%,
+          rgba(13,7,14,.78) 35%,
+          rgba(13,7,14,.35) 65%,
+          rgba(13,7,14,.45) 100%
+        ),
+        url("https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=2200&q=90")
+        center center / cover no-repeat;
+    }
+
+    .hero::after {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 160px;
+      background: linear-gradient(
+        transparent,
+        var(--orchid-black)
+      );
+      content: "";
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding-top: 150px;
+      padding-bottom: 120px;
+    }
+
+    .hero-kicker {
+      margin-bottom: 25px;
+      color: var(--gold-light);
+      font-size: .63rem;
+      letter-spacing: .34em;
+      text-transform: uppercase;
+    }
+
+    .hero-title {
+      max-width: 850px;
+      margin: 0 0 30px;
+      color: white;
+      font-family: var(--serif);
+      font-size: clamp(4rem, 10vw, 8.5rem);
+      font-weight: 300;
+      line-height: .76;
+      letter-spacing: -.045em;
+    }
+
+    .hero-title em {
+      color: var(--gold-light);
+      font-style: italic;
+      font-weight: 300;
+    }
+
+    .hero-description {
+      max-width: 500px;
+      margin-bottom: 30px;
+      color: rgba(255,255,255,.7);
+      font-size: .84rem;
+      line-height: 1.9;
+    }
+
+    .hero-scroll {
+      position: absolute;
+      right: 30px;
+      bottom: 40px;
+      z-index: 4;
+      color: rgba(255,255,255,.6);
+      font-size: .52rem;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+      writing-mode: vertical-rl;
+    }
+
+    .hero-scroll::after {
+      display: block;
+      width: 1px;
+      height: 55px;
+      margin: 12px auto 0;
+      background: var(--gold);
+      content: "";
+    }
+
+    /* =========================================================
+       INTRO
+       ========================================================= */
+
+    .intro-section {
+      position: relative;
+      padding: 130px 0;
+      overflow: hidden;
+      background: var(--white);
+      text-align: center;
+    }
+
+    .intro-watermark {
+      position: absolute;
+      top: 20px;
+      right: 5%;
+      color: rgba(104,65,109,.06);
+      font-family: var(--serif);
+      font-size: 17rem;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .intro-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* =========================================================
+       COLLECTIONS
+       ========================================================= */
+
+    .collections-section {
+      padding: 120px 0;
+      background: var(--cream);
+    }
+
+    .collection-card {
+      position: relative;
+      min-height: 600px;
+      height: 100%;
+      overflow: hidden;
+      background: var(--orchid-dark);
+    }
+
+    .collection-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 1s cubic-bezier(.2,.65,.2,1);
+    }
+
+    .collection-card::after {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(13,7,14,.92) 0%,
+        rgba(13,7,14,.25) 65%,
+        rgba(13,7,14,.05) 100%
+      );
+      content: "";
+    }
+
+    .collection-card:hover .collection-image {
+      transform: scale(1.06);
+    }
+
+    .collection-content {
+      position: absolute;
+      right: 30px;
+      bottom: 30px;
+      left: 30px;
+      z-index: 2;
+      color: white;
+    }
+
+    .collection-number {
+      color: var(--gold-light);
+      font-size: .55rem;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+    }
+
+    .collection-title {
+      margin: 7px 0 15px;
+      font-family: var(--serif);
+      font-size: 3rem;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    .collection-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+      font-size: .59rem;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+
+    .collection-link i {
+      color: var(--gold);
+      transition: transform .3s ease;
+    }
+
+    .collection-link:hover i {
+      transform: translateX(6px);
+    }
+
+    /* =========================================================
+       MANIFESTO
+       ========================================================= */
+
+    .manifesto {
+      position: relative;
+      padding: 140px 0;
+      overflow: hidden;
+      background: var(--orchid-dark);
+      color: white;
+    }
+
+    .manifesto::after {
+      position: absolute;
+      top: 50%;
+      right: -5%;
+      transform: translateY(-50%);
+      color: rgba(255,255,255,.025);
+      content: "O";
+      font-family: var(--serif);
+      font-size: 45vw;
+      line-height: .5;
+    }
+
+    .manifesto-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .manifesto-text {
+      max-width: 1000px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(3rem, 6vw, 5.8rem);
+      font-weight: 300;
+      line-height: .98;
+    }
+
+    .manifesto-text em {
+      color: var(--gold-light);
+    }
+
+    /* =========================================================
+       PRODUCTS
+       ========================================================= */
+
+    .products-section {
+      padding: 130px 0;
+      background: var(--white);
+    }
+
+    .product-card {
+      height: 100%;
+    }
+
+    .product-image {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: #eee6eb;
+    }
+
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .7s ease;
+    }
+
+    .product-card:hover .product-image img {
+      transform: scale(1.05);
+    }
+
+    .product-label {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      z-index: 2;
+      padding: 7px 10px;
+      background: rgba(255,255,255,.94);
+      color: var(--orchid-dark);
+      font-size: .5rem;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .wishlist {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      z-index: 3;
+      width: 38px;
+      height: 38px;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(255,255,255,.95);
+      color: var(--orchid-dark);
+      transition: var(--transition);
+    }
+
+    .wishlist:hover,
+    .wishlist.active {
+      background: var(--orchid-dark);
+      color: white;
+    }
+
+    .product-info {
+      padding-top: 20px;
+    }
+
+    .product-category {
+      color: var(--gold);
+      font-size: .55rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+
+    .product-name {
+      margin: 5px 0 2px;
+      font-family: var(--serif);
+      font-size: 1.8rem;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    .product-price {
+      color: var(--muted);
+      font-size: .7rem;
+    }
+
+    .product-view {
+      margin-top: 12px;
+      padding: 0 0 4px;
+      border: 0;
+      border-bottom: 1px solid var(--orchid-dark);
+      background: transparent;
+      color: var(--orchid-dark);
+      font-size: .57rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    /* =========================================================
+       MAISON
+       ========================================================= */
+
+    .maison-section {
+      padding: 130px 0;
+      background: var(--cream);
+    }
+
+    .maison-image {
+      width: 100%;
+      height: 650px;
+      overflow: hidden;
+    }
+
+    .maison-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .maison-card {
+      position: relative;
+      z-index: 2;
+      margin-left: -90px;
+      padding: 65px;
+      background: var(--orchid-dark);
+      color: white;
+      box-shadow: 0 30px 80px rgba(24,10,27,.18);
+    }
+
+    .maison-card .section-title {
+      color: white;
+    }
+
+    .maison-card p {
+      color: rgba(255,255,255,.68);
+      font-size: .82rem;
+      line-height: 1.9;
+    }
+
+    /* =========================================================
+       JOURNAL
+       ========================================================= */
+
+    .journal-section {
+      padding: 130px 0;
+      background: var(--white);
+    }
+
+    .journal-image {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+    }
+
+    .journal-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .7s ease;
+    }
+
+    .journal-card:hover .journal-image img {
+      transform: scale(1.04);
+    }
+
+    .journal-meta {
+      margin-top: 18px;
+      color: var(--gold);
+      font-size: .54rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    .journal-title {
+      margin-top: 7px;
+      font-family: var(--serif);
+      font-size: 2.3rem;
+      font-weight: 500;
+      line-height: 1;
+    }
+
+    /* =========================================================
+       NEWSLETTER
+       ========================================================= */
+
+    .newsletter {
+      padding: 120px 0;
+      background:
+        linear-gradient(
+          rgba(20,10,22,.92),
+          rgba(20,10,22,.92)
+        ),
+        url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1800&q=85")
+        center / cover no-repeat;
+      color: white;
+      text-align: center;
+    }
+
+    .newsletter-copy {
+      max-width: 560px;
+      margin: 25px auto 0;
+      color: rgba(255,255,255,.62);
+      font-size: .82rem;
+    }
+
+    .newsletter-form {
+      max-width: 650px;
+      margin: 35px auto 0;
+    }
+
+    .newsletter-input {
+      height: 56px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 0;
+      background: transparent;
+      color: white;
+      font-size: .72rem;
+    }
+
+    .newsletter-input::placeholder {
+      color: rgba(255,255,255,.45);
+    }
+
+    .newsletter-input:focus {
+      border-color: var(--gold);
+      background: transparent;
+      color: white;
+      box-shadow: none;
+    }
+
+    .newsletter-button {
+      width: 100%;
+      height: 56px;
+      border: 1px solid var(--gold);
+      border-radius: 0;
+      background: var(--gold);
+      color: var(--orchid-black);
+      font-size: .59rem;
+      font-weight: 600;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .newsletter-button:hover {
+      background: var(--gold-light);
+      border-color: var(--gold-light);
+    }
+
+    /* =========================================================
+       CONTACT
+       ========================================================= */
+
+    .contact-section {
+      padding: 110px 0;
+      background: var(--cream);
+      text-align: center;
+    }
+
+    /* =========================================================
+       FOOTER
+       ========================================================= */
+
+    .footer {
+      padding: 80px 0 25px;
+      background: var(--orchid-black);
+      color: white;
+    }
+
+    .footer-logo {
+      font-family: var(--serif);
+      font-size: 3.2rem;
+      letter-spacing: .14em;
+    }
+
+    .footer-description {
+      max-width: 340px;
+      color: rgba(255,255,255,.48);
+      font-size: .73rem;
+      line-height: 1.9;
+    }
+
+    .footer-heading {
+      margin-bottom: 18px;
+      color: var(--gold-light);
+      font-size: .56rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+
+    .footer-links {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 8px;
+    }
+
+    .footer-links a {
+      color: rgba(255,255,255,.55);
+      font-size: .7rem;
+      transition: color .25s ease;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .social {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      margin-right: 5px;
+      border: 1px solid rgba(255,255,255,.18);
+      color: white;
+      transition: var(--transition);
+    }
+
+    .social:hover {
+      border-color: var(--gold);
+      background: var(--gold);
+      color: var(--orchid-black);
+    }
+
+    .footer-bottom {
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,.1);
+      color: rgba(255,255,255,.3);
+      font-size: .54rem;
+    }
+
+    /* =========================================================
+       BACK TO TOP
+       ========================================================= */
+
+    #backToTop {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 900;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--gold);
+      background: var(--orchid-dark);
+      color: white;
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+    }
+
+    #backToTop.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    #backToTop:hover {
+      background: var(--gold);
+      color: var(--orchid-black);
+    }
+
+    /* =========================================================
+       MODAL
+       ========================================================= */
+
+    .modal-content {
+      overflow: hidden;
+      border: 0;
+      border-radius: 0;
+      background: var(--white);
+    }
+
+    .modal-image {
+      width: 100%;
+      height: 560px;
+      object-fit: cover;
+    }
+
+    .modal-title {
+      font-family: var(--serif);
+      font-size: 3.2rem;
+      line-height: 1;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      z-index: 5;
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 50%;
+      background: white;
+    }
+
+    /* =========================================================
+       TOAST
+       ========================================================= */
+
+    .toast {
+      border: 0;
+      border-radius: 0;
+      background: var(--orchid-dark);
+      color: white;
+    }
+
+    /* =========================================================
+       TABLET
+       ========================================================= */
+
+    @media (max-width: 991.98px) {
+
+      .site-header {
+        top: 34px;
+      }
+
+      .navbar-orchid {
+        padding: 18px 0;
+        background: rgba(16,10,17,.88);
+      }
+
+      .navbar-orchid.scrolled {
+        top: 0;
+      }
+
+      .navbar-collapse {
+        margin-top: 18px;
+        padding: 12px 0 8px;
+        border-top: 1px solid rgba(255,255,255,.12);
+      }
+
+      .navbar-orchid .nav-link {
+        margin: 0;
+        padding: 11px 0 !important;
+      }
+
+      .nav-actions {
+        margin-top: 12px;
+      }
+
+      .hero {
+        min-height: 820px;
+        background-position: 65% center;
+      }
+
+      .hero-content {
+        padding-top: 170px;
+      }
+
+      .collections-section,
+      .products-section,
+      .maison-section,
+      .journal-section {
+        padding: 95px 0;
+      }
+
+      .collection-card {
+        min-height: 550px;
+      }
+
+      .maison-image {
+        height: 550px;
+      }
+
+      .maison-card {
+        margin: -60px 35px 0;
+      }
+    }
+
+    /* =========================================================
+       MOBILE
+       ========================================================= */
+
+    @media (max-width: 767.98px) {
+
+      body {
+        font-size: 14px;
+      }
+
+      .top-bar {
+        height: 30px;
+        padding: 0 10px;
+        font-size: .43rem;
+        letter-spacing: .12em;
+      }
+
+      .site-header {
+        top: 30px;
+      }
+
+      .brand-name {
+        font-size: 1.65rem;
+      }
+
+      .brand-subtitle {
+        font-size: .32rem;
+        letter-spacing: .3em;
+      }
+
+      .hero {
+        min-height: 760px;
+        background-position: 68% center;
+      }
+
+      .hero-content {
+        padding-top: 155px;
+        padding-bottom: 90px;
+      }
+
+      .hero-title {
+        max-width: 100%;
+        font-size: clamp(4rem, 20vw, 6rem);
+      }
+
+      .hero-description {
+        max-width: 100%;
+        font-size: .76rem;
+      }
+
+      .hero-scroll {
+        display: none;
+      }
+
+      .btn-orchid {
+        width: 100%;
+      }
+
+      .intro-section,
+      .collections-section,
+      .products-section,
+      .maison-section,
+      .journal-section {
+        padding: 75px 0;
+      }
+
+      .intro-watermark {
+        font-size: 9rem;
+      }
+
+      .section-title {
+        font-size: clamp(3rem, 15vw, 4.4rem);
+      }
+
+      .section-copy {
+        font-size: .78rem;
+      }
+
+      .collection-card {
+        min-height: 500px;
+      }
+
+      .collection-title {
+        font-size: 2.7rem;
+      }
+
+      .manifesto {
+        padding: 90px 0;
+      }
+
+      .manifesto-text {
+        font-size: clamp(2.8rem, 13vw, 4rem);
+      }
+
+      .product-name {
+        font-size: 1.65rem;
+      }
+
+      .maison-image {
+        height: 400px;
+      }
+
+      .maison-card {
+        margin: -45px 15px 0;
+        padding: 40px 25px;
+      }
+
+      .maison-card p {
+        font-size: .76rem;
+      }
+
+      .journal-title {
+        font-size: 2rem;
+      }
+
+      .newsletter,
+      .contact-section {
+        padding: 80px 0;
+      }
+
+      .newsletter-button {
+        margin-top: 8px;
+      }
+
+      .modal-image {
+        height: 360px;
+      }
+
+      .modal-title {
+        font-size: 2.6rem;
+      }
+
+      .footer {
+        padding-top: 60px;
+      }
+
+      .footer-bottom {
+        line-height: 1.8;
+      }
+    }
+
+    /* =========================================================
+       REDUCED MOTION
+       ========================================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Skip navigation -->
+  <a href="#main-content" class="skip-link">
+    Skip to main content
+  </a>
+
+  <!-- =======================================================
+       TOP BAR
+       ======================================================= -->
+
+  <div class="top-bar">
+    Complimentary worldwide delivery on signature pieces
+  </div>
+
+  <!-- =======================================================
+       HEADER
+       ======================================================= -->
+
+  <header class="site-header">
+
+    <nav
+      id="mainNav"
+      class="navbar navbar-expand-lg navbar-orchid"
+      aria-label="Main navigation"
+    >
+
+      <div class="container">
+
+        <!-- Brand -->
+
+        <a href="#home" class="brand" aria-label="ORCHID home">
+
+          <span class="brand-name">
+            ORCHID
+          </span>
+
+          <span class="brand-subtitle">
+            Maison de beauté
+          </span>
+
+        </a>
+
+        <!-- Mobile button -->
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavigation"
+          aria-controls="mainNavigation"
+          aria-expanded="false"
+          aria-label="Open navigation"
+        >
+
+          <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Navigation -->
+
+        <div
+          id="mainNavigation"
+          class="collapse navbar-collapse"
+        >
+
+          <ul class="navbar-nav mx-auto align-items-lg-center">
+
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">
+                Home
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#collections">
+                Collections
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#maison">
+                The Maison
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#signature">
+                Signature
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#journal">
+                Journal
+              </a>
+            </li>
+
+          </ul>
+
+          <div class="nav-actions">
+
+            <a
+              href="#newsletter"
+              class="nav-action"
+              aria-label="Newsletter"
+            >
+              <i class="bi bi-envelope"></i>
+            </a>
+
+            <a
+              href="#contact"
+              class="nav-action"
+              aria-label="Contact"
+            >
+              <i class="bi bi-chat"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- =======================================================
+       MAIN
+       ======================================================= -->
+
+  <main id="main-content">
+
+    <!-- =====================================================
+         HERO
+         ===================================================== -->
+
+    <section
+      id="home"
+      class="hero"
+      aria-labelledby="heroTitle"
+    >
+
+      <div class="container">
+
+        <div class="hero-content">
+
+          <div class="row">
+
+            <div class="col-xl-8 col-lg-9">
+
+              <div class="hero-kicker">
+                Maison of modern luxury
+              </div>
+
+              <h1 id="heroTitle" class="hero-title">
+                Rare.<br>
+                <em>Refined.</em><br>
+                Orchid.
+              </h1>
+
+              <p class="hero-description">
+                An expression of modern elegance inspired by nature's
+                most enigmatic bloom. Discover objects, fragrances
+                and rituals created for a life beautifully considered.
+              </p>
+
+              <div class="row g-2 g-sm-3">
+
+                <div class="col-sm-auto">
+                  <a
+                    href="#collections"
+                    class="btn btn-orchid"
+                  >
+                    Explore collections
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+
+                <div class="col-sm-auto">
+                  <a
+                    href="#maison"
+                    class="btn btn-orchid"
+                  >
+                    Discover the maison
+                  </a>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-scroll">
+        Discover
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         INTRO
+         ===================================================== -->
+
+    <section class="intro-section">
+
+      <div class="intro-watermark">
+        O
+      </div>
+
+      <div class="container intro-content">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-8">
+
+            <div class="eyebrow">
+              The Orchid Philosophy
+            </div>
+
+            <div class="luxury-line center"></div>
+
+            <h2 class="section-title">
+              Beauty should feel
+              <em>inevitable.</em>
+            </h2>
+
+            <p class="section-copy mx-auto mt-4">
+              ORCHID exists at the intersection of nature,
+              craftsmanship and quiet confidence. Every creation
+              is considered, restrained and designed to become
+              part of your personal ritual.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         COLLECTIONS
+         ===================================================== -->
+
+    <section
+      id="collections"
+      class="collections-section"
+      aria-labelledby="collectionsTitle"
+    >
+
+      <div class="container">
+
+        <div class="row align-items-end g-4 mb-5">
+
+          <div class="col-lg-7">
+
+            <div class="eyebrow">
+              Curated collections
+            </div>
+
+            <div class="luxury-line"></div>
+
+            <h2
+              id="collectionsTitle"
+              class="section-title"
+            >
+              The world<br>
+              of ORCHID
+            </h2>
+
+          </div>
+
+          <div class="col-lg-5">
+
+            <p class="section-copy ms-lg-auto mb-0">
+              Three expressions of the house. Each collection
+              translates the delicate strength of the orchid
+              into a different language of luxury.
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="row g-4">
+
+          <!-- Collection 1 -->
+
+          <div class="col-md-6 col-lg-4">
+
+            <article class="collection-card">
+
+              <img
+                class="collection-image"
+                src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1000&q=85"
+                alt="Elegant fashion collection"
+                loading="lazy"
+              >
+
+              <div class="collection-content">
+
+                <div class="collection-number">
+                  Collection 01
+                </div>
+
+                <h3 class="collection-title">
+                  Éclat
+                </h3>
+
+                <a
+                  href="#signature"
+                  class="collection-link"
+                >
+                  Discover
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+
+              </div>
+
+            </article>
+
+          </div>
+
+          <!-- Collection 2 -->
+
+          <div class="col-md-6 col-lg-4">
+
+            <article class="collection-card">
+
+              <img
+                class="collection-image"
+                src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=1000&q=85"
+                alt="Luxury fragrance collection"
+                loading="lazy"
+              >
+
+              <div class="collection-content">
+
+                <div class="collection-number">
+                  Collection 02
+                </div>
+
+                <h3 class="collection-title">
+                  Nocturne
+                </h3>
+
+                <a
+                  href="#signature"
+                  class="collection-link"
+                >
+                  Discover
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+
+              </div>
+
+            </article>
+
+          </div>
+
+          <!-- Collection 3 -->
+
+          <div class="col-md-12 col-lg-4">
+
+            <article class="collection-card">
+
+              <img
+                class="collection-image"
+                src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1000&q=85"
+                alt="Luxury wardrobe collection"
+                loading="lazy"
+              >
+
+              <div class="collection-content">
+
+                <div class="collection-number">
+                  Collection 03
+                </div>
+
+                <h3 class="collection-title">
+                  Essence
+                </h3>
+
+                <a
+                  href="#signature"
+                  class="collection-link"
+                >
+                  Discover
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+
+              </div>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         MANIFESTO
+         ===================================================== -->
+
+    <section class="manifesto">
+
+      <div class="container manifesto-content">
+
+        <div class="eyebrow mb-4">
+          Our manifesto
+        </div>
+
+        <h2 class="manifesto-text">
+          “We believe luxury is not about being
+          <em>seen.</em>
+          It is about being remembered.”
+        </h2>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         SIGNATURE
+         ===================================================== -->
+
+    <section
+      id="signature"
+      class="products-section"
+      aria-labelledby="signatureTitle"
+    >
+
+      <div class="container">
+
+        <div class="row align-items-end g-4 mb-5">
+
+          <div class="col-lg-7">
+
+            <div class="eyebrow">
+              House signatures
+            </div>
+
+            <div class="luxury-line"></div>
+
+            <h2
+              id="signatureTitle"
+              class="section-title"
+            >
+              Icons of<br>
+              the house
+            </h2>
+
+          </div>
+
+          <div class="col-lg-5">
+
+            <p class="section-copy ms-lg-auto mb-0">
+              Timeless pieces designed to transcend seasons,
+              trends and occasions.
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="row g-4">
+
+          <!-- Product -->
+
+          <div class="col-12 col-sm-6 col-lg-3">
+
+            <article class="product-card">
+
+              <div class="product-image">
+
+                <span class="product-label">
+                  Signature
+                </span>
+
+                <button
+                  type="button"
+                  class="wishlist"
+                  aria-label="Add Orchid No. 01 to wishlist"
+                >
+                  <i class="bi bi-heart"></i>
+                </button>
+
+                <img
+                  src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85"
+                  alt="Orchid No. 01 perfume"
+                  loading="lazy"
+                >
+
+              </div>
+
+              <div class="product-info">
+
+                <div class="product-category">
+                  Eau de parfum
+                </div>
+
+                <h3 class="product-name">
+                  Orchid No. 01
+                </h3>
+
+                <div class="product-price">
+                  $220
+                </div>
+
+                <button
+                  type="button"
+                  class="product-view"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-product="Orchid No. 01"
+                  data-price="$220"
+                  data-description="A luminous floral composition layered with rare orchid, soft woods and warm amber."
+                  data-image="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85"
+                >
+                  View piece
+                  <i class="bi bi-arrow-right"></i>
+                </button>
+
+              </div>
+
+            </article>
+
+          </div>
+
+          <!-- Product -->
+
+          <div class="col-12 col-sm-6 col-lg-3">
+
+            <article class="product-card">
+
+              <div class="product-image">
+
+                <span class="product-label">
+                  New
+                </span>
+
+                <button
+                  type="button"
+                  class="wishlist"
+                  aria-label="Add Velvet Bloom to wishlist"
+                >
+                  <i class="bi bi-heart"></i>
+                </button>
+
+                <img
+                  src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=85"
+                  alt="Velvet Bloom beauty collection"
+                  loading="lazy"
+                >
+
+              </div>
+
+              <div class="product-info">
+
+                <div class="product-category">
+                  Beauty ritual
+                </div>
+
+                <h3 class="product-name">
+                  Velvet Bloom
+                </h3>
+
+                <div class="product-price">
+                  $145
+                </div>
+
+                <button
+                  type="button"
+                  class="product-view"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-product="Velvet Bloom"
+                  data-price="$145"
+                  data-description="A sensorial beauty ritual inspired by the soft texture and depth of orchid petals."
+                  data-image="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=900&q=85"
+                >
+                  View piece
+                  <i class="bi bi-arrow-right"></i>
+                </button>
+
+              </div>
+
+            </article>
+
+          </div>
+
+          <!-- Product -->
+
+          <div class="col-12 col-sm-6 col-lg-3">
+
+            <article class="product-card">
+
+              <div class="product-image">
+
+                <button
+                  type="button"
+                  class="wishlist"
+                  aria-label="Add Orchid Veil to wishlist"
+                >
+                  <i class="bi bi-heart"></i>
+                </button>
+
+                <img
+                  src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=900&q=85"
+                  alt="Orchid Veil luxury accessory"
+                  loading="lazy"
+                >
+
+              </div>
+
+              <div class="product-info">
+
+                <div class="product-category">
+                  Accessories
+                </div>
+
+                <h3 class="product-name">
+                  Orchid Veil
+                </h3>
+
+                <div class="product-price">
+                  $390
+                </div>
+
+                <button
+                  type="button"
+                  class="product-view"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-product="Orchid Veil"
+                  data-price="$390"
+                  data-description="A refined silk accessory created as a subtle statement of the ORCHID house."
+                  data-image="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=900&q=85"
+                >
+                  View piece
+                  <i class="bi bi-arrow-right"></i>
+                </button>
+
+              </div>
+
+            </article>
+
+          </div>
+
+          <!-- Product -->
+
+          <div class="col-12 col-sm-6 col-lg-3">
+
+            <article class="product-card">
+
+              <div class="product-image">
+
+                <span class="product-label">
+                  Limited
+                </span>
+
+                <button
+                  type="button"
+                  class="wishlist"
+                  aria-label="Add Black Orchid to wishlist"
+                >
+                  <i class="bi bi-heart"></i>
+                </button>
+
+                <img
+                  src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85"
+                  alt="Black Orchid beauty collection"
+                  loading="lazy"
+                >
+
+              </div>
+
+              <div class="product-info">
+
+                <div class="product-category">
+                  Limited edition
+                </div>
+
+                <h3 class="product-name">
+                  Black Orchid
+                </h3>
+
+                <div class="product-price">
+                  $275
+                </div>
+
+                <button
+                  type="button"
+                  class="product-view"
+                  data-bs-toggle="modal"
+                  data-bs-target="#productModal"
+                  data-product="Black Orchid"
+                  data-price="$275"
+                  data-description="A deeper interpretation of the orchid: mysterious, sensual and deliberately unconventional."
+                  data-image="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85"
+                >
+                  View piece
+                  <i class="bi bi-arrow-right"></i>
+                </button>
+
+              </div>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         MAISON
+         ===================================================== -->
+
+    <section
+      id="maison"
+      class="maison-section"
+      aria-labelledby="maisonTitle"
+    >
+
+      <div class="container">
+
+        <div class="row align-items-center g-0">
+
+          <div class="col-lg-7">
+
+            <div class="maison-image">
+
+              <img
+                src="https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=1400&q=85"
+                alt="Elegant luxury atelier"
+                loading="lazy"
+              >
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-5">
+
+            <div class="maison-card">
+
+              <div class="eyebrow">
+                The Maison
+              </div>
+
+              <div class="luxury-line"></div>
+
+              <h2
+                id="maisonTitle"
+                class="section-title"
+              >
+                Crafted<br>
+                quietly.
+              </h2>
+
+              <p class="mt-4">
+                ORCHID is built around the belief that true luxury
+                doesn't need to announce itself.
+              </p>
+
+              <p>
+                From the first sketch to the final detail, our
+                process is guided by restraint, precision and
+                respect for beautiful materials.
+              </p>
+
+              <p>
+                We create fewer things, better.
+              </p>
+
+              <a
+                href="#contact"
+                class="btn btn-orchid mt-3"
+              >
+                Meet the maison
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         JOURNAL
+         ===================================================== -->
+
+    <section
+      id="journal"
+      class="journal-section"
+      aria-labelledby="journalTitle"
+    >
+
+      <div class="container">
+
+        <div class="row align-items-end g-4 mb-5">
+
+          <div class="col-lg-7">
+
+            <div class="eyebrow">
+              The Orchid Journal
+            </div>
+
+            <div class="luxury-line"></div>
+
+            <h2
+              id="journalTitle"
+              class="section-title"
+            >
+              Notes on<br>
+              beauty
+            </h2>
+
+          </div>
+
+          <div class="col-lg-5">
+
+            <p class="section-copy ms-lg-auto mb-0">
+              Stories, rituals and observations from the world
+              of ORCHID.
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="row g-5">
+
+          <article class="col-lg-7 journal-card">
+
+            <a href="#contact">
+
+              <div class="journal-image">
+
+                <img
+                  src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=85"
+                  alt="Orchid flowers in natural light"
+                  loading="lazy"
+                >
+
+              </div>
+
+              <div class="journal-meta">
+                Botanical / 06.08.26
+              </div>
+
+              <h3 class="journal-title">
+                The language of orchids
+              </h3>
+
+            </a>
+
+          </article>
+
+          <article class="col-lg-5 journal-card">
+
+            <a href="#contact">
+
+              <div class="journal-image">
+
+                <img
+                  src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1100&q=85"
+                  alt="Minimal luxury interior"
+                  loading="lazy"
+                >
+
+              </div>
+
+              <div class="journal-meta">
+                Ritual / 21.07.26
+              </div>
+
+              <h3 class="journal-title">
+                The art of the quiet ritual
+              </h3>
+
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         NEWSLETTER
+         ===================================================== -->
+
+    <section
+      id="newsletter"
+      class="newsletter"
+      aria-labelledby="newsletterTitle"
+    >
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-8">
+
+            <div class="eyebrow">
+              Private correspondence
+            </div>
+
+            <div class="luxury-line center"></div>
+
+            <h2
+              id="newsletterTitle"
+              class="section-title"
+            >
+              Enter the world<br>
+              of ORCHID.
+            </h2>
+
+            <p class="newsletter-copy">
+              Receive private invitations, new collection
+              announcements and stories from the maison.
+            </p>
+
+            <form
+              id="newsletterForm"
+              class="newsletter-form"
+              novalidate
+            >
+
+              <div class="row g-2">
+
+                <div class="col-md">
+
+                  <label
+                    for="email"
+                    class="visually-hidden"
+                  >
+                    Email address
+                  </label>
+
+                  <input
+                    id="email"
+                    type="email"
+                    class="form-control newsletter-input"
+                    placeholder="Your email address"
+                    autocomplete="email"
+                    required
+                  >
+
+                </div>
+
+                <div class="col-md-auto">
+
+                  <button
+                    type="submit"
+                    class="newsletter-button"
+                  >
+                    Subscribe
+                  </button>
+
+                </div>
+
+              </div>
+
+              <div
+                id="emailError"
+                class="text-danger small mt-2 text-start"
+                aria-live="polite"
+              ></div>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+         CONTACT
+         ===================================================== -->
+
+    <section
+      id="contact"
+      class="contact-section"
+      aria-labelledby="contactTitle"
+    >
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-7">
+
+            <div class="eyebrow">
+              Private appointments
+            </div>
+
+            <div class="luxury-line center"></div>
+
+            <h2
+              id="contactTitle"
+              class="section-title"
+            >
+              Speak with<br>
+              ORCHID
+            </h2>
+
+            <p class="section-copy mx-auto mt-4">
+              For private consultations, gifting services,
+              press enquiries or maison collaborations, our
+              team is available by appointment.
+            </p>
+
+            <a
+              href="mailto:hello@orchid-maison.com"
+              class="btn btn-orchid btn-orchid-dark mt-4"
+            >
+              hello@orchid-maison.com
+              <i class="bi bi-arrow-up-right"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =======================================================
+       FOOTER
+       ======================================================= -->
+
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="row g-5">
+
+        <div class="col-lg-5">
+
+          <div class="footer-logo">
+            ORCHID
+          </div>
+
+          <p class="footer-description mt-3">
+            A modern maison dedicated to the quiet art of
+            beauty, craftsmanship and extraordinary detail.
+          </p>
+
+          <div class="mt-4">
+
+            <a
+              href="#"
+              class="social"
+              aria-label="Instagram"
+            >
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a
+              href="#"
+              class="social"
+              aria-label="Pinterest"
+            >
+              <i class="bi bi-pinterest"></i>
+            </a>
+
+            <a
+              href="#"
+              class="social"
+              aria-label="Facebook"
+            >
+              <i class="bi bi-facebook"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="col-6 col-lg-2">
+
+          <div class="footer-heading">
+            Explore
+          </div>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#collections">
+                Collections
+              </a>
+            </li>
+
+            <li>
+              <a href="#signature">
+                Signature
+              </a>
+            </li>
+
+            <li>
+              <a href="#maison">
+                The Maison
+              </a>
+            </li>
+
+            <li>
+              <a href="#journal">
+                Journal
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <div class="col-6 col-lg-2">
+
+          <div class="footer-heading">
+            Client care
+          </div>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#contact">
+                Contact
+              </a>
+            </li>
+
+            <li>
+              <a href="#newsletter">
+                Newsletter
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                Shipping
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                Returns
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <div class="col-lg-3">
+
+          <div class="footer-heading">
+            Visit
+          </div>
+
+          <p class="footer-description">
+            By private appointment<br>
+            Paris · London · New York
+          </p>
+
+          <a
+            href="mailto:hello@orchid-maison.com"
+            style="color:var(--gold-light);font-size:.68rem;"
+          >
+            hello@orchid-maison.com
+          </a>
+
+        </div>
+
+      </div>
+
+      <div
+        class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2"
+      >
+
+        <span>
+          © 2026 ORCHID MAISON. All rights reserved.
+        </span>
+
+        <span>
+          Privacy · Terms · Accessibility
+        </span>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- =======================================================
+       PRODUCT MODAL
+       ======================================================= -->
+
+  <div
+    class="modal fade"
+    id="productModal"
+    tabindex="-1"
+    aria-labelledby="modalProductTitle"
+    aria-hidden="true"
+  >
+
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+
+      <div class="modal-content">
+
+        <button
+          type="button"
+          class="modal-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        >
+          <i class="bi bi-x-lg"></i>
+        </button>
+
+        <div class="row g-0">
+
+          <div class="col-lg-6">
+
+            <img
+              id="modalProductImage"
+              class="modal-image"
+              src=""
+              alt=""
+            >
+
+          </div>
+
+          <div class="col-lg-6 d-flex align-items-center">
+
+            <div class="p-4 p-lg-5">
+
+              <div class="eyebrow">
+                ORCHID signature
+              </div>
+
+              <div class="luxury-line"></div>
+
+              <h2
+                id="modalProductTitle"
+                class="modal-title"
+              >
+                Product
+              </h2>
+
+              <div
+                id="modalProductPrice"
+                class="mt-3"
+                style="color:var(--gold);"
+              ></div>
+
+              <p
+                id="modalProductDescription"
+                class="mt-4"
+                style="color:var(--muted);font-size:.82rem;"
+              ></p>
+
+              <button
+                id="addToCollection"
+                type="button"
+                class="btn btn-orchid btn-orchid-dark mt-3"
+              >
+                Add to collection
+                <i class="bi bi-bag"></i>
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- =======================================================
+       TOAST
+       ======================================================= -->
+
+  <div
+    class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3"
+    style="z-index:3000;"
+  >
+
+    <div
+      id="orchidToast"
+      class="toast"
+      role="status"
+      aria-live="polite"
+    >
+
+      <div class="d-flex">
+
+        <div
+          id="toastMessage"
+          class="toast-body"
+        >
+          Added to your ORCHID collection.
+        </div>
+
+        <button
+          type="button"
+          class="btn-close btn-close-white me-2 m-auto"
+          data-bs-dismiss="toast"
+          aria-label="Close"
+        ></button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- =======================================================
+       BACK TO TOP
+       ======================================================= -->
+
+  <button
+    id="backToTop"
+    type="button"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+      /* =====================================================
+         ELEMENTS
+         ===================================================== */
+
+      const navbar = document.getElementById("mainNav");
+      const backToTop = document.getElementById("backToTop");
+      const navigation = document.getElementById("mainNavigation");
+
+      /* =====================================================
+         NAVBAR SCROLL
+         ===================================================== */
+
+      function updateNavbar() {
+
+        if (window.scrollY > 60) {
+
+          navbar.classList.add("scrolled");
+          backToTop.classList.add("show");
+
+        } else {
+
+          navbar.classList.remove("scrolled");
+          backToTop.classList.remove("show");
+
+        }
+
+      }
+
+      window.addEventListener(
+        "scroll",
+        updateNavbar,
+        { passive: true }
+      );
+
+      updateNavbar();
+
+      /* =====================================================
+         BACK TO TOP
+         ===================================================== */
+
+      backToTop.addEventListener("click", function () {
+
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+
+      });
+
+      /* =====================================================
+         MOBILE NAVIGATION
+         ===================================================== */
+
+      document
+        .querySelectorAll("#mainNavigation .nav-link")
+        .forEach(function (link) {
+
+          link.addEventListener("click", function () {
+
+            if (window.innerWidth < 992) {
+
+              const collapse =
+                bootstrap.Collapse.getInstance(navigation) ||
+                new bootstrap.Collapse(
+                  navigation,
+                  { toggle: false }
+                );
+
+              collapse.hide();
+
+            }
+
+          });
+
+        });
+
+      /* =====================================================
+         ACTIVE NAVIGATION
+         ===================================================== */
+
+      const sections =
+        document.querySelectorAll(
+          "main section[id]"
+        );
+
+      const navLinks =
+        document.querySelectorAll(
+          ".navbar-orchid .nav-link"
+        );
+
+      const sectionObserver =
+        new IntersectionObserver(
+          function (entries) {
+
+            entries.forEach(function (entry) {
+
+              if (!entry.isIntersecting) {
+                return;
+              }
+
+              navLinks.forEach(function (link) {
+                link.classList.remove("active");
+              });
+
+              const activeLink =
+                document.querySelector(
+                  '.navbar-orchid .nav-link[href="#' +
+                  entry.target.id +
+                  '"]'
+                );
+
+              if (activeLink) {
+                activeLink.classList.add("active");
+              }
+
+            });
+
+          },
+          {
+            rootMargin: "-35% 0px -55% 0px"
+          }
+        );
+
+      sections.forEach(function (section) {
+        sectionObserver.observe(section);
+      });
+
+      /* =====================================================
+         WISHLIST
+         ===================================================== */
+
+      document
+        .querySelectorAll(".wishlist")
+        .forEach(function (button) {
+
+          button.addEventListener(
+            "click",
+            function () {
+
+              button.classList.toggle("active");
+
+              const icon =
+                button.querySelector("i");
+
+              if (
+                button.classList.contains("active")
+              ) {
+
+                icon.classList.remove("bi-heart");
+                icon.classList.add("bi-heart-fill");
+
+              } else {
+
+                icon.classList.remove("bi-heart-fill");
+                icon.classList.add("bi-heart");
+
+              }
+
+            }
+          );
+
+        });
+
+      /* =====================================================
+         PRODUCT MODAL
+         ===================================================== */
+
+      const modalTitle =
+        document.getElementById(
+          "modalProductTitle"
+        );
+
+      const modalPrice =
+        document.getElementById(
+          "modalProductPrice"
+        );
+
+      const modalDescription =
+        document.getElementById(
+          "modalProductDescription"
+        );
+
+      const modalImage =
+        document.getElementById(
+          "modalProductImage"
+        );
+
+      document
+        .querySelectorAll(".product-view")
+        .forEach(function (button) {
+
+          button.addEventListener(
+            "click",
+            function () {
+
+              modalTitle.textContent =
+                button.dataset.product;
+
+              modalPrice.textContent =
+                button.dataset.price;
+
+              modalDescription.textContent =
+                button.dataset.description;
+
+              modalImage.src =
+                button.dataset.image;
+
+              modalImage.alt =
+                button.dataset.product;
+
+            }
+          );
+
+        });
+
+      /* =====================================================
+         TOAST
+         ===================================================== */
+
+      const toastElement =
+        document.getElementById(
+          "orchidToast"
+        );
+
+      const toastMessage =
+        document.getElementById(
+          "toastMessage"
+        );
+
+      const toast =
+        bootstrap.Toast.getOrCreateInstance(
+          toastElement
+        );
+
+      document
+        .getElementById("addToCollection")
+        .addEventListener(
+          "click",
+          function () {
+
+            toastMessage.textContent =
+              "Added to your ORCHID collection.";
+
+            toast.show();
+
+          }
+        );
+
+      /* =====================================================
+         NEWSLETTER
+         ===================================================== */
+
+      const newsletterForm =
+        document.getElementById(
+          "newsletterForm"
+        );
+
+      const email =
+        document.getElementById("email");
+
+      const emailError =
+        document.getElementById(
+          "emailError"
+        );
+
+      newsletterForm.addEventListener(
+        "submit",
+        function (event) {
+
+          event.preventDefault();
+
+          emailError.textContent = "";
+
+          if (!email.value.trim()) {
+
+            emailError.textContent =
+              "Please enter your email address.";
+
+            email.focus();
+
+            return;
+
+          }
+
+          if (!email.checkValidity()) {
+
+            emailError.textContent =
+              "Please enter a valid email address.";
+
+            email.focus();
+
+            return;
+
+          }
+
+          email.value = "";
+
+          toastMessage.textContent =
+            "Welcome to the private world of ORCHID.";
+
+          toast.show();
+
+        }
+      );
+
+      /* =====================================================
+         SMOOTH ANCHOR LINKS
+         ===================================================== */
+
+      document
+        .querySelectorAll('a[href^="#"]')
+        .forEach(function (link) {
+
+          link.addEventListener(
+            "click",
+            function (event) {
+
+              const targetId =
+                link.getAttribute("href");
+
+              if (
+                !targetId ||
+                targetId === "#"
+              ) {
+                return;
+              }
+
+              const target =
+                document.querySelector(targetId);
+
+              if (!target) {
+                return;
+              }
+
+              event.preventDefault();
+
+              const offset = 75;
+
+              const targetPosition =
+                target.getBoundingClientRect().top +
+                window.scrollY -
+                offset;
+
+              window.scrollTo({
+                top: targetPosition,
+                behavior: "smooth"
+              });
+
+            }
+          );
+
+        });
+
+      /* =====================================================
+         IMAGE FALLBACK
+         ===================================================== */
+
+      document
+        .querySelectorAll("img")
+        .forEach(function (image) {
+
+          image.addEventListener(
+            "error",
+            function () {
+
+              image.style.background =
+                "linear-gradient(135deg,#28152c,#a981a9)";
+
+              image.removeAttribute("src");
+
+            }
+          );
+
+        });
+
+    });
+
+  </script>
+
+</body>
+</html>

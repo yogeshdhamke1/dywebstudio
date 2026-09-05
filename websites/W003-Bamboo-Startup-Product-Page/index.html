@@ -1,0 +1,3575 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Bamboo — Grow Fast. Stay Adaptable.</title>
+
+  <meta
+    name="description"
+    content="Bamboo helps ambitious teams grow faster with a flexible platform built for growth, speed and adaptability."
+  >
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Bamboo">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Bamboo — Grow Fast. Stay Adaptable.">
+  <meta
+    property="og:description"
+    content="A modern startup platform designed around growth, speed and adaptability."
+  >
+  <meta property="og:type" content="website">
+
+  <!-- Bootstrap 5.3.8 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+  >
+
+  <style>
+
+    /* =========================================================
+       ROOT
+    ========================================================= */
+
+    :root {
+      --green-dark: #092116;
+      --green: #137a45;
+      --green-light: #bdf47c;
+      --green-soft: #edf8f0;
+
+      --cream: #f7f8f2;
+      --text: #14231b;
+      --muted: #66756c;
+
+      --border: rgba(20, 35, 27, .10);
+
+      --shadow:
+        0 25px 70px rgba(9, 33, 22, .10);
+
+      --radius: 24px;
+    }
+
+
+    /* =========================================================
+       GLOBAL
+    ========================================================= */
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background: #fff;
+
+      font-family:
+        Inter,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    section {
+      position: relative;
+    }
+
+
+    /* =========================================================
+       ACCESSIBILITY
+    ========================================================= */
+
+    .skip-link {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      z-index: 9999;
+
+      padding: 10px 16px;
+
+      background: var(--green-light);
+      color: var(--green-dark);
+
+      border-radius: 8px;
+
+      transform: translateY(-150%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--green-light);
+      outline-offset: 3px;
+    }
+
+
+    /* =========================================================
+       NAVBAR
+    ========================================================= */
+
+    .main-navbar {
+      background: rgba(255,255,255,.82);
+      backdrop-filter: blur(15px);
+
+      border-bottom: 1px solid rgba(0,0,0,.04);
+
+      transition: .25s ease;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      color: var(--text);
+      font-weight: 900;
+
+      font-size: 22px;
+      letter-spacing: -.06em;
+    }
+
+    .brand:hover {
+      color: var(--text);
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+
+      display: grid;
+      place-items: center;
+
+      background: var(--green-light);
+      color: var(--green-dark);
+
+      border-radius: 11px;
+
+      transform: rotate(-4deg);
+    }
+
+    .navbar-nav .nav-link {
+      color: #58675e;
+
+      font-size: 14px;
+      font-weight: 700;
+
+      padding-left: 14px !important;
+      padding-right: 14px !important;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: var(--green);
+    }
+
+
+    /* =========================================================
+       BUTTONS
+    ========================================================= */
+
+    .btn-bamboo {
+      border: 0;
+
+      background: var(--green);
+      color: white;
+
+      border-radius: 999px;
+
+      padding: 12px 20px;
+
+      font-weight: 750;
+
+      box-shadow:
+        0 10px 25px rgba(19,122,69,.18);
+
+      transition: .2s ease;
+    }
+
+    .btn-bamboo:hover {
+      background: #0e6638;
+      color: white;
+
+      transform: translateY(-2px);
+
+      box-shadow:
+        0 15px 35px rgba(19,122,69,.25);
+    }
+
+    .btn-outline-bamboo {
+      border: 1px solid var(--border);
+
+      background: white;
+      color: var(--text);
+
+      border-radius: 999px;
+
+      padding: 12px 20px;
+
+      font-weight: 750;
+    }
+
+    .btn-outline-bamboo:hover {
+      color: var(--green);
+      border-color: rgba(19,122,69,.25);
+      background: var(--green-soft);
+    }
+
+
+    /* =========================================================
+       HERO
+    ========================================================= */
+
+    .hero {
+      padding-top: 145px;
+      padding-bottom: 100px;
+
+      background:
+        radial-gradient(
+          circle at 85% 15%,
+          rgba(189,244,124,.25),
+          transparent 28%
+        ),
+
+        radial-gradient(
+          circle at 10% 70%,
+          rgba(19,122,69,.08),
+          transparent 28%
+        ),
+
+        var(--cream);
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+
+      padding: 7px 11px;
+
+      border-radius: 999px;
+
+      background: rgba(189,244,124,.35);
+
+      color: #365827;
+
+      font-size: 11px;
+      font-weight: 900;
+
+      text-transform: uppercase;
+      letter-spacing: .12em;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+
+      border-radius: 50%;
+
+      background: var(--green);
+    }
+
+    .hero-title {
+      margin-top: 22px;
+
+      font-size:
+        clamp(3.4rem, 8vw, 7.2rem);
+
+      line-height: .9;
+
+      letter-spacing: -.075em;
+
+      font-weight: 950;
+    }
+
+    .hero-title span {
+      color: var(--green);
+      font-style: italic;
+    }
+
+    .hero-description {
+      max-width: 650px;
+
+      margin-top: 28px;
+
+      color: var(--muted);
+
+      font-size:
+        clamp(1rem, 1.6vw, 1.22rem);
+
+      line-height: 1.75;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+
+      margin-top: 30px;
+    }
+
+    .hero-note {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      margin-top: 15px;
+
+      color: #75837b;
+
+      font-size: 13px;
+    }
+
+    .hero-note i {
+      color: var(--green);
+    }
+
+
+    /* =========================================================
+       HERO PRODUCT
+    ========================================================= */
+
+    .hero-product {
+      position: relative;
+
+      margin-top: 75px;
+    }
+
+    .dashboard {
+      position: relative;
+
+      width: 100%;
+
+      padding: 12px;
+
+      background: var(--green-dark);
+
+      border-radius: 28px;
+
+      box-shadow:
+        0 40px 90px rgba(9,33,22,.20);
+    }
+
+    .dashboard-bar {
+      height: 35px;
+
+      display: flex;
+      align-items: center;
+
+      gap: 6px;
+
+      padding-left: 8px;
+    }
+
+    .window-dot {
+      width: 8px;
+      height: 8px;
+
+      border-radius: 50%;
+
+      background: rgba(255,255,255,.35);
+    }
+
+    .window-dot.red {
+      background: #ff756b;
+    }
+
+    .window-dot.yellow {
+      background: #f4c95d;
+    }
+
+    .window-dot.green {
+      background: #63d88c;
+    }
+
+    .dashboard-screen {
+      padding: 28px;
+
+      background: #f8faf7;
+
+      border-radius: 20px;
+    }
+
+    .dashboard-label {
+      display: block;
+
+      color: #75827a;
+
+      font-size: 10px;
+
+      font-weight: 900;
+
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+
+    .dashboard-number {
+      margin-top: 5px;
+
+      font-size: 34px;
+
+      font-weight: 950;
+
+      letter-spacing: -.06em;
+    }
+
+    .chart {
+      position: relative;
+
+      height: 190px;
+
+      margin-top: 22px;
+
+      overflow: hidden;
+
+      border-radius: 15px;
+
+      background:
+        linear-gradient(
+          rgba(20,35,27,.05) 1px,
+          transparent 1px
+        ),
+        linear-gradient(
+          90deg,
+          rgba(20,35,27,.05) 1px,
+          transparent 1px
+        );
+
+      background-size: 42px 42px;
+    }
+
+    .chart svg {
+      position: absolute;
+
+      width: 100%;
+      height: 100%;
+
+      inset: 0;
+    }
+
+    .chart-fill {
+      fill: rgba(19,122,69,.12);
+    }
+
+    .chart-line {
+      fill: none;
+
+      stroke: var(--green);
+
+      stroke-width: 5;
+
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .dashboard-stat {
+      height: 100%;
+
+      padding: 18px;
+
+      border-radius: 16px;
+
+      background: #eef3ee;
+    }
+
+    .dashboard-stat strong {
+      display: block;
+
+      margin-top: 5px;
+
+      font-size: 25px;
+
+      letter-spacing: -.05em;
+    }
+
+    .positive {
+      color: var(--green);
+
+      font-size: 12px;
+
+      font-weight: 800;
+    }
+
+    /* Floating cards are now safely contained */
+    .floating-card {
+      position: absolute;
+
+      z-index: 5;
+
+      padding: 16px;
+
+      background: white;
+
+      border: 1px solid rgba(0,0,0,.06);
+
+      border-radius: 17px;
+
+      box-shadow:
+        0 20px 50px rgba(9,33,22,.14);
+    }
+
+    .floating-left {
+      left: -25px;
+      top: 45px;
+
+      width: 200px;
+    }
+
+    .floating-right {
+      right: -25px;
+      bottom: 35px;
+
+      width: 210px;
+    }
+
+    .mini-progress {
+      height: 5px;
+
+      overflow: hidden;
+
+      border-radius: 999px;
+
+      background: #e7ece8;
+    }
+
+    .mini-progress span {
+      display: block;
+
+      width: 82%;
+      height: 100%;
+
+      background: var(--green);
+
+      border-radius: inherit;
+    }
+
+
+    /* =========================================================
+       TRUST BAR
+    ========================================================= */
+
+    .trust-section {
+      padding: 55px 0;
+
+      border-bottom: 1px solid var(--border);
+    }
+
+    .trust-label {
+      margin-bottom: 25px;
+
+      color: #829087;
+
+      font-size: 11px;
+
+      font-weight: 900;
+
+      text-align: center;
+
+      text-transform: uppercase;
+      letter-spacing: .12em;
+    }
+
+    .company-name {
+      color: #78857d;
+
+      font-size: 18px;
+
+      font-weight: 850;
+
+      text-align: center;
+    }
+
+
+    /* =========================================================
+       GENERAL SECTION
+    ========================================================= */
+
+    .section {
+      padding: 110px 0;
+    }
+
+    .section-light {
+      background: var(--cream);
+    }
+
+    .section-dark {
+      color: white;
+
+      background: var(--green-dark);
+    }
+
+    .section-heading {
+      max-width: 750px;
+    }
+
+    .section-title {
+      margin-top: 20px;
+
+      font-size:
+        clamp(2.7rem, 6vw, 5.2rem);
+
+      line-height: .96;
+
+      letter-spacing: -.065em;
+
+      font-weight: 950;
+    }
+
+    .section-description {
+      max-width: 620px;
+
+      margin-top: 22px;
+
+      color: var(--muted);
+
+      font-size: 17px;
+
+      line-height: 1.75;
+    }
+
+    .section-dark .section-description {
+      color: #a9bdb0;
+    }
+
+
+    /* =========================================================
+       VALUE CARDS
+    ========================================================= */
+
+    .value-card {
+      height: 100%;
+
+      padding: 30px;
+
+      background: white;
+
+      border: 1px solid var(--border);
+
+      border-radius: var(--radius);
+
+      transition: .2s ease;
+    }
+
+    .value-card:hover {
+      transform: translateY(-6px);
+
+      border-color: rgba(19,122,69,.25);
+
+      box-shadow: var(--shadow);
+    }
+
+    .value-icon {
+      width: 54px;
+      height: 54px;
+
+      display: grid;
+      place-items: center;
+
+      margin-bottom: 28px;
+
+      border-radius: 15px;
+
+      background: var(--green-soft);
+
+      color: var(--green);
+
+      font-size: 21px;
+    }
+
+    .value-number {
+      color: #a6b1aa;
+
+      font-size: 11px;
+
+      font-weight: 900;
+
+      letter-spacing: .1em;
+    }
+
+    .value-card h3 {
+      margin-bottom: 12px;
+
+      font-size: 25px;
+
+      letter-spacing: -.04em;
+
+      font-weight: 900;
+    }
+
+    .value-card p {
+      margin: 0;
+
+      color: var(--muted);
+
+      line-height: 1.7;
+    }
+
+
+    /* =========================================================
+       DARK FEATURE SECTION
+    ========================================================= */
+
+    .feature-item {
+      display: flex;
+
+      gap: 18px;
+
+      margin-bottom: 30px;
+    }
+
+    .feature-number {
+      flex: 0 0 44px;
+
+      width: 44px;
+      height: 44px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 50%;
+
+      background: rgba(189,244,124,.12);
+
+      color: var(--green-light);
+
+      font-weight: 900;
+    }
+
+    .feature-item h3 {
+      margin-bottom: 7px;
+
+      font-size: 18px;
+
+      font-weight: 850;
+    }
+
+    .feature-item p {
+      margin: 0;
+
+      color: #9fb4a7;
+
+      line-height: 1.65;
+    }
+
+
+    /* =========================================================
+       PRODUCT SECTION
+    ========================================================= */
+
+    .product-wrapper {
+      padding: clamp(18px, 5vw, 55px);
+
+      background: var(--cream);
+
+      border-radius: 30px;
+    }
+
+    .product-window {
+      overflow: hidden;
+
+      background: white;
+
+      border-radius: 24px;
+
+      box-shadow: var(--shadow);
+    }
+
+    .product-sidebar {
+      min-height: 500px;
+
+      padding: 24px 17px;
+
+      background: var(--green-dark);
+
+      color: #b7c8bd;
+    }
+
+    .side-item {
+      display: flex;
+      align-items: center;
+
+      gap: 10px;
+
+      padding: 11px;
+
+      margin-bottom: 5px;
+
+      border-radius: 10px;
+
+      font-size: 12px;
+
+      font-weight: 700;
+    }
+
+    .side-item.active {
+      color: var(--green-light);
+
+      background: rgba(189,244,124,.11);
+    }
+
+    .product-content {
+      padding: clamp(22px, 4vw, 40px);
+    }
+
+    .metric-card {
+      height: 100%;
+
+      padding: 17px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 15px;
+    }
+
+    .metric-card small {
+      color: #7b8880;
+
+      font-size: 10px;
+
+      font-weight: 900;
+
+      text-transform: uppercase;
+    }
+
+    .metric-card strong {
+      display: block;
+
+      margin-top: 5px;
+
+      font-size: 27px;
+
+      letter-spacing: -.05em;
+    }
+
+    .metric-up {
+      color: var(--green);
+
+      font-size: 11px;
+
+      font-weight: 850;
+    }
+
+    .bars {
+      height: 180px;
+
+      display: flex;
+      align-items: flex-end;
+
+      gap: 10px;
+
+      padding-top: 20px;
+    }
+
+    .bars span {
+      flex: 1;
+
+      min-width: 10px;
+
+      border-radius: 8px 8px 0 0;
+
+      background:
+        linear-gradient(
+          to top,
+          #b9efcf,
+          var(--green)
+        );
+    }
+
+    .bars span:nth-child(1) { height: 40%; }
+    .bars span:nth-child(2) { height: 52%; }
+    .bars span:nth-child(3) { height: 46%; }
+    .bars span:nth-child(4) { height: 68%; }
+    .bars span:nth-child(5) { height: 61%; }
+    .bars span:nth-child(6) { height: 81%; }
+    .bars span:nth-child(7) { height: 95%; }
+
+
+    /* =========================================================
+       IMAGE STORY
+    ========================================================= */
+
+    .story-image {
+      width: 100%;
+
+      aspect-ratio: 4 / 3;
+
+      object-fit: cover;
+
+      border-radius: 25px;
+
+      box-shadow: var(--shadow);
+    }
+
+    .check-item {
+      display: flex;
+
+      gap: 12px;
+
+      margin-bottom: 15px;
+
+      font-weight: 700;
+    }
+
+    .check-item i {
+      color: var(--green);
+
+      flex-shrink: 0;
+    }
+
+
+    /* =========================================================
+       TESTIMONIALS
+    ========================================================= */
+
+    .quote-card {
+      height: 100%;
+
+      padding: 32px;
+
+      background: white;
+
+      border: 1px solid var(--border);
+
+      border-radius: var(--radius);
+    }
+
+    .quote-symbol {
+      color: #ccefa0;
+
+      font-size: 65px;
+
+      line-height: .5;
+
+      font-weight: 950;
+    }
+
+    .quote-text {
+      margin-top: 30px;
+
+      font-size: 18px;
+
+      font-weight: 700;
+
+      line-height: 1.65;
+    }
+
+    .person {
+      display: flex;
+      align-items: center;
+
+      gap: 12px;
+
+      margin-top: 28px;
+    }
+
+    .avatar {
+      width: 43px;
+      height: 43px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 50%;
+
+      background: var(--green);
+
+      color: white;
+
+      font-size: 12px;
+
+      font-weight: 900;
+    }
+
+    .person small {
+      display: block;
+
+      color: var(--muted);
+
+      margin-top: 2px;
+    }
+
+
+    /* =========================================================
+       PRICING
+    ========================================================= */
+
+    .pricing-card {
+      height: 100%;
+
+      padding: 32px;
+
+      background: white;
+
+      border: 1px solid var(--border);
+
+      border-radius: 23px;
+    }
+
+    .pricing-card.featured {
+      color: white;
+
+      background: var(--green-dark);
+
+      border-color: var(--green-dark);
+
+      box-shadow:
+        0 25px 60px rgba(9,33,22,.18);
+    }
+
+    .price {
+      font-size: 48px;
+
+      line-height: 1;
+
+      font-weight: 950;
+
+      letter-spacing: -.07em;
+    }
+
+    .price-text {
+      min-height: 55px;
+
+      margin-top: 15px;
+
+      color: var(--muted);
+
+      line-height: 1.55;
+    }
+
+    .pricing-card.featured .price-text {
+      color: #a9bdb0;
+    }
+
+    .check-list {
+      padding: 0;
+
+      margin: 28px 0 0;
+
+      list-style: none;
+    }
+
+    .check-list li {
+      display: flex;
+
+      gap: 10px;
+
+      margin-bottom: 13px;
+
+      color: #58675e;
+
+      font-size: 14px;
+    }
+
+    .pricing-card.featured .check-list li {
+      color: #c9d8ce;
+    }
+
+    .check-list i {
+      color: var(--green);
+    }
+
+    .pricing-card.featured .check-list i {
+      color: var(--green-light);
+    }
+
+
+    /* =========================================================
+       FAQ
+    ========================================================= */
+
+    .faq .accordion-item {
+      background: transparent;
+
+      border: 0;
+
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq .accordion-button {
+      padding: 24px 0;
+
+      background: transparent;
+
+      box-shadow: none;
+
+      color: var(--text);
+
+      font-weight: 850;
+    }
+
+    .faq .accordion-button:not(.collapsed) {
+      color: var(--green);
+
+      background: transparent;
+    }
+
+    .faq .accordion-body {
+      padding: 0 30px 25px 0;
+
+      color: var(--muted);
+
+      line-height: 1.7;
+    }
+
+
+    /* =========================================================
+       CTA
+    ========================================================= */
+
+    .cta {
+      padding:
+        clamp(40px, 7vw, 80px);
+
+      overflow: hidden;
+
+      background: var(--green-light);
+
+      border-radius: 30px;
+    }
+
+    .cta-title {
+      max-width: 750px;
+
+      font-size:
+        clamp(2.8rem, 6vw, 5.4rem);
+
+      line-height: .94;
+
+      letter-spacing: -.07em;
+
+      font-weight: 950;
+    }
+
+    .signup-box {
+      padding: 25px;
+
+      background: rgba(255,255,255,.35);
+
+      border-radius: 20px;
+    }
+
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
+    footer {
+      padding: 75px 0 30px;
+
+      background: #07150e;
+
+      color: white;
+    }
+
+    .footer-text {
+      max-width: 420px;
+
+      color: #8fa298;
+
+      line-height: 1.7;
+    }
+
+    .footer-title {
+      margin-bottom: 15px;
+
+      font-size: 12px;
+
+      font-weight: 900;
+
+      text-transform: uppercase;
+
+      letter-spacing: .1em;
+    }
+
+    .footer-links {
+      padding: 0;
+
+      margin: 0;
+
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      color: #91a399;
+
+      font-size: 14px;
+    }
+
+    .footer-links a:hover {
+      color: var(--green-light);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+
+      margin-top: 55px;
+
+      border-top: 1px solid rgba(255,255,255,.1);
+
+      color: #718178;
+
+      font-size: 12px;
+    }
+
+
+    /* =========================================================
+       BACK TO TOP
+    ========================================================= */
+
+    .back-top {
+      position: fixed;
+
+      right: 20px;
+      bottom: 20px;
+
+      z-index: 1000;
+
+      width: 45px;
+      height: 45px;
+
+      display: grid;
+      place-items: center;
+
+      border: 0;
+
+      border-radius: 50%;
+
+      background: var(--green);
+
+      color: white;
+
+      box-shadow: 0 10px 30px rgba(9,33,22,.2);
+
+      opacity: 0;
+
+      visibility: hidden;
+
+      transform: translateY(10px);
+
+      transition: .2s ease;
+    }
+
+    .back-top.show {
+      opacity: 1;
+
+      visibility: visible;
+
+      transform: translateY(0);
+    }
+
+
+    /* =========================================================
+       MOBILE
+    ========================================================= */
+
+    @media (max-width: 991.98px) {
+
+      .hero {
+        padding-top: 125px;
+      }
+
+      .hero-product {
+        margin-top: 55px;
+      }
+
+      .floating-left {
+        left: 15px;
+      }
+
+      .floating-right {
+        right: 15px;
+      }
+
+      .product-sidebar {
+        min-height: auto;
+      }
+
+      .product-sidebar .side-item {
+        display: inline-flex;
+
+        margin-right: 5px;
+      }
+    }
+
+
+    @media (max-width: 767.98px) {
+
+      .section {
+        padding: 75px 0;
+      }
+
+      .hero {
+        padding-bottom: 70px;
+      }
+
+      .hero-title {
+        font-size: clamp(3.1rem, 15vw, 5rem);
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+      }
+
+      .dashboard-screen {
+        padding: 18px;
+      }
+
+      .chart {
+        height: 150px;
+      }
+
+      /*
+        Mobile cards are moved below the dashboard
+        instead of floating outside the container.
+      */
+      .floating-card {
+        position: relative;
+
+        left: auto;
+        right: auto;
+        top: auto;
+        bottom: auto;
+
+        width: 100%;
+
+        margin-top: 12px;
+      }
+
+      .product-sidebar {
+        padding: 18px;
+      }
+
+      .product-content {
+        padding: 20px;
+      }
+
+      .cta {
+        border-radius: 20px;
+      }
+    }
+
+
+    @media (max-width: 575.98px) {
+
+      .main-navbar {
+        background: rgba(255,255,255,.96);
+      }
+
+      .brand-icon {
+        width: 34px;
+        height: 34px;
+      }
+
+      .hero-title {
+        font-size: 3.35rem;
+      }
+
+      .section-title {
+        font-size: 2.8rem;
+      }
+
+      .dashboard {
+        padding: 7px;
+        border-radius: 20px;
+      }
+
+      .dashboard-screen {
+        border-radius: 15px;
+      }
+
+      .dashboard-number {
+        font-size: 28px;
+      }
+
+      .floating-card {
+        padding: 14px;
+      }
+
+      .company-name {
+        font-size: 15px;
+      }
+
+      .pricing-card {
+        padding: 25px;
+      }
+    }
+
+
+    /* =========================================================
+       REDUCED MOTION
+    ========================================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+
+  </style>
+</head>
+
+
+<body>
+
+  <!-- Accessibility -->
+  <a class="skip-link" href="#main">
+    Skip to main content
+  </a>
+
+
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================= -->
+
+  <header>
+
+    <nav
+      id="navbar"
+      class="navbar navbar-expand-lg fixed-top main-navbar"
+      aria-label="Main navigation"
+    >
+
+      <div class="container">
+
+        <a href="#home" class="brand">
+
+          <span class="brand-icon">
+            <i class="bi bi-bar-chart-fill"></i>
+          </span>
+
+          bamboo
+
+        </a>
+
+
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Open navigation"
+        >
+          <i class="bi bi-list fs-2"></i>
+        </button>
+
+
+        <div
+          id="navMenu"
+          class="collapse navbar-collapse"
+        >
+
+          <ul class="navbar-nav mx-auto">
+
+            <li class="nav-item">
+              <a class="nav-link" href="#platform">
+                Platform
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#why">
+                Why Bamboo
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#pricing">
+                Pricing
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">
+                FAQ
+              </a>
+            </li>
+
+          </ul>
+
+
+          <a
+            href="#start"
+            class="btn btn-bamboo"
+          >
+            Start growing
+            <i class="bi bi-arrow-up-right ms-1"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+  <main id="main">
+
+
+    <!-- =======================================================
+         HERO
+    ======================================================== -->
+
+    <section id="home" class="hero">
+
+      <div class="container">
+
+        <div class="hero-content">
+
+          <span class="eyebrow">
+
+            <span class="eyebrow-dot"></span>
+
+            Built for the next stage
+
+          </span>
+
+
+          <h1 class="hero-title">
+
+            Grow fast.
+            <span>Stay adaptable.</span>
+
+          </h1>
+
+
+          <p class="hero-description">
+
+            Bamboo gives ambitious teams one clear system for turning
+            momentum into measurable growth — without slowing down
+            when the plan changes.
+
+          </p>
+
+
+          <div class="hero-buttons">
+
+            <a
+              href="#start"
+              class="btn btn-bamboo btn-lg"
+            >
+              Build with Bamboo
+              <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+
+            <a
+              href="#platform"
+              class="btn btn-outline-bamboo btn-lg"
+            >
+              Explore platform
+            </a>
+
+          </div>
+
+
+          <div class="hero-note">
+
+            <i class="bi bi-check-circle-fill"></i>
+
+            No credit card required · Setup in minutes
+
+          </div>
+
+        </div>
+
+
+        <!-- PRODUCT PREVIEW -->
+
+        <div class="hero-product">
+
+          <!-- Floating card -->
+
+          <div class="floating-card floating-left">
+
+            <div class="d-flex justify-content-between mb-2">
+
+              <small class="dashboard-label">
+                Team velocity
+              </small>
+
+              <span class="badge text-bg-success">
+                +28%
+              </span>
+
+            </div>
+
+            <strong class="fs-3">
+              8.4x
+            </strong>
+
+            <small class="text-secondary">
+              this quarter
+            </small>
+
+            <div class="mini-progress mt-3">
+              <span></span>
+            </div>
+
+          </div>
+
+
+          <!-- Dashboard -->
+
+          <div class="dashboard">
+
+            <div class="dashboard-bar">
+
+              <span class="window-dot red"></span>
+              <span class="window-dot yellow"></span>
+              <span class="window-dot green"></span>
+
+            </div>
+
+
+            <div class="dashboard-screen">
+
+              <div class="row g-4">
+
+                <div class="col-lg-7">
+
+                  <span class="dashboard-label">
+                    Growth overview
+                  </span>
+
+                  <div class="d-flex align-items-end gap-3">
+
+                    <span class="dashboard-number">
+                      $842K
+                    </span>
+
+                    <span class="positive mb-2">
+                      ↑ 34.8%
+                    </span>
+
+                  </div>
+
+
+                  <div class="chart">
+
+                    <svg
+                      viewBox="0 0 700 200"
+                      preserveAspectRatio="none"
+                      aria-label="Growth trending upward"
+                      role="img"
+                    >
+
+                      <path
+                        class="chart-fill"
+                        d="
+                          M0 175
+                          C80 165 100 155 170 160
+                          C230 165 255 120 320 130
+                          C390 140 405 105 465 110
+                          C525 118 570 55 610 70
+                          C650 80 675 30 700 15
+                          L700 200
+                          L0 200
+                          Z
+                        "
+                      />
+
+                      <path
+                        class="chart-line"
+                        d="
+                          M0 175
+                          C80 165 100 155 170 160
+                          C230 165 255 120 320 130
+                          C390 140 405 105 465 110
+                          C525 118 570 55 610 70
+                          C650 80 675 30 700 15
+                        "
+                      />
+
+                    </svg>
+
+                  </div>
+
+                </div>
+
+
+                <div class="col-lg-5">
+
+                  <div class="row g-3 h-100">
+
+                    <div class="col-6 col-lg-12">
+
+                      <div class="dashboard-stat">
+
+                        <span class="dashboard-label">
+                          Conversion
+                        </span>
+
+                        <strong>
+                          12.8%
+                        </strong>
+
+                        <span class="positive">
+                          +4.2%
+                        </span>
+
+                      </div>
+
+                    </div>
+
+
+                    <div class="col-6 col-lg-12">
+
+                      <div class="dashboard-stat">
+
+                        <span class="dashboard-label">
+                          Runway
+                        </span>
+
+                        <strong>
+                          19 mo.
+                        </strong>
+
+                        <span class="text-secondary small">
+                          Healthy
+                        </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Floating card -->
+
+          <div class="floating-card floating-right">
+
+            <div class="d-flex justify-content-between mb-2">
+
+              <small class="dashboard-label">
+                Active team
+              </small>
+
+              <i class="bi bi-three-dots"></i>
+
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center">
+
+              <div class="d-flex">
+
+                <span class="badge rounded-circle bg-primary me-1">
+                  A
+                </span>
+
+                <span class="badge rounded-circle bg-success me-1">
+                  J
+                </span>
+
+                <span class="badge rounded-circle bg-warning text-dark">
+                  R
+                </span>
+
+              </div>
+
+              <strong>
+                24 people
+              </strong>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         TRUST
+    ======================================================== -->
+
+    <section class="trust-section">
+
+      <div class="container">
+
+        <div class="trust-label">
+          Built for teams that refuse to stand still
+        </div>
+
+
+        <div class="row row-cols-2 row-cols-md-5 g-4">
+
+          <div class="col">
+            <div class="company-name">
+              NORTHSTAR
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="company-name">
+              orbit.
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="company-name">
+              LUMA
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="company-name">
+              vertex
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="company-name">
+              FIELDNOTE
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         WHY BAMBOO
+    ======================================================== -->
+
+    <section id="why" class="section">
+
+      <div class="container">
+
+        <div class="section-heading mb-5">
+
+          <span class="eyebrow">
+            The Bamboo principle
+          </span>
+
+          <h2 class="section-title">
+            Strong roots.
+            <span class="text-success">
+              Flexible growth.
+            </span>
+          </h2>
+
+          <p class="section-description">
+
+            The best startups don't just move quickly.
+            They build systems that let them change direction
+            without breaking momentum.
+
+          </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+          <div class="col-md-4">
+
+            <article class="value-card">
+
+              <div class="d-flex justify-content-between">
+
+                <div class="value-icon">
+                  <i class="bi bi-graph-up-arrow"></i>
+                </div>
+
+                <span class="value-number">
+                  01
+                </span>
+
+              </div>
+
+              <h3>
+                Growth
+              </h3>
+
+              <p>
+                Turn scattered signals into a clear growth engine.
+                Understand what's working and what deserves your
+                team's attention next.
+              </p>
+
+            </article>
+
+          </div>
+
+
+          <div class="col-md-4">
+
+            <article class="value-card">
+
+              <div class="d-flex justify-content-between">
+
+                <div class="value-icon">
+                  <i class="bi bi-lightning-charge-fill"></i>
+                </div>
+
+                <span class="value-number">
+                  02
+                </span>
+
+              </div>
+
+              <h3>
+                Speed
+              </h3>
+
+              <p>
+                Replace busywork with a faster operating rhythm.
+                Bamboo keeps decisions, priorities and execution
+                moving together.
+              </p>
+
+            </article>
+
+          </div>
+
+
+          <div class="col-md-4">
+
+            <article class="value-card">
+
+              <div class="d-flex justify-content-between">
+
+                <div class="value-icon">
+                  <i class="bi bi-bezier2"></i>
+                </div>
+
+                <span class="value-number">
+                  03
+                </span>
+
+              </div>
+
+              <h3>
+                Adaptability
+              </h3>
+
+              <p>
+                Markets change. Customers surprise you.
+                Bamboo lets your team adapt without rebuilding
+                the entire workflow.
+              </p>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         DARK FEATURE
+    ======================================================== -->
+
+    <section class="section section-dark">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6">
+
+            <span class="eyebrow">
+              One operating system
+            </span>
+
+            <h2 class="section-title">
+              Everything your team needs
+              to keep moving.
+            </h2>
+
+            <p class="section-description">
+
+              From strategy to execution, Bamboo gives your team
+              one flexible place to see what's happening, decide
+              what's next and move with confidence.
+
+            </p>
+
+            <a
+              href="#platform"
+              class="btn btn-light rounded-pill px-4 py-3 mt-3 fw-bold"
+            >
+              See how it works
+              <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+          </div>
+
+
+          <div class="col-lg-5 offset-lg-1">
+
+            <div class="feature-item">
+
+              <div class="feature-number">
+                1
+              </div>
+
+              <div>
+
+                <h3>
+                  See the whole picture
+                </h3>
+
+                <p>
+                  Bring goals, metrics, projects and people
+                  into one simple operating view.
+                </p>
+
+              </div>
+
+            </div>
+
+
+            <div class="feature-item">
+
+              <div class="feature-number">
+                2
+              </div>
+
+              <div>
+
+                <h3>
+                  Move from insight to action
+                </h3>
+
+                <p>
+                  Turn what you learn into focused priorities
+                  your team can execute immediately.
+                </p>
+
+              </div>
+
+            </div>
+
+
+            <div class="feature-item">
+
+              <div class="feature-number">
+                3
+              </div>
+
+              <div>
+
+                <h3>
+                  Adapt without losing momentum
+                </h3>
+
+                <p>
+                  Change plans, owners and priorities without
+                  creating another layer of operational chaos.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         PLATFORM
+    ======================================================== -->
+
+    <section id="platform" class="section">
+
+      <div class="container">
+
+        <div class="section-heading mb-5">
+
+          <span class="eyebrow">
+            Inside Bamboo
+          </span>
+
+          <h2 class="section-title">
+            Your startup,
+            <span class="text-success">
+              in motion.
+            </span>
+          </h2>
+
+          <p class="section-description">
+            A focused workspace that keeps important things
+            visible without drowning your team in dashboards.
+          </p>
+
+        </div>
+
+
+        <div class="product-wrapper">
+
+          <div class="product-window">
+
+            <div class="row g-0">
+
+              <!-- SIDEBAR -->
+
+              <div class="col-lg-3">
+
+                <aside class="product-sidebar">
+
+                  <div class="d-flex align-items-center gap-2 mb-4">
+
+                    <span
+                      class="brand-icon"
+                      style="width:30px;height:30px;font-size:13px"
+                    >
+                      <i class="bi bi-bar-chart-fill"></i>
+                    </span>
+
+                    <strong class="text-white">
+                      bamboo
+                    </strong>
+
+                  </div>
+
+
+                  <div class="side-item active">
+                    <i class="bi bi-grid-1x2-fill"></i>
+                    Overview
+                  </div>
+
+                  <div class="side-item">
+                    <i class="bi bi-bullseye"></i>
+                    Goals
+                  </div>
+
+                  <div class="side-item">
+                    <i class="bi bi-kanban-fill"></i>
+                    Projects
+                  </div>
+
+                  <div class="side-item">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    Analytics
+                  </div>
+
+                  <div class="side-item">
+                    <i class="bi bi-people-fill"></i>
+                    Team
+                  </div>
+
+                </aside>
+
+              </div>
+
+
+              <!-- PRODUCT CONTENT -->
+
+              <div class="col-lg-9">
+
+                <div class="product-content">
+
+                  <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+
+                    <div>
+
+                      <small class="text-secondary fw-bold">
+                        MONDAY · 09:42
+                      </small>
+
+                      <h3 class="fw-bold mb-0 mt-1">
+                        Good morning, Maya.
+                      </h3>
+
+                    </div>
+
+                    <button class="btn btn-bamboo">
+                      <i class="bi bi-plus-lg me-1"></i>
+                      New project
+                    </button>
+
+                  </div>
+
+
+                  <!-- METRICS -->
+
+                  <div class="row g-3 mb-4">
+
+                    <div class="col-6 col-xl-3">
+
+                      <div class="metric-card">
+
+                        <small>
+                          Revenue
+                        </small>
+
+                        <strong>
+                          $842K
+                        </strong>
+
+                        <span class="metric-up">
+                          ↑ 34.8%
+                        </span>
+
+                      </div>
+
+                    </div>
+
+
+                    <div class="col-6 col-xl-3">
+
+                      <div class="metric-card">
+
+                        <small>
+                          Customers
+                        </small>
+
+                        <strong>
+                          3,842
+                        </strong>
+
+                        <span class="metric-up">
+                          ↑ 18.4%
+                        </span>
+
+                      </div>
+
+                    </div>
+
+
+                    <div class="col-6 col-xl-3">
+
+                      <div class="metric-card">
+
+                        <small>
+                          Activation
+                        </small>
+
+                        <strong>
+                          68%
+                        </strong>
+
+                        <span class="metric-up">
+                          ↑ 7.2%
+                        </span>
+
+                      </div>
+
+                    </div>
+
+
+                    <div class="col-6 col-xl-3">
+
+                      <div class="metric-card">
+
+                        <small>
+                          Runway
+                        </small>
+
+                        <strong>
+                          19 mo.
+                        </strong>
+
+                        <span class="text-secondary small">
+                          Healthy
+                        </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+
+                  <!-- CHART -->
+
+                  <div class="row g-4">
+
+                    <div class="col-lg-7">
+
+                      <div class="border rounded-4 p-4">
+
+                        <div class="d-flex justify-content-between">
+
+                          <div>
+
+                            <small class="text-secondary fw-bold">
+                              REVENUE GROWTH
+                            </small>
+
+                            <h4 class="fw-bold mt-1">
+                              $842K
+                            </h4>
+
+                          </div>
+
+                          <span class="badge text-bg-success align-self-start">
+                            +34.8%
+                          </span>
+
+                        </div>
+
+
+                        <div class="bars">
+
+                          <span></span>
+                          <span></span>
+                          <span></span>
+                          <span></span>
+                          <span></span>
+                          <span></span>
+                          <span></span>
+
+                        </div>
+
+                      </div>
+
+                    </div>
+
+
+                    <!-- PROJECTS -->
+
+                    <div class="col-lg-5">
+
+                      <div class="border rounded-4 p-4 h-100">
+
+                        <div class="d-flex justify-content-between mb-4">
+
+                          <strong>
+                            Priority projects
+                          </strong>
+
+                          <i class="bi bi-three-dots"></i>
+
+                        </div>
+
+
+                        <div class="mb-4">
+
+                          <div class="d-flex justify-content-between small mb-2">
+
+                            <span>
+                              Launch v2
+                            </span>
+
+                            <strong>
+                              82%
+                            </strong>
+
+                          </div>
+
+                          <div class="progress" style="height:6px">
+
+                            <div
+                              class="progress-bar bg-success"
+                              style="width:82%"
+                            ></div>
+
+                          </div>
+
+                        </div>
+
+
+                        <div class="mb-4">
+
+                          <div class="d-flex justify-content-between small mb-2">
+
+                            <span>
+                              Growth engine
+                            </span>
+
+                            <strong>
+                              64%
+                            </strong>
+
+                          </div>
+
+                          <div class="progress" style="height:6px">
+
+                            <div
+                              class="progress-bar bg-success"
+                              style="width:64%"
+                            ></div>
+
+                          </div>
+
+                        </div>
+
+
+                        <div>
+
+                          <div class="d-flex justify-content-between small mb-2">
+
+                            <span>
+                              Research
+                            </span>
+
+                            <strong>
+                              41%
+                            </strong>
+
+                          </div>
+
+                          <div class="progress" style="height:6px">
+
+                            <div
+                              class="progress-bar bg-success"
+                              style="width:41%"
+                            ></div>
+
+                          </div>
+
+                        </div>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         STORY
+    ======================================================== -->
+
+    <section class="section section-light">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6">
+
+            <img
+              class="story-image"
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+              alt="Modern startup team workspace"
+              loading="lazy"
+            >
+
+          </div>
+
+
+          <div class="col-lg-5 offset-lg-1">
+
+            <span class="eyebrow">
+              Designed for change
+            </span>
+
+            <h2 class="section-title">
+              Don't build a machine
+              you can't
+              <span class="text-success">
+                change.
+              </span>
+            </h2>
+
+            <p class="section-description">
+
+              Early-stage companies are moving targets.
+              Bamboo keeps your operating system lightweight enough
+              to evolve with the business.
+
+            </p>
+
+
+            <div class="mt-4">
+
+              <div class="check-item">
+
+                <i class="bi bi-check-circle-fill"></i>
+
+                Flexible workflows that grow with you
+
+              </div>
+
+
+              <div class="check-item">
+
+                <i class="bi bi-check-circle-fill"></i>
+
+                One source of truth for your team
+
+              </div>
+
+
+              <div class="check-item">
+
+                <i class="bi bi-check-circle-fill"></i>
+
+                Fast enough for daily decision making
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         TESTIMONIALS
+    ======================================================== -->
+
+    <section class="section">
+
+      <div class="container">
+
+        <div class="section-heading mb-5">
+
+          <span class="eyebrow">
+            Teams are growing
+          </span>
+
+          <h2 class="section-title">
+            Less operational drag.
+            More momentum.
+          </h2>
+
+        </div>
+
+
+        <div class="row g-4">
+
+          <div class="col-md-4">
+
+            <article class="quote-card">
+
+              <div class="quote-symbol">
+                “
+              </div>
+
+              <p class="quote-text">
+
+                Bamboo gave us the visibility we needed without
+                adding another complicated layer to our process.
+
+              </p>
+
+
+              <div class="person">
+
+                <div class="avatar">
+                  AR
+                </div>
+
+                <div>
+
+                  <strong>
+                    Alex Rivera
+                  </strong>
+
+                  <small>
+                    Founder, Northstar
+                  </small>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+
+          <div class="col-md-4">
+
+            <article class="quote-card">
+
+              <div class="quote-symbol">
+                “
+              </div>
+
+              <p class="quote-text">
+
+                Our weekly planning went from a two-hour meeting
+                to a 30-minute conversation focused entirely
+                on decisions.
+
+              </p>
+
+
+              <div class="person">
+
+                <div class="avatar">
+                  SK
+                </div>
+
+                <div>
+
+                  <strong>
+                    Sam Kapoor
+                  </strong>
+
+                  <small>
+                    COO, Luma
+                  </small>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+
+          <div class="col-md-4">
+
+            <article class="quote-card">
+
+              <div class="quote-symbol">
+                “
+              </div>
+
+              <p class="quote-text">
+
+                The best part is that it adapts when our priorities
+                change. We don't have to redesign our entire workflow.
+
+              </p>
+
+
+              <div class="person">
+
+                <div class="avatar">
+                  JM
+                </div>
+
+                <div>
+
+                  <strong>
+                    Jordan Miles
+                  </strong>
+
+                  <small>
+                    CEO, Orbit
+                  </small>
+
+                </div>
+
+              </div>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         PRICING
+    ======================================================== -->
+
+    <section id="pricing" class="section section-light">
+
+      <div class="container">
+
+        <div class="section-heading text-center mx-auto mb-5">
+
+          <span class="eyebrow">
+            Simple pricing
+          </span>
+
+          <h2 class="section-title">
+            Start small.
+            <span class="text-success">
+              Scale naturally.
+            </span>
+          </h2>
+
+          <p class="section-description mx-auto">
+            Flexible plans for teams at every stage of growth.
+          </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+          <!-- FREE -->
+
+          <div class="col-lg-4">
+
+            <article class="pricing-card">
+
+              <span class="badge bg-success-subtle text-success rounded-pill">
+                Small teams
+              </span>
+
+              <h3 class="fw-bold mt-4">
+                Sprout
+              </h3>
+
+              <p class="price-text">
+                Everything you need to establish a strong operating rhythm.
+              </p>
+
+              <div class="my-4">
+
+                <span class="price">
+                  $0
+                </span>
+
+                <span class="text-secondary">
+                  / forever
+                </span>
+
+              </div>
+
+              <a
+                href="#start"
+                class="btn btn-outline-bamboo w-100"
+              >
+                Start free
+              </a>
+
+
+              <ul class="check-list">
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Up to 5 team members
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Growth dashboard
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Goals and projects
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Community support
+                </li>
+
+              </ul>
+
+            </article>
+
+          </div>
+
+
+          <!-- PRO -->
+
+          <div class="col-lg-4">
+
+            <article class="pricing-card featured">
+
+              <span
+                class="badge rounded-pill"
+                style="
+                  background:#bdf47c;
+                  color:#092116;
+                "
+              >
+                Most popular
+              </span>
+
+              <h3 class="fw-bold mt-4">
+                Forest
+              </h3>
+
+              <p class="price-text">
+                A complete operating system for teams moving
+                from traction to scale.
+              </p>
+
+
+              <div class="my-4">
+
+                <span class="price">
+                  $29
+                </span>
+
+                <span class="text-secondary">
+                  / user / month
+                </span>
+
+              </div>
+
+
+              <a
+                href="#start"
+                class="btn btn-bamboo w-100"
+              >
+                Start 14-day trial
+              </a>
+
+
+              <ul class="check-list">
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Unlimited team members
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Advanced analytics
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Custom workflows
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Integrations
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Priority support
+                </li>
+
+              </ul>
+
+            </article>
+
+          </div>
+
+
+          <!-- ENTERPRISE -->
+
+          <div class="col-lg-4">
+
+            <article class="pricing-card">
+
+              <span class="badge bg-dark text-white rounded-pill">
+                Enterprise
+              </span>
+
+              <h3 class="fw-bold mt-4">
+                Canopy
+              </h3>
+
+              <p class="price-text">
+                Enterprise flexibility, controls and support
+                for complex organizations.
+              </p>
+
+
+              <div class="my-4">
+
+                <span class="price" style="font-size:38px">
+                  Let's talk
+                </span>
+
+              </div>
+
+
+              <a
+                href="#start"
+                class="btn btn-outline-bamboo w-100"
+              >
+                Talk to sales
+              </a>
+
+
+              <ul class="check-list">
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Advanced permissions
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  SSO and security
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Dedicated onboarding
+                </li>
+
+                <li>
+                  <i class="bi bi-check-circle-fill"></i>
+                  Custom agreements
+                </li>
+
+              </ul>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         FAQ
+    ======================================================== -->
+
+    <section id="faq" class="section">
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-4 mb-5 mb-lg-0">
+
+            <span class="eyebrow">
+              Questions
+            </span>
+
+            <h2 class="section-title">
+              Keep it
+              <span class="text-success">
+                simple.
+              </span>
+            </h2>
+
+            <p class="section-description">
+              Everything you need to know before getting started.
+            </p>
+
+          </div>
+
+
+          <div class="col-lg-7 offset-lg-1">
+
+            <div
+              class="accordion faq"
+              id="faqAccordion"
+            >
+
+              <div class="accordion-item">
+
+                <h3 class="accordion-header">
+
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq1"
+                  >
+                    What is Bamboo?
+                  </button>
+
+                </h3>
+
+                <div
+                  id="faq1"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#faqAccordion"
+                >
+
+                  <div class="accordion-body">
+
+                    Bamboo is a startup operating platform that
+                    combines goals, projects, metrics and team
+                    visibility into one adaptable workspace.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+
+              <div class="accordion-item">
+
+                <h3 class="accordion-header">
+
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq2"
+                  >
+                    Can a small team use Bamboo?
+                  </button>
+
+                </h3>
+
+                <div
+                  id="faq2"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+
+                  <div class="accordion-body">
+
+                    Yes. Bamboo is designed to start lightweight
+                    and become more powerful as your team grows.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+
+              <div class="accordion-item">
+
+                <h3 class="accordion-header">
+
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq3"
+                  >
+                    Can I change plans later?
+                  </button>
+
+                </h3>
+
+                <div
+                  id="faq3"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+
+                  <div class="accordion-body">
+
+                    Yes. Your plan can change as your team and
+                    operating needs evolve.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+
+              <div class="accordion-item">
+
+                <h3 class="accordion-header">
+
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq4"
+                  >
+                    Do I need a credit card?
+                  </button>
+
+                </h3>
+
+                <div
+                  id="faq4"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#faqAccordion"
+                >
+
+                  <div class="accordion-body">
+
+                    No. The free plan can be started without
+                    entering a credit card.
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- =======================================================
+         CTA
+    ======================================================== -->
+
+    <section id="start" class="section pt-0">
+
+      <div class="container">
+
+        <div class="cta">
+
+          <div class="row align-items-center g-5">
+
+            <div class="col-lg-7">
+
+              <span class="badge bg-dark rounded-pill mb-4">
+                Ready when you are
+              </span>
+
+              <h2 class="cta-title">
+                Give your growth
+                room to grow.
+              </h2>
+
+            </div>
+
+
+            <div class="col-lg-5">
+
+              <div class="signup-box">
+
+                <form id="signupForm">
+
+                  <label
+                    for="email"
+                    class="form-label fw-bold"
+                  >
+                    Work email
+                  </label>
+
+                  <input
+                    id="email"
+                    type="email"
+                    class="form-control form-control-lg rounded-pill mb-3"
+                    placeholder="you@company.com"
+                    required
+                  >
+
+                  <button
+                    type="submit"
+                    class="btn btn-dark btn-lg rounded-pill w-100 fw-bold"
+                  >
+                    Start growing
+                    <i class="bi bi-arrow-up-right ms-1"></i>
+                  </button>
+
+                  <small class="d-block mt-2 text-secondary">
+                    No credit card required.
+                  </small>
+
+                </form>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="row g-5">
+
+        <div class="col-lg-5">
+
+          <a href="#home" class="brand text-white">
+
+            <span class="brand-icon">
+              <i class="bi bi-bar-chart-fill"></i>
+            </span>
+
+            bamboo
+
+          </a>
+
+          <p class="footer-text mt-4">
+
+            A flexible growth platform for ambitious teams.
+            Build strong roots. Move fast. Adapt often.
+
+          </p>
+
+        </div>
+
+
+        <div class="col-6 col-md-3 col-lg-2">
+
+          <div class="footer-title">
+            Product
+          </div>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#platform">
+                Platform
+              </a>
+            </li>
+
+            <li>
+              <a href="#pricing">
+                Pricing
+              </a>
+            </li>
+
+            <li>
+              <a href="#why">
+                Features
+              </a>
+            </li>
+
+            <li>
+              <a href="#faq">
+                FAQ
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="col-6 col-md-3 col-lg-2">
+
+          <div class="footer-title">
+            Company
+          </div>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#">
+                About
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                Careers
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                Blog
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                Contact
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="col-6 col-md-3 col-lg-2">
+
+          <div class="footer-title">
+            Resources
+          </div>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#">
+                Documentation
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                Help center
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                Community
+              </a>
+            </li>
+
+            <li>
+              <a href="#">
+                Status
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+
+      <div class="footer-bottom">
+
+        <div class="d-flex flex-column flex-md-row justify-content-between gap-3">
+
+          <span>
+            © <span id="year"></span> Bamboo. All rights reserved.
+          </span>
+
+          <div class="d-flex gap-3">
+
+            <a href="#" class="text-secondary">
+              Privacy
+            </a>
+
+            <a href="#" class="text-secondary">
+              Terms
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- Back to top -->
+
+  <button
+    id="backTop"
+    class="back-top"
+    aria-label="Back to top"
+  >
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  ></script>
+
+
+  <script>
+
+    /* =========================================================
+       YEAR
+    ========================================================= */
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+
+    /* =========================================================
+       NAVBAR
+    ========================================================= */
+
+    const navbar =
+      document.getElementById("navbar");
+
+    window.addEventListener("scroll", () => {
+
+      if (window.scrollY > 20) {
+
+        navbar.style.boxShadow =
+          "0 10px 30px rgba(0,0,0,.07)";
+
+      } else {
+
+        navbar.style.boxShadow = "none";
+
+      }
+
+    }, {
+      passive: true
+    });
+
+
+    /* =========================================================
+       MOBILE NAV CLOSE
+    ========================================================= */
+
+    document
+      .querySelectorAll("#navMenu .nav-link")
+      .forEach(link => {
+
+        link.addEventListener("click", () => {
+
+          const menu =
+            document.getElementById("navMenu");
+
+          const collapse =
+            bootstrap.Collapse.getInstance(menu);
+
+          if (collapse) {
+            collapse.hide();
+          }
+
+        });
+
+      });
+
+
+    /* =========================================================
+       BACK TO TOP
+    ========================================================= */
+
+    const backTop =
+      document.getElementById("backTop");
+
+    window.addEventListener("scroll", () => {
+
+      if (window.scrollY > 500) {
+
+        backTop.classList.add("show");
+
+      } else {
+
+        backTop.classList.remove("show");
+
+      }
+
+    }, {
+      passive: true
+    });
+
+
+    backTop.addEventListener("click", () => {
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    });
+
+
+    /* =========================================================
+       SIGNUP FORM
+    ========================================================= */
+
+    document
+      .getElementById("signupForm")
+      .addEventListener("submit", event => {
+
+        event.preventDefault();
+
+        const email =
+          document.getElementById("email");
+
+        if (!email.checkValidity()) {
+
+          email.classList.add("is-invalid");
+
+          email.focus();
+
+          return;
+
+        }
+
+        email.classList.remove("is-invalid");
+
+        alert(
+          "Thanks! Your Bamboo signup request has been received."
+        );
+
+        event.target.reset();
+
+      });
+
+  </script>
+
+</body>
+</html>
+

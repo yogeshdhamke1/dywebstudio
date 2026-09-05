@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olive Local Services | Trusted Home Maintenance & Repair</title>
+  <meta name="description" content="Established local home repair, plumbing, electrical, and maintenance services. Reliable, insured, and serving our community for over 15 years. Free quotes available.">
+  <meta name="keywords" content="local handyman, home repair, local plumber, electrician, home maintenance, local service contractor">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Olive Local Services | Local Home Repair & Maintenance">
+  <meta property="og:description" content="Trustworthy, welcoming, and established home maintenance experts in your neighborhood.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Bootstrap 5.3 CDN CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Custom Theme Palette & Overrides */
+    :root {
+      --olive-primary: #3B5336;
+      --olive-dark: #273824;
+      --olive-light: #F4F6F3;
+      --olive-accent: #D4A359;
+      --olive-text: #2B2D2F;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--olive-text);
+      background-color: #FFFFFF;
+    }
+
+    .bg-olive-primary { background-color: var(--olive-primary) !important; }
+    .bg-olive-light { background-color: var(--olive-light) !important; }
+    .text-olive-primary { color: var(--olive-primary) !important; }
+    .text-olive-accent { color: var(--olive-accent) !important; }
+
+    .btn-olive {
+      background-color: var(--olive-primary);
+      color: #FFFFFF;
+      font-weight: 600;
+      border: 2px solid var(--olive-primary);
+      transition: all 0.2s ease-in-out;
+    }
+    .btn-olive:hover, .btn-olive:focus {
+      background-color: var(--olive-dark);
+      border-color: var(--olive-dark);
+      color: #FFFFFF;
+    }
+
+    .btn-outline-olive {
+      background-color: transparent;
+      color: var(--olive-primary);
+      font-weight: 600;
+      border: 2px solid var(--olive-primary);
+    }
+    .btn-outline-olive:hover, .btn-outline-olive:focus {
+      background-color: var(--olive-primary);
+      color: #FFFFFF;
+    }
+
+    .feature-icon-box {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(59, 83, 54, 0.1);
+      color: var(--olive-primary);
+      font-size: 1.75rem;
+    }
+
+    .card {
+      border: 1px solid rgba(0,0,0,0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+    }
+
+    .hero-section {
+      background: linear-gradient(rgba(39, 56, 36, 0.8), rgba(39, 56, 36, 0.7)), 
+                  url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+
+    .trust-badge {
+      border-left: 4px solid var(--olive-accent);
+      padding-left: 1rem;
+    }
+  </style>
+
+  <!-- Structured Data JSON-LD for Local Business (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Olive Local Services",
+    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952",
+    "@id": "https://www.olivelocalservices.com",
+    "url": "https://www.olivelocalservices.com",
+    "telephone": "+15550192834",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Oakridge Lane",
+      "addressLocality": "Springfield",
+      "addressRegion": "IL",
+      "postalCode": "62701",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 39.7817,
+      "longitude": -89.6501
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "07:30",
+      "closes": "18:00"
+    },
+    "sameAs": [
+      "https://facebook.com",
+      "https://instagram.com"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-olive-primary text-white py-2 fs-7" id="top-bar">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
+      <div class="d-flex align-items-center gap-3">
+        <span><i class="bi bi-geo-alt-fill text-olive-accent me-1" aria-hidden="true"></i> Serving Springfield &amp; Surrounding Areas</span>
+        <span class="d-none d-md-inline"><i class="bi bi-shield-check text-olive-accent me-1" aria-hidden="true"></i> Licensed, Bonded &amp; Insured</span>
+      </div>
+      <div>
+        <a href="tel:15550192834" class="text-white text-decoration-none fw-semibold">
+          <i class="bi bi-telephone-fill text-olive-accent me-1" aria-hidden="true"></i> (555) 019-2834
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <i class="bi bi-tree-fill text-olive-primary fs-3" aria-hidden="true"></i>
+        <span class="fw-bold fs-4 text-olive-primary">Olive <span class="fw-normal text-muted fs-5">Services</span></span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-menu navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link fw-medium text-dark" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium text-dark" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium text-dark" href="#guarantee">Our Guarantee</a></li>
+          <li class="nav-item"><a class="nav-link fw-medium text-dark" href="#reviews">Reviews</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-olive rounded-pill px-4 mt-2 mt-lg-0" href="#contact">Get Free Quote</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    
+    <!-- HERO SECTION -->
+    <section class="hero-section text-white py-5 py-lg-6 my-0 position-relative">
+      <div class="container py-4 my-lg-4">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <span class="badge bg-olive-accent text-dark fw-bold px-3 py-2 mb-3 rounded-pill">
+              <i class="bi bi-star-fill me-1" aria-hidden="true"></i> Rated 4.9/5 by 350+ Neighbors
+            </span>
+            <h1 class="display-4 fw-bold mb-3">Your Dependable Local Home Experts</h1>
+            <p class="lead mb-4 text-light opacity-90 fs-5">
+              From emergency repairs to planned home upgrades, Olive Local Services brings honest craftsmanship, clear pricing, and 15+ years of trusted service to your front door.
+            </p>
+            <div class="d-flex flex-column flex-sm-row gap-3">
+              <a href="#contact" class="btn btn-olive btn-lg rounded-pill px-4">Request a Free Estimate</a>
+              <a href="tel:15550192834" class="btn btn-outline-light btn-lg rounded-pill px-4">
+                <i class="bi bi-telephone-outbound me-2" aria-hidden="true"></i>Call (555) 019-2834
+              </a>
+            </div>
+            
+            <div class="row g-3 mt-4 pt-3 border-top border-white-20 text-light fs-6">
+              <div class="col-6 col-sm-4 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-olive-accent" aria-hidden="true"></i> Same-Day Response
+              </div>
+              <div class="col-6 col-sm-4 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-olive-accent" aria-hidden="true"></i> Upfront Pricing
+              </div>
+              <div class="col-6 col-sm-4 d-flex align-items-center gap-2">
+                <i class="bi bi-check-circle-fill text-olive-accent" aria-hidden="true"></i> 100% Guaranteed
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="bg-olive-light py-4 border-bottom">
+      <div class="container">
+        <div class="row text-center g-4 justify-content-center">
+          <div class="col-6 col-md-3">
+            <div class="h3 fw-bold text-olive-primary mb-0">15+</div>
+            <div class="text-muted small fw-medium">Years in Business</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="h3 fw-bold text-olive-primary mb-0">2,400+</div>
+            <div class="text-muted small fw-medium">Jobs Completed</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="h3 fw-bold text-olive-primary mb-0">100%</div>
+            <div class="text-muted small fw-medium">Licensed &amp; Insured</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="h3 fw-bold text-olive-primary mb-0">A+</div>
+            <div class="text-muted small fw-medium">BBB Accreditation</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-5 py-lg-6">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5">
+          <span class="text-olive-primary text-uppercase fw-bold tracking-wider fs-7">What We Do</span>
+          <h2 class="display-6 fw-bold mt-1">Quality Services For Your Home</h2>
+          <p class="text-muted">We handle your routine maintenance and unexpected repairs with equal care and precision.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Service Card 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="feature-icon-box mb-3">
+                <i class="bi bi-wrench-adjustable" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Plumbing &amp; Leak Repair</h3>
+              <p class="text-muted small mb-3">From dripping faucets and clogged drains to water heater installations and pipe repairs.</p>
+              <ul class="list-unstyled text-secondary small space-y-2 mb-0">
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Drain cleaning &amp; hydro-jetting</li>
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Fixture replacement &amp; repair</li>
+                <li><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Water heater servicing</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="feature-icon-box mb-3">
+                <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Electrical Maintenance</h3>
+              <p class="text-muted small mb-3">Safe, certified electrical updates, lighting design, and circuit diagnostics for your home.</p>
+              <ul class="list-unstyled text-secondary small space-y-2 mb-0">
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Outlet &amp; switch installations</li>
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Ceiling fans &amp; fixture wiring</li>
+                <li><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Safety inspections &amp; panel upgrades</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="feature-icon-box mb-3">
+                <i class="bi bi-house-gear" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Handyman &amp; Repairs</h3>
+              <p class="text-muted small mb-3">No job is too small. We take care of that growing honey-do list efficiently and correctly.</p>
+              <ul class="list-unstyled text-secondary small space-y-2 mb-0">
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Drywall patching &amp; touch-ups</li>
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Door &amp; window adjustments</li>
+                <li><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Furniture assembly &amp; mounting</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="feature-icon-box mb-3">
+                <i class="bi bi-thermometer-sun" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">HVAC Tune-Ups</h3>
+              <p class="text-muted small mb-3">Keep your heating and cooling running efficiently with regular seasonal maintenance and filter changes.</p>
+              <ul class="list-unstyled text-secondary small space-y-2 mb-0">
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Seasonal AC &amp; furnace checks</li>
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Thermostat upgrades</li>
+                <li><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Air quality filter replacement</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service Card 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="feature-icon-box mb-3">
+                <i class="bi bi-paint-bucket" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Carpentry &amp; Touch-Ups</h3>
+              <p class="text-muted small mb-3">Custom shelving, trim repairs, cabinet upgrades, and interior paint touch-ups.</p>
+              <ul class="list-unstyled text-secondary small space-y-2 mb-0">
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Baseboard &amp; trim restoration</li>
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Cabinet hardware &amp; realignment</li>
+                <li><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Deck repair &amp; weather sealing</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Service Card 6 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="feature-icon-box mb-3">
+                <i class="bi bi-shield-lock" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-bold mb-2">Annual Home Safety Audit</h3>
+              <p class="text-muted small mb-3">Comprehensive structural, plumbing, and electrical checks to keep your family safe and prevent costly emergencies.</p>
+              <ul class="list-unstyled text-secondary small space-y-2 mb-0">
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Smoke &amp; CO detector checks</li>
+                <li class="mb-1"><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Seasonal weatherproofing</li>
+                <li><i class="bi bi-check2 text-olive-primary me-2" aria-hidden="true"></i>Full safety report checklist</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / WHY CHOOSE US SECTION -->
+    <section id="about" class="py-5 py-lg-6 bg-olive-light">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="position-relative">
+              <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" 
+                   alt="Olive Service technician reviewing repair checklist with homeowner" 
+                   class="img-fluid rounded-4 shadow-sm w-100" loading="lazy">
+              <div class="bg-white p-3 p-md-4 rounded-3 shadow-lg position-absolute bottom-0 start-0 m-3 max-w-300 d-none d-sm-block border">
+                <div class="d-flex align-items-center gap-3">
+                  <i class="bi bi-shield-check text-olive-primary fs-1" aria-hidden="true"></i>
+                  <div>
+                    <div class="fw-bold text-dark">Locally Owned</div>
+                    <div class="small text-muted">Serving your community with pride since 2011</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <span class="text-olive-primary text-uppercase fw-bold tracking-wider fs-7">Why Olive Local?</span>
+            <h2 class="display-6 fw-bold mt-1 mb-4">An Established Neighbor You Can Rely On</h2>
+            <p class="text-secondary mb-4">
+              Finding a home service contractor shouldn't feel like a gamble. At Olive Local Services, we treat every customer like our own neighbor. Our technicians are background-checked, prompt, and committed to leaving your home cleaner than they found it.
+            </p>
+
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="feature-icon-box flex-shrink-0" style="width:48px; height:48px; font-size:1.25rem;">
+                <i class="bi bi-clock-history" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="h6 fw-bold mb-1">On-Time Arrival Guarantee</h3>
+                <p class="small text-muted mb-0">We value your time. We give narrow window appointments and call ahead before arriving.</p>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3 mb-3">
+              <div class="feature-icon-box flex-shrink-0" style="width:48px; height:48px; font-size:1.25rem;">
+                <i class="bi bi-currency-dollar" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="h6 fw-bold mb-1">Clear Upfront Quotes</h3>
+                <p class="small text-muted mb-0">No surprise add-ons or hidden service charges. You approve the price before work begins.</p>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start gap-3">
+              <div class="feature-icon-box flex-shrink-0" style="width:48px; height:48px; font-size:1.25rem;">
+                <i class="bi bi-award" aria-hidden="true"></i>
+              </div>
+              <div>
+                <h3 class="h6 fw-bold mb-1">Licensed Craftsmen</h3>
+                <p class="small text-muted mb-0">Our team undergoes continuous safety and technical training to ensure top-tier work.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKMANSHIP GUARANTEE BANNER -->
+    <section id="guarantee" class="bg-olive-primary text-white py-5">
+      <div class="container">
+        <div class="row align-items-center text-center text-lg-start">
+          <div class="col-lg-8">
+            <div class="d-flex flex-column flex-lg-row align-items-center gap-3">
+              <i class="bi bi-patch-check-fill text-olive-accent display-4" aria-hidden="true"></i>
+              <div>
+                <h2 class="h3 fw-bold mb-1">Backed By The Olive 1-Year Workmanship Warranty</h2>
+                <p class="mb-0 text-light opacity-90">If anything goes wrong with our installation or repair within 12 months, we come back and fix it free of charge.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+            <a href="#contact" class="btn btn-light btn-lg rounded-pill px-4 text-olive-primary fw-bold">Book Service Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS / REVIEWS -->
+    <section id="reviews" class="py-5 py-lg-6">
+      <div class="container">
+        <div class="text-center max-w-700 mx-auto mb-5">
+          <span class="text-olive-primary text-uppercase fw-bold tracking-wider fs-7">Real Reviews</span>
+          <h2 class="display-6 fw-bold mt-1">Loved By Your Neighbors</h2>
+          <p class="text-muted">Here is what homeowners in Springfield have to say about working with us.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Review 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="text-olive-accent mb-2">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+              </div>
+              <p class="text-secondary small mb-4">"Olive Local fixed an ongoing plumbing leak two other contractors couldn't diagnose. Arrived right on schedule, cleaned up everything, and the price matched the quote perfectly."</p>
+              <div class="d-flex align-items-center gap-3 mt-auto">
+                <div class="bg-olive-light rounded-circle fw-bold text-olive-primary d-flex align-items-center justify-content-center" style="width:40px; height:40px;">
+                  MS
+                </div>
+                <div>
+                  <div class="fw-bold small text-dark">Martha S.</div>
+                  <div class="text-muted fs-7">Oakridge Homeowner</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="text-olive-accent mb-2">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+              </div>
+              <p class="text-secondary small mb-4">"Super friendly and trustworthy crew. I felt very comfortable having them in my home. They installed three light fixtures and repaired my front deck railing in a single afternoon."</p>
+              <div class="d-flex align-items-center gap-3 mt-auto">
+                <div class="bg-olive-light rounded-circle fw-bold text-olive-primary d-flex align-items-center justify-content-center" style="width:40px; height:40px;">
+                  DL
+                </div>
+                <div>
+                  <div class="fw-bold small text-dark">David L.</div>
+                  <div class="text-muted fs-7">West End Resident</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 p-4 rounded-4 bg-white">
+              <div class="text-olive-accent mb-2">
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+                <i class="bi bi-star-fill" aria-hidden="true"></i>
+              </div>
+              <p class="text-secondary small mb-4">"The 1-year guarantee gave us peace of mind. Olive has become our go-to handyman and maintenance service for all our rental properties in town."</p>
+              <div class="d-flex align-items-center gap-3 mt-auto">
+                <div class="bg-olive-light rounded-circle fw-bold text-olive-primary d-flex align-items-center justify-content-center" style="width:40px; height:40px;">
+                  JR
+                </div>
+                <div>
+                  <div class="fw-bold small text-dark">James &amp; Rebecca R.</div>
+                  <div class="text-muted fs-7">Property Owners</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & ESTIMATE SECTION -->
+    <section id="contact" class="py-5 py-lg-6 bg-olive-light">
+      <div class="container">
+        <div class="row g-5">
+          
+          <!-- Contact Info -->
+          <div class="col-lg-5">
+            <span class="text-olive-primary text-uppercase fw-bold tracking-wider fs-7">Get In Touch</span>
+            <h2 class="display-6 fw-bold mt-1 mb-4">Let's Discuss Your Home Project</h2>
+            <p class="text-secondary mb-4">
+              Fill out the simple form or call our office directly. We respond to all digital requests within 2 business hours.
+            </p>
+
+            <div class="trust-badge mb-4">
+              <div class="fw-bold text-dark">Immediate Assistance Needed?</div>
+              <p class="small text-muted mb-0">For urgent plumbing or electrical issues, call us directly for priority dispatch.</p>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="feature-icon-box" style="width:44px; height:44px; font-size:1.1rem;">
+                <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="small text-muted">Phone Number</div>
+                <a href="tel:15550192834" class="fw-bold text-dark text-decoration-none">(555) 019-2834</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="feature-icon-box" style="width:44px; height:44px; font-size:1.1rem;">
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="small text-muted">Email Address</div>
+                <a href="mailto:hello@olivelocalservices.com" class="fw-bold text-dark text-decoration-none">hello@olivelocalservices.com</a>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="feature-icon-box" style="width:44px; height:44px; font-size:1.1rem;">
+                <i class="bi bi-clock-fill" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="small text-muted">Service Hours</div>
+                <div class="fw-bold text-dark">Mon – Sat: 7:30 AM – 6:00 PM</div>
+              </div>
+            </div>
+
+            <div class="bg-white p-3 rounded-3 border">
+              <div class="d-flex align-items-center gap-2 text-muted small">
+                <i class="bi bi-geo-alt text-olive-primary" aria-hidden="true"></i>
+                <span>123 Oakridge Lane, Springfield, IL 62701</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="col-lg-7">
+            <div class="card p-4 p-md-5 rounded-4 border-0 shadow-sm bg-white">
+              <h3 class="h4 fw-bold mb-1">Schedule a Free Quote</h3>
+              <p class="text-muted small mb-4">No obligation. Tell us what you need and we'll be in touch promptly.</p>
+              
+              <!-- Form Success Alert Placeholder -->
+              <div id="formSuccessAlert" class="alert alert-success d-none" role="alert">
+                <i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>
+                Thank you! Your request has been sent. We will call you within 2 business hours.
+              </div>
+
+              <form id="quoteForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label small fw-semibold">Full Name *</label>
+                    <input type="text" class="form-control" id="fullName" placeholder="Jane Doe" required>
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label small fw-semibold">Phone Number *</label>
+                    <input type="tel" class="form-control" id="phone" placeholder="(555) 000-0000" required>
+                    <div class="invalid-feedback">Please enter a valid phone number.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label small fw-semibold">Email Address</label>
+                    <input type="email" class="form-control" id="email" placeholder="jane@example.com">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="serviceType" class="form-label small fw-semibold">Service Needed *</label>
+                    <select class="form-select" id="serviceType" required>
+                      <option value="" selected disabled>Select a service...</option>
+                      <option value="plumbing">Plumbing &amp; Leak Repair</option>
+                      <option value="electrical">Electrical Repair / Wiring</option>
+                      <option value="handyman">General Handyman Work</option>
+                      <option value="hvac">HVAC Tune-Up / Repair</option>
+                      <option value="carpentry">Carpentry &amp; Touch-Ups</option>
+                      <option value="other">Other Maintenance</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a service.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="details" class="form-label small fw-semibold">Project Details</label>
+                    <textarea class="form-control" id="details" rows="4" placeholder="Describe the issue or project you would like help with..."></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-olive btn-lg w-100 rounded-pill mt-2">Submit Request</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <i class="bi bi-tree-fill text-olive-accent fs-3" aria-hidden="true"></i>
+            <span class="fw-bold fs-4 text-white">Olive Services</span>
+          </div>
+          <p class="text-secondary small mb-3">
+            Providing reliable, welcoming, and skilled local service craftsmanship to homeowners in our community since 2011. Fully licensed, bonded, and insured.
+          </p>
+          <div class="d-flex gap-3 text-secondary">
+            <a href="#" class="text-white opacity-75 opacity-100-hover" aria-label="Facebook"><i class="bi bi-facebook fs-5" aria-hidden="true"></i></a>
+            <a href="#" class="text-white opacity-75 opacity-100-hover" aria-label="Instagram"><i class="bi bi-instagram fs-5" aria-hidden="true"></i></a>
+            <a href="#" class="text-white opacity-75 opacity-100-hover" aria-label="Nextdoor"><i class="bi bi-house-door fs-5" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2 ms-lg-auto">
+          <h4 class="h6 fw-bold text-white mb-3">Quick Links</h4>
+          <ul class="list-unstyled small space-y-2 mb-0">
+            <li class="mb-2"><a href="#services" class="text-secondary text-decoration-none">Our Services</a></li>
+            <li class="mb-2"><a href="#about" class="text-secondary text-decoration-none">About Us</a></li>
+            <li class="mb-2"><a href="#guarantee" class="text-secondary text-decoration-none">1-Year Warranty</a></li>
+            <li class="mb-2"><a href="#reviews" class="text-secondary text-decoration-none">Customer Reviews</a></li>
+            <li><a href="#contact" class="text-secondary text-decoration-none">Free Quote</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-3">
+          <h4 class="h6 fw-bold text-white mb-3">Services</h4>
+          <ul class="list-unstyled small space-y-2 mb-0">
+            <li class="mb-2"><span class="text-secondary">Plumbing Repair</span></li>
+            <li class="mb-2"><span class="text-secondary">Electrical Wiring</span></li>
+            <li class="mb-2"><span class="text-secondary">General Handyman</span></li>
+            <li class="mb-2"><span class="text-secondary">HVAC Maintenance</span></li>
+            <li><span class="text-secondary">Home Safety Inspections</span></li>
+          </ul>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <h4 class="h6 fw-bold text-white mb-3">Service Hours</h4>
+          <p class="small text-secondary mb-1">Monday – Friday: 7:30 AM – 6:00 PM</p>
+          <p class="small text-secondary mb-3">Saturday: 8:00 AM – 4:00 PM</p>
+          <p class="small text-secondary mb-0"><i class="bi bi-telephone-fill text-olive-accent me-1" aria-hidden="true"></i> Emergency Services Available</p>
+        </div>
+      </div>
+
+      <hr class="border-secondary opacity-25">
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small text-secondary">
+        <div>&copy; <span id="currentYear"></span> Olive Local Services. All rights reserved.</div>
+        <div class="mt-2 mt-md-0">
+          <span class="me-3">License #OL-8921-IN</span>
+          <span>Insured &amp; Bonded Contractor</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JavaScript Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Interactive JS Logic -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Set Dynamic Footer Year
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      // 2. Auto-close mobile navigation menu upon link click
+      const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+      const navbarCollapse = document.getElementById('navbarMain');
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (navbarCollapse.classList.contains('show')) {
+            const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+            if (bsCollapse) bsCollapse.hide();
+          }
+        });
+      });
+
+      // 3. Client-side Form Validation & Handling
+      const form = document.getElementById('quoteForm');
+      const successAlert = document.getElementById('formSuccessAlert');
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+
+        if (form.checkValidity()) {
+          // Show success message
+          successAlert.classList.remove('d-none');
+          form.reset();
+          form.classList.remove('was-validated');
+          
+          // Scroll smoothly to alert
+          successAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          form.classList.add('was-validated');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

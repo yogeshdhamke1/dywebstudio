@@ -1,0 +1,3053 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <!-- Essential SEO -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="Olive Local Service provides dependable, friendly and professional local services with transparent pricing and trusted customer care.">
+  <meta name="keywords"
+        content="Olive Local Service, local services, professional services, trusted local service, reliable service">
+  <meta name="author" content="Olive Local Service">
+
+  <!-- Canonical URL: replace with your real domain -->
+  <link rel="canonical" href="https://www.example.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Olive Local Service | Trusted Local Help">
+  <meta property="og:description"
+        content="Reliable local service from people who care. Friendly professionals, clear communication and dependable results.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image"
+        content="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1600&q=85">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Olive Local Service">
+  <meta name="twitter:description"
+        content="Trusted, friendly and dependable local service.">
+  <meta name="twitter:image"
+        content="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1600&q=85">
+
+  <title>Olive Local Service | Trusted & Reliable Local Services</title>
+
+  <!-- Bootstrap 5.3.8 -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous">
+
+  <!-- Custom CSS -->
+  <style>
+    /* =========================================================
+   OLIVE LOCAL SERVICE
+   Custom stylesheet
+   ========================================================= */
+
+:root {
+  --olive: #657a3a;
+  --olive-dark: #4d612b;
+  --olive-light: #eef3e5;
+
+  --cream: #faf9f5;
+  --warm-white: #fffdf9;
+
+  --ink: #1e251d;
+  --muted: #667066;
+
+  --border: #e5e7df;
+
+  --shadow-sm:
+    0 8px 25px rgba(29, 39, 23, 0.07);
+
+  --shadow-lg:
+    0 24px 60px rgba(29, 39, 23, 0.12);
+
+  --radius: 1.25rem;
+
+  --transition:
+    180ms ease;
+}
+
+
+/* =========================================================
+   BASE
+   ========================================================= */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  color: var(--ink);
+  background: #ffffff;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  line-height: 1.7;
+
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  color: #ffffff;
+  background: var(--olive);
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 9999;
+
+  padding: 0.75rem 1rem;
+
+  color: #ffffff;
+  background: var(--ink);
+
+  border-radius: 0 0 0.5rem 0.5rem;
+
+  text-decoration: none;
+
+  transition: top var(--transition);
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(101, 122, 58, 0.45);
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+.navbar {
+  min-height: 76px;
+  background: rgba(255, 255, 255, 0.96) !important;
+
+  backdrop-filter: blur(12px);
+}
+
+.navbar-brand {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.navbar-brand:hover {
+  color: var(--olive);
+}
+
+.navbar-brand > span:last-child,
+.footer-brand > span:last-child {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.navbar-brand small,
+.footer-brand small {
+  color: var(--muted);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 0.25rem;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+  background: var(--olive);
+
+  border-radius: 50%;
+
+  font-size: 1.15rem;
+
+  flex-shrink: 0;
+}
+
+.nav-link {
+  color: #4d554d;
+  font-weight: 500;
+
+  padding: 0.6rem 0.8rem !important;
+
+  transition:
+    color var(--transition),
+    background var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--olive);
+}
+
+.navbar-toggler {
+  border: 0;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(101, 122, 58, 0.2);
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.btn {
+  border-radius: 0.7rem;
+  font-weight: 650;
+
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    background var(--transition);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-olive {
+  color: #ffffff;
+  background: var(--olive);
+  border-color: var(--olive);
+}
+
+.btn-olive:hover,
+.btn-olive:focus {
+  color: #ffffff;
+  background: var(--olive-dark);
+  border-color: var(--olive-dark);
+
+  box-shadow:
+    0 10px 25px rgba(101, 122, 58, 0.25);
+}
+
+.btn-outline-dark {
+  border-width: 1.5px;
+}
+
+
+/* =========================================================
+   TYPOGRAPHY
+   ========================================================= */
+
+.text-olive {
+  color: var(--olive);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+
+  color: var(--olive);
+
+  font-size: 0.78rem;
+  font-weight: 800;
+
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-heading {
+  max-width: 700px;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero-section {
+  position: relative;
+  padding:
+    clamp(5rem, 8vw, 8rem)
+    0;
+
+  background:
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(101, 122, 58, 0.08),
+      transparent 30%
+    ),
+    var(--cream);
+}
+
+.hero-section h1 {
+  max-width: 700px;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+
+.hero-text {
+  max-width: 600px;
+
+  color: var(--muted);
+
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+}
+
+.hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+
+  color: #596057;
+  font-size: 0.9rem;
+}
+
+.trust-icon {
+  width: 28px;
+  height: 28px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--olive);
+  background: var(--olive-light);
+
+  border-radius: 50%;
+}
+
+.hero-image-wrapper {
+  position: relative;
+}
+
+.hero-image {
+  width: 100%;
+  min-height: 480px;
+  object-fit: cover;
+
+  border-radius: 2rem;
+
+  box-shadow: var(--shadow-lg);
+}
+
+.floating-card {
+  position: absolute;
+
+  background: rgba(255, 255, 255, 0.97);
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+
+  border-radius: 1rem;
+
+  box-shadow: var(--shadow-lg);
+
+  backdrop-filter: blur(12px);
+}
+
+.floating-card-rating {
+  left: -30px;
+  bottom: 35px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.15rem;
+
+  padding: 1rem 1.1rem;
+}
+
+.floating-card-rating small {
+  color: var(--muted);
+}
+
+.rating-stars {
+  color: #d79a24;
+  letter-spacing: 0.08em;
+}
+
+.floating-card-experience {
+  right: -25px;
+  top: 30px;
+
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  padding: 0.9rem 1rem;
+
+  font-size: 0.8rem;
+}
+
+.experience-number {
+  color: var(--olive);
+
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   TRUST BAR
+   ========================================================= */
+
+.trust-bar {
+  padding: 1.4rem 0;
+
+  color: #ffffff;
+  background: var(--ink);
+}
+
+.trust-bar .row > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.trust-bar i {
+  color: #b9ce85;
+  font-size: 1.15rem;
+}
+
+
+/* =========================================================
+   SECTIONS
+   ========================================================= */
+
+.section-padding {
+  padding:
+    clamp(4.5rem, 8vw, 7rem)
+    0;
+}
+
+
+/* =========================================================
+   SERVICES
+   ========================================================= */
+
+.service-card {
+  padding: 2rem;
+
+  background: #ffffff;
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    border-color var(--transition);
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(101, 122, 58, 0.35);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 1.5rem;
+
+  color: var(--olive);
+  background: var(--olive-light);
+
+  border-radius: 1rem;
+
+  font-size: 1.4rem;
+}
+
+.service-card h3 {
+  font-size: 1.25rem;
+  font-weight: 750;
+}
+
+.service-card p {
+  color: var(--muted);
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  color: var(--olive);
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.service-link:hover {
+  color: var(--olive-dark);
+  gap: 0.75rem;
+}
+
+
+/* =========================================================
+   ABOUT
+   ========================================================= */
+
+.about-section {
+  background: var(--cream);
+}
+
+.about-image-wrapper {
+  position: relative;
+}
+
+.about-image-wrapper img {
+  width: 100%;
+  min-height: 450px;
+
+  object-fit: cover;
+
+  box-shadow: var(--shadow-lg);
+}
+
+.about-badge {
+  position: absolute;
+  left: 25px;
+  bottom: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+
+  padding: 1rem 1.2rem;
+
+  background: #ffffff;
+
+  border-radius: 1rem;
+
+  box-shadow: var(--shadow-lg);
+}
+
+.about-badge > i {
+  color: var(--olive);
+  font-size: 1.7rem;
+}
+
+.about-badge div {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-badge small {
+  color: var(--muted);
+}
+
+
+/* =========================================================
+   CHECK ITEMS
+   ========================================================= */
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  color: #4c554b;
+
+  font-weight: 600;
+}
+
+.check-item i {
+  color: var(--olive);
+}
+
+
+/* =========================================================
+   FEATURES
+   ========================================================= */
+
+.feature-box {
+  position: relative;
+
+  height: 100%;
+
+  padding: 1.7rem;
+
+  background: var(--warm-white);
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  overflow: hidden;
+}
+
+.feature-number {
+  position: absolute;
+  right: 1rem;
+  top: 0.5rem;
+
+  color: rgba(101, 122, 58, 0.09);
+
+  font-size: 4rem;
+  font-weight: 900;
+}
+
+.feature-icon {
+  display: block;
+
+  margin-bottom: 1rem;
+
+  color: var(--olive);
+
+  font-size: 1.5rem;
+}
+
+.feature-box h3 {
+  position: relative;
+
+  font-size: 1.15rem;
+  font-weight: 750;
+}
+
+.feature-box p {
+  position: relative;
+
+  margin-bottom: 0;
+
+  color: var(--muted);
+
+  font-size: 0.95rem;
+}
+
+
+/* =========================================================
+   PROCESS
+   ========================================================= */
+
+.process-section {
+  background: var(--cream);
+}
+
+.process-card {
+  height: 100%;
+
+  padding: 2rem;
+
+  background: #ffffff;
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.process-number {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 1.25rem;
+
+  color: #ffffff;
+  background: var(--olive);
+
+  border-radius: 50%;
+
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.process-card h3 {
+  font-size: 1.2rem;
+  font-weight: 750;
+}
+
+.process-card p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+
+/* =========================================================
+   TESTIMONIALS
+   ========================================================= */
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+
+  padding: 2rem;
+
+  background: #ffffff;
+
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial-card blockquote {
+  flex-grow: 1;
+
+  margin: 1.2rem 0;
+
+  color: #4c554b;
+
+  font-size: 1rem;
+}
+
+.testimonial-card figcaption {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--olive-dark);
+  background: var(--olive-light);
+
+  border-radius: 50%;
+
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.testimonial-card figcaption > div:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-card figcaption small {
+  color: var(--muted);
+}
+
+
+/* =========================================================
+   SERVICE AREA
+   ========================================================= */
+
+.area-section {
+  padding: 5rem 0;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(36, 45, 31, 0.97),
+      rgba(70, 86, 43, 0.96)
+    );
+}
+
+.area-section .eyebrow {
+  color: #c8d99f;
+}
+
+.area-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.area-list span {
+  padding: 0.55rem 0.85rem;
+
+  color: #edf4df;
+  background: rgba(255, 255, 255, 0.08);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 100px;
+
+  font-size: 0.9rem;
+}
+
+.area-list i {
+  color: #c8d99f;
+}
+
+.local-card {
+  padding: 2rem;
+
+  color: var(--ink);
+  background: #ffffff;
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.local-card > i {
+  color: var(--olive);
+
+  font-size: 2rem;
+}
+
+.local-card h3 {
+  margin-top: 1rem;
+
+  font-size: 1.35rem;
+  font-weight: 750;
+}
+
+.local-card p {
+  color: var(--muted);
+}
+
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+
+.faq-wrapper {
+  max-width: 850px;
+}
+
+.accordion-item {
+  margin-bottom: 0.75rem;
+
+  overflow: hidden;
+
+  border: 1px solid var(--border) !important;
+  border-radius: 0.9rem !important;
+}
+
+.accordion-button {
+  padding: 1.25rem;
+
+  color: var(--ink);
+
+  font-weight: 700;
+
+  box-shadow: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+  color: var(--olive-dark);
+  background: var(--olive-light);
+}
+
+.accordion-body {
+  color: var(--muted);
+}
+
+
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+.contact-section {
+  background: var(--cream);
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  text-decoration: none;
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  color: var(--olive);
+  background: var(--olive-light);
+
+  border-radius: 50%;
+}
+
+.contact-detail > span:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-detail small {
+  color: var(--muted);
+}
+
+.contact-detail strong {
+  font-size: 0.95rem;
+}
+
+.contact-card {
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+
+  background: #ffffff;
+
+  border: 1px solid var(--border);
+
+  border-radius: 1.5rem;
+
+  box-shadow: var(--shadow-lg);
+}
+
+.form-label {
+  color: #343b33;
+  font-weight: 650;
+}
+
+.form-control,
+.form-select {
+  min-height: 52px;
+
+  border-color: #dfe3d9;
+  border-radius: 0.7rem;
+}
+
+textarea.form-control {
+  min-height: 130px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--olive);
+
+  box-shadow:
+    0 0 0 0.2rem rgba(101, 122, 58, 0.13);
+}
+
+.form-check-input:checked {
+  background-color: var(--olive);
+  border-color: var(--olive);
+}
+
+.form-check-input:focus {
+  border-color: var(--olive);
+
+  box-shadow:
+    0 0 0 0.2rem rgba(101, 122, 58, 0.15);
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer {
+  padding: 4rem 0 1.5rem;
+
+  color: #dfe5d8;
+  background: #20271e;
+}
+
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+
+  color: #ffffff;
+
+  text-decoration: none;
+}
+
+.footer-brand small {
+  color: #aeb8a8;
+}
+
+.footer-description {
+  max-width: 430px;
+
+  color: #aeb8a8;
+}
+
+.footer-heading {
+  margin-bottom: 1rem;
+
+  color: #ffffff;
+
+  font-size: 0.9rem;
+  font-weight: 750;
+
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.footer-links a {
+  color: #aeb8a8;
+
+  text-decoration: none;
+
+  transition: color var(--transition);
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.social-links {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.social-links a {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #dfe5d8;
+  background: rgba(255, 255, 255, 0.08);
+
+  border-radius: 50%;
+
+  text-decoration: none;
+
+  transition:
+    background var(--transition),
+    transform var(--transition);
+}
+
+.social-links a:hover {
+  color: #ffffff;
+  background: var(--olive);
+
+  transform: translateY(-2px);
+}
+
+.footer-divider {
+  margin: 2.5rem 0 1.25rem;
+
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+
+  color: #8f998a;
+
+  font-size: 0.85rem;
+}
+
+
+/* =========================================================
+   BACK TO TOP
+   ========================================================= */
+
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+
+  z-index: 1000;
+
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+  background: var(--olive);
+
+  border: 0;
+  border-radius: 50%;
+
+  box-shadow: var(--shadow-lg);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transform: translateY(10px);
+
+  transition:
+    opacity var(--transition),
+    visibility var(--transition),
+    transform var(--transition);
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: var(--olive-dark);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 991.98px) {
+
+  .hero-section {
+    padding-top: 4.5rem;
+  }
+
+  .hero-image {
+    min-height: 420px;
+  }
+
+  .floating-card-rating {
+    left: 15px;
+    bottom: 20px;
+  }
+
+  .floating-card-experience {
+    right: 15px;
+    top: 20px;
+  }
+
+}
+
+
+@media (max-width: 767.98px) {
+
+  .hero-section {
+    padding-top: 3.5rem;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(2.6rem, 12vw, 4rem);
+  }
+
+  .hero-image {
+    min-height: 360px;
+  }
+
+  .floating-card {
+    position: static;
+
+    margin-top: 1rem;
+  }
+
+  .hero-image-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .floating-card-rating,
+  .floating-card-experience {
+    width: fit-content;
+  }
+
+  .hero-trust {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .about-image-wrapper img {
+    min-height: 350px;
+  }
+
+  .about-badge {
+    left: 15px;
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+
+@media (max-width: 575.98px) {
+
+  .section-padding {
+    padding: 4rem 0;
+  }
+
+  .hero-section {
+    padding-bottom: 4rem;
+  }
+
+  .hero-image {
+    min-height: 300px;
+    border-radius: 1.25rem;
+  }
+
+  .contact-card {
+    border-radius: 1rem;
+  }
+
+  .service-card,
+  .testimonial-card,
+  .feature-box,
+  .process-card {
+    padding: 1.5rem;
+  }
+
+  .trust-bar {
+    padding: 1.2rem 0;
+  }
+
+  .trust-bar .row > div {
+    font-size: 0.8rem;
+  }
+
+  .area-section {
+    padding: 4rem 0;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+}
+
+  </style>
+
+  <!-- Local Business Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Olive Local Service",
+    "description": "Trusted and dependable local services with friendly customer care.",
+    "url": "https://www.example.com/",
+    "telephone": "+1-000-000-0000",
+    "email": "hello@example.com",
+    "priceRange": "$$",
+    "image": "https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1600&q=85",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Main Street",
+      "addressLocality": "Your City",
+      "addressRegion": "Your State",
+      "postalCode": "00000",
+      "addressCountry": "US"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Your City"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Skip navigation for keyboard/screen-reader users -->
+  <a class="skip-link" href="#main-content">
+    Skip to main content
+  </a>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav
+    class="navbar navbar-expand-lg navbar-light bg-white sticky-top border-bottom"
+    aria-label="Primary navigation">
+
+    <div class="container">
+
+      <a class="navbar-brand d-flex align-items-center gap-2"
+         href="#home"
+         aria-label="Olive Local Service home">
+
+        <span class="brand-mark" aria-hidden="true">
+          <i class="bi bi-leaf-fill"></i>
+        </span>
+
+        <span>
+          <strong>Olive</strong>
+          <small>Local Service</small>
+        </span>
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavigation"
+        aria-controls="mainNavigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavigation">
+
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#reviews">Reviews</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#faq">FAQ</a>
+          </li>
+
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-olive px-4"
+               href="#contact">
+              Get a Quote
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+
+  <main id="main-content">
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero-section">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6">
+
+            <span class="eyebrow">
+              <i class="bi bi-patch-check-fill me-1"></i>
+              Trusted local professionals
+            </span>
+
+            <h1 class="display-3 fw-bold mt-3 mb-4">
+              Local service you can
+              <span class="text-olive">count on.</span>
+            </h1>
+
+            <p class="hero-text mb-4">
+              Friendly, dependable and professional help for your home
+              or business. We keep things simple, communicate clearly
+              and take pride in doing the job right.
+            </p>
+
+            <div class="d-flex flex-column flex-sm-row gap-3">
+
+              <a href="#contact"
+                 class="btn btn-olive btn-lg px-4">
+                Get a Free Quote
+                <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+
+              <a href="#services"
+                 class="btn btn-outline-dark btn-lg px-4">
+                Explore Services
+              </a>
+
+            </div>
+
+            <div class="hero-trust mt-4">
+
+              <div class="d-flex align-items-center gap-2">
+                <span class="trust-icon">
+                  <i class="bi bi-shield-check"></i>
+                </span>
+                <span>Reliable & professional</span>
+              </div>
+
+              <div class="d-flex align-items-center gap-2">
+                <span class="trust-icon">
+                  <i class="bi bi-clock-history"></i>
+                </span>
+                <span>Prompt communication</span>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-6">
+
+            <div class="hero-image-wrapper">
+
+              <img
+                src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1200&q=85"
+                alt="Two professionals confidently working together"
+                class="img-fluid hero-image"
+                width="1200"
+                height="900"
+                fetchpriority="high">
+
+              <div class="floating-card floating-card-rating">
+
+                <div class="rating-stars" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </div>
+
+                <strong>Trusted by local customers</strong>
+
+                <small>
+                  Quality service, every time
+                </small>
+
+              </div>
+
+              <div class="floating-card floating-card-experience">
+
+                <span class="experience-number">10+</span>
+
+                <span>
+                  Years of
+                  <strong>local experience</strong>
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= TRUST BAR ================= -->
+    <section class="trust-bar" aria-label="Our commitments">
+
+      <div class="container">
+
+        <div class="row g-4 text-center">
+
+          <div class="col-6 col-lg-3">
+            <i class="bi bi-check2-circle"></i>
+            <span>Quality First</span>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <i class="bi bi-chat-square-text"></i>
+            <span>Clear Communication</span>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <i class="bi bi-cash-stack"></i>
+            <span>Fair Pricing</span>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <i class="bi bi-heart"></i>
+            <span>People We Care About</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="section-padding">
+
+      <div class="container">
+
+        <div class="section-heading text-center mx-auto">
+
+          <span class="eyebrow">
+            What we do
+          </span>
+
+          <h2 class="display-6 fw-bold mt-2">
+            Practical services. Personal attention.
+          </h2>
+
+          <p class="text-muted mt-3">
+            Whatever you need, our goal is to make the process
+            straightforward, professional and stress-free.
+          </p>
+
+        </div>
+
+        <div class="row g-4 mt-4">
+
+          <!-- Service 1 -->
+          <div class="col-md-6 col-lg-4">
+
+            <article class="service-card h-100">
+
+              <div class="service-icon">
+                <i class="bi bi-house-heart"></i>
+              </div>
+
+              <h3>Home Services</h3>
+
+              <p>
+                Dependable help for everyday home projects,
+                maintenance and improvements.
+              </p>
+
+              <a href="#contact" class="service-link">
+                Learn more
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </article>
+
+          </div>
+
+          <!-- Service 2 -->
+          <div class="col-md-6 col-lg-4">
+
+            <article class="service-card h-100">
+
+              <div class="service-icon">
+                <i class="bi bi-building"></i>
+              </div>
+
+              <h3>Business Services</h3>
+
+              <p>
+                Professional support that helps local businesses
+                stay productive and well looked after.
+              </p>
+
+              <a href="#contact" class="service-link">
+                Learn more
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </article>
+
+          </div>
+
+          <!-- Service 3 -->
+          <div class="col-md-6 col-lg-4">
+
+            <article class="service-card h-100">
+
+              <div class="service-icon">
+                <i class="bi bi-tools"></i>
+              </div>
+
+              <h3>Maintenance</h3>
+
+              <p>
+                Regular and one-off maintenance designed to
+                keep your property in great shape.
+              </p>
+
+              <a href="#contact" class="service-link">
+                Learn more
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </article>
+
+          </div>
+
+          <!-- Service 4 -->
+          <div class="col-md-6 col-lg-4">
+
+            <article class="service-card h-100">
+
+              <div class="service-icon">
+                <i class="bi bi-stars"></i>
+              </div>
+
+              <h3>Cleaning & Care</h3>
+
+              <p>
+                Thoughtful cleaning and care services with
+                attention to the small details.
+              </p>
+
+              <a href="#contact" class="service-link">
+                Learn more
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </article>
+
+          </div>
+
+          <!-- Service 5 -->
+          <div class="col-md-6 col-lg-4">
+
+            <article class="service-card h-100">
+
+              <div class="service-icon">
+                <i class="bi bi-calendar-check"></i>
+              </div>
+
+              <h3>Scheduled Services</h3>
+
+              <p>
+                Flexible recurring visits to make routine tasks
+                easier to manage.
+              </p>
+
+              <a href="#contact" class="service-link">
+                Learn more
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </article>
+
+          </div>
+
+          <!-- Service 6 -->
+          <div class="col-md-6 col-lg-4">
+
+            <article class="service-card h-100">
+
+              <div class="service-icon">
+                <i class="bi bi-person-check"></i>
+              </div>
+
+              <h3>Custom Requests</h3>
+
+              <p>
+                Have something specific in mind? Tell us what
+                you need and we'll discuss the best approach.
+              </p>
+
+              <a href="#contact" class="service-link">
+                Talk to us
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="about-section section-padding">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-6">
+
+            <div class="about-image-wrapper">
+
+              <img
+                src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85"
+                alt="Local service professionals having a friendly team discussion"
+                class="img-fluid rounded-4"
+                width="1200"
+                height="800"
+                loading="lazy">
+
+              <div class="about-badge">
+                <i class="bi bi-award-fill"></i>
+                <div>
+                  <strong>Built on trust</strong>
+                  <small>One customer at a time</small>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-6">
+
+            <span class="eyebrow">
+              About Olive
+            </span>
+
+            <h2 class="display-6 fw-bold mt-2 mb-4">
+              A local business with a
+              <span class="text-olive">personal approach.</span>
+            </h2>
+
+            <p class="lead">
+              We believe good service should feel simple.
+            </p>
+
+            <p class="text-muted">
+              Olive Local Service was built around a straightforward
+              idea: treat customers with respect, arrive prepared,
+              communicate honestly and leave every job better than
+              we found it.
+            </p>
+
+            <p class="text-muted">
+              Our team combines professional standards with the
+              friendly, personal service you'd expect from a local
+              business.
+            </p>
+
+            <div class="row g-3 mt-3">
+
+              <div class="col-sm-6">
+                <div class="check-item">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>Friendly professionals</span>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="check-item">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>Transparent pricing</span>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="check-item">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>Reliable scheduling</span>
+                </div>
+              </div>
+
+              <div class="col-sm-6">
+                <div class="check-item">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>Quality workmanship</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= WHY US ================= -->
+    <section class="section-padding">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-5">
+
+            <span class="eyebrow">
+              Why choose Olive
+            </span>
+
+            <h2 class="display-6 fw-bold mt-2">
+              Service that feels
+              <span class="text-olive">different.</span>
+            </h2>
+
+            <p class="text-muted mt-3">
+              We don't believe local service should be complicated.
+              From the first conversation to the final result,
+              we keep you informed and looked after.
+            </p>
+
+            <a href="#contact" class="btn btn-olive mt-3">
+              Let's Talk
+              <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+
+          </div>
+
+          <div class="col-lg-7">
+
+            <div class="row g-3">
+
+              <div class="col-sm-6">
+
+                <div class="feature-box">
+
+                  <span class="feature-number">01</span>
+
+                  <i class="bi bi-telephone-outbound feature-icon"></i>
+
+                  <h3>Easy to reach</h3>
+
+                  <p>
+                    Questions are welcome. Getting in touch
+                    shouldn't feel like a chore.
+                  </p>
+
+                </div>
+
+              </div>
+
+              <div class="col-sm-6">
+
+                <div class="feature-box">
+
+                  <span class="feature-number">02</span>
+
+                  <i class="bi bi-eye feature-icon"></i>
+
+                  <h3>Clear from the start</h3>
+
+                  <p>
+                    We explain what we're doing and keep
+                    pricing and expectations straightforward.
+                  </p>
+
+                </div>
+
+              </div>
+
+              <div class="col-sm-6">
+
+                <div class="feature-box">
+
+                  <span class="feature-number">03</span>
+
+                  <i class="bi bi-person-hearts feature-icon"></i>
+
+                  <h3>People first</h3>
+
+                  <p>
+                    We treat customers, homes and businesses
+                    with genuine care and respect.
+                  </p>
+
+                </div>
+
+              </div>
+
+              <div class="col-sm-6">
+
+                <div class="feature-box">
+
+                  <span class="feature-number">04</span>
+
+                  <i class="bi bi-hand-thumbs-up feature-icon"></i>
+
+                  <h3>Done properly</h3>
+
+                  <p>
+                    We take pride in dependable work and
+                    professional attention to detail.
+                  </p>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= PROCESS ================= -->
+    <section class="process-section section-padding">
+
+      <div class="container">
+
+        <div class="section-heading text-center mx-auto">
+
+          <span class="eyebrow">Simple process</span>
+
+          <h2 class="display-6 fw-bold mt-2">
+            Getting started is easy.
+          </h2>
+
+          <p class="text-muted mt-3">
+            No complicated process. Just tell us what you need.
+          </p>
+
+        </div>
+
+        <div class="row g-4 mt-4">
+
+          <div class="col-md-4">
+
+            <div class="process-card text-center">
+
+              <div class="process-number">1</div>
+
+              <h3>Tell us what you need</h3>
+
+              <p>
+                Give us a call or send a quick message with
+                the details of your project.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <div class="process-card text-center">
+
+              <div class="process-number">2</div>
+
+              <h3>Get a clear plan</h3>
+
+              <p>
+                We'll discuss your requirements, timing and
+                the best way to move forward.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <div class="process-card text-center">
+
+              <div class="process-number">3</div>
+
+              <h3>Enjoy the result</h3>
+
+              <p>
+                Our team gets to work and takes care of
+                the details from start to finish.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section id="reviews" class="section-padding">
+
+      <div class="container">
+
+        <div class="section-heading text-center mx-auto">
+
+          <span class="eyebrow">
+            Customer feedback
+          </span>
+
+          <h2 class="display-6 fw-bold mt-2">
+            Kind words from our customers.
+          </h2>
+
+        </div>
+
+        <div class="row g-4 mt-4">
+
+          <div class="col-md-4">
+
+            <figure class="testimonial-card h-100">
+
+              <div class="rating-stars" aria-label="5 out of 5 stars">
+                ★★★★★
+              </div>
+
+              <blockquote>
+                “Olive made the whole process incredibly easy.
+                They were professional, friendly and kept us
+                updated throughout.”
+              </blockquote>
+
+              <figcaption>
+                <div class="avatar">SM</div>
+                <div>
+                  <strong>Sarah M.</strong>
+                  <small>Local customer</small>
+                </div>
+              </figcaption>
+
+            </figure>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <figure class="testimonial-card h-100">
+
+              <div class="rating-stars" aria-label="5 out of 5 stars">
+                ★★★★★
+              </div>
+
+              <blockquote>
+                “Exactly the kind of local service business
+                we've been looking for. Communication was
+                excellent and the work was great.”
+              </blockquote>
+
+              <figcaption>
+                <div class="avatar">DK</div>
+                <div>
+                  <strong>David K.</strong>
+                  <small>Local customer</small>
+                </div>
+              </figcaption>
+
+            </figure>
+
+          </div>
+
+          <div class="col-md-4">
+
+            <figure class="testimonial-card h-100">
+
+              <div class="rating-stars" aria-label="5 out of 5 stars">
+                ★★★★★
+              </div>
+
+              <blockquote>
+                “Friendly people, fair pricing and reliable
+                service. We'll definitely be calling Olive
+                again.”
+              </blockquote>
+
+              <figcaption>
+                <div class="avatar">JL</div>
+                <div>
+                  <strong>James L.</strong>
+                  <small>Local customer</small>
+                </div>
+              </figcaption>
+
+            </figure>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SERVICE AREA ================= -->
+    <section class="area-section">
+
+      <div class="container">
+
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-7">
+
+            <span class="eyebrow">
+              Proudly local
+            </span>
+
+            <h2 class="display-6 fw-bold mt-2">
+              Serving our local community.
+            </h2>
+
+            <p class="mt-3">
+              We proudly serve customers across
+              <strong>Your City</strong> and surrounding areas.
+            </p>
+
+            <div class="area-list mt-4">
+
+              <span>
+                <i class="bi bi-geo-alt-fill"></i>
+                Your City
+              </span>
+
+              <span>
+                <i class="bi bi-geo-alt-fill"></i>
+                Northside
+              </span>
+
+              <span>
+                <i class="bi bi-geo-alt-fill"></i>
+                Riverside
+              </span>
+
+              <span>
+                <i class="bi bi-geo-alt-fill"></i>
+                West End
+              </span>
+
+              <span>
+                <i class="bi bi-geo-alt-fill"></i>
+                Nearby areas
+              </span>
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-5">
+
+            <div class="local-card">
+
+              <i class="bi bi-house-heart-fill"></i>
+
+              <h3>Not sure if we cover your area?</h3>
+
+              <p>
+                Get in touch and we'll be happy to let you know.
+              </p>
+
+              <a href="#contact" class="btn btn-light">
+                Check Your Area
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" class="section-padding">
+
+      <div class="container">
+
+        <div class="section-heading text-center mx-auto">
+
+          <span class="eyebrow">
+            Frequently asked questions
+          </span>
+
+          <h2 class="display-6 fw-bold mt-2">
+            Good questions deserve clear answers.
+          </h2>
+
+        </div>
+
+        <div class="accordion faq-wrapper mt-5 mx-auto"
+             id="faqAccordion">
+
+          <div class="accordion-item">
+
+            <h3 class="accordion-header">
+
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqOne"
+                aria-expanded="true"
+                aria-controls="faqOne">
+
+                What areas do you serve?
+
+              </button>
+
+            </h3>
+
+            <div id="faqOne"
+                 class="accordion-collapse collapse show"
+                 data-bs-parent="#faqAccordion">
+
+              <div class="accordion-body">
+                We serve Your City and nearby local communities.
+                If you're unsure whether your location is covered,
+                contact us and we'll confirm.
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="accordion-item">
+
+            <h3 class="accordion-header">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqTwo"
+                aria-expanded="false"
+                aria-controls="faqTwo">
+
+                How do I request a quote?
+
+              </button>
+
+            </h3>
+
+            <div id="faqTwo"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+
+              <div class="accordion-body">
+                Simply complete the contact form below or call us
+                directly. Tell us what you need and we'll get back
+                to you with the next steps.
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="accordion-item">
+
+            <h3 class="accordion-header">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqThree"
+                aria-expanded="false"
+                aria-controls="faqThree">
+
+                Do you offer recurring services?
+
+              </button>
+
+            </h3>
+
+            <div id="faqThree"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+
+              <div class="accordion-body">
+                Yes. We can discuss regular or recurring service
+                arrangements depending on your needs.
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="accordion-item">
+
+            <h3 class="accordion-header">
+
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqFour"
+                aria-expanded="false"
+                aria-controls="faqFour">
+
+                How quickly will you respond?
+
+              </button>
+
+            </h3>
+
+            <div id="faqFour"
+                 class="accordion-collapse collapse"
+                 data-bs-parent="#faqAccordion">
+
+              <div class="accordion-body">
+                We aim to respond as quickly as possible during
+                normal business hours. For urgent requests,
+                calling is usually the fastest option.
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact-section section-padding">
+
+      <div class="container">
+
+        <div class="row g-5 align-items-start">
+
+          <div class="col-lg-5">
+
+            <span class="eyebrow">
+              Let's get started
+            </span>
+
+            <h2 class="display-6 fw-bold mt-2">
+              Tell us what you need.
+            </h2>
+
+            <p class="mt-3">
+              Have a question or need a quote?
+              Send us a message and we'll be happy to help.
+            </p>
+
+            <div class="contact-details mt-4">
+
+              <a href="tel:+91 8898407615"
+                 class="contact-detail">
+
+                <span class="contact-icon">
+                  <i class="bi bi-telephone"></i>
+                </span>
+
+                <span>
+                  <small>Call us</small>
+                  <strong>+1 000 000 0000</strong>
+                </span>
+
+              </a>
+
+
+              <a href="mailto:hello@example.com"
+                 class="contact-detail">
+
+                <span class="contact-icon">
+                  <i class="bi bi-envelope"></i>
+                </span>
+
+                <span>
+                  <small>Email us</small>
+                  <strong>hello@example.com</strong>
+                </span>
+
+              </a>
+
+
+              <div class="contact-detail">
+
+                <span class="contact-icon">
+                  <i class="bi bi-clock"></i>
+                </span>
+
+                <span>
+                  <small>Opening hours</small>
+                  <strong>Mon – Sat · 8:00 AM – 6:00 PM</strong>
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="col-lg-7">
+
+            <div class="contact-card">
+
+              <form id="contactForm" novalidate>
+
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+
+                    <label for="name" class="form-label">
+                      Your name
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="name"
+                      name="name"
+                      autocomplete="name"
+                      required>
+
+                    <div class="invalid-feedback">
+                      Please enter your name.
+                    </div>
+
+                  </div>
+
+
+                  <div class="col-md-6">
+
+                    <label for="email" class="form-label">
+                      Email address
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      autocomplete="email"
+                      required>
+
+                    <div class="invalid-feedback">
+                      Please enter a valid email address.
+                    </div>
+
+                  </div>
+
+
+                  <div class="col-md-6">
+
+                    <label for="phone" class="form-label">
+                      Phone number
+                    </label>
+
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      name="phone"
+                      autocomplete="tel">
+
+                  </div>
+
+
+                  <div class="col-md-6">
+
+                    <label for="service" class="form-label">
+                      Service needed
+                    </label>
+
+                    <select
+                      class="form-select"
+                      id="service"
+                      name="service">
+
+                      <option value="">
+                        Select a service
+                      </option>
+
+                      <option>Home Services</option>
+                      <option>Business Services</option>
+                      <option>Maintenance</option>
+                      <option>Cleaning & Care</option>
+                      <option>Scheduled Services</option>
+                      <option>Something else</option>
+
+                    </select>
+
+                  </div>
+
+
+                  <div class="col-12">
+
+                    <label for="message" class="form-label">
+                      How can we help?
+                      <span aria-hidden="true">*</span>
+                    </label>
+
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      name="message"
+                      rows="5"
+                      required></textarea>
+
+                    <div class="invalid-feedback">
+                      Please tell us a little about what you need.
+                    </div>
+
+                  </div>
+
+
+                  <div class="col-12">
+
+                    <div class="form-check">
+
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="consent"
+                        required>
+
+                      <label class="form-check-label"
+                             for="consent">
+
+                        I agree to be contacted about my enquiry.
+
+                      </label>
+
+                      <div class="invalid-feedback">
+                        Please confirm before sending.
+                      </div>
+
+                    </div>
+
+                  </div>
+
+
+                  <div class="col-12">
+
+                    <button
+                      type="submit"
+                      class="btn btn-olive btn-lg w-100">
+
+                      <span class="button-text">
+                        Send Enquiry
+                        <i class="bi bi-arrow-right ms-2"></i>
+                      </span>
+
+                      <span
+                        class="button-loading d-none"
+                        aria-live="polite">
+
+                        Sending...
+
+                      </span>
+
+                    </button>
+
+                  </div>
+
+                </div>
+
+              </form>
+
+              <div
+                id="formMessage"
+                class="alert d-none mt-4"
+                role="status"
+                aria-live="polite">
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="row g-4">
+
+        <div class="col-lg-5">
+
+          <a href="#home"
+             class="footer-brand">
+
+            <span class="brand-mark">
+              <i class="bi bi-leaf-fill"></i>
+            </span>
+
+            <span>
+              <strong>Olive</strong>
+              <small>Local Service</small>
+            </span>
+
+          </a>
+
+          <p class="footer-description mt-3">
+            Friendly, dependable local service built around
+            trust, care and doing things properly.
+          </p>
+
+        </div>
+
+
+        <div class="col-6 col-lg-2">
+
+          <h2 class="footer-heading">
+            Explore
+          </h2>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="#services">Services</a>
+            </li>
+
+            <li>
+              <a href="#about">About</a>
+            </li>
+
+            <li>
+              <a href="#reviews">Reviews</a>
+            </li>
+
+            <li>
+              <a href="#faq">FAQ</a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="col-6 col-lg-2">
+
+          <h2 class="footer-heading">
+            Contact
+          </h2>
+
+          <ul class="footer-links">
+
+            <li>
+              <a href="tel:+918898407615">
+                Call us
+              </a>
+            </li>
+
+            <li>
+              <a href="mailto:hello@example.com">
+                Email
+              </a>
+            </li>
+
+            <li>
+              <a href="#contact">
+                Request a quote
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <div class="col-lg-3">
+
+          <h2 class="footer-heading">
+            Follow along
+          </h2>
+
+          <div class="social-links">
+
+            <a href="#"
+               aria-label="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="#"
+               aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="#"
+               aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <hr class="footer-divider">
+
+
+      <div class="footer-bottom">
+
+        <p class="mb-0">
+          © <span id="currentYear"></span>
+          Olive Local Service. All rights reserved.
+        </p>
+
+        <p class="mb-0">
+          Built with care.
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- Back to top -->
+  <button
+    id="backToTop"
+    class="back-to-top"
+    type="button"
+    aria-label="Back to top">
+
+    <i class="bi bi-arrow-up"></i>
+
+  </button>
+
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous">
+  </script>
+
+  <!-- Custom JS -->
+  <script>
+    /* =========================================================
+   OLIVE LOCAL SERVICE
+   Vanilla JavaScript
+   ========================================================= */
+
+"use strict";
+
+
+/* =========================================================
+   CURRENT YEAR
+   ========================================================= */
+
+const yearElement = document.getElementById("currentYear");
+
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
+
+/* =========================================================
+   BACK TO TOP
+   ========================================================= */
+
+const backToTop = document.getElementById("backToTop");
+
+function updateBackToTop() {
+
+  if (!backToTop) return;
+
+  if (window.scrollY > 500) {
+    backToTop.classList.add("show");
+  } else {
+    backToTop.classList.remove("show");
+  }
+}
+
+window.addEventListener(
+  "scroll",
+  updateBackToTop,
+  { passive: true }
+);
+
+if (backToTop) {
+
+  backToTop.addEventListener("click", () => {
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+
+  });
+
+}
+
+
+/* =========================================================
+   MOBILE NAVIGATION
+   Close Bootstrap menu after clicking a link
+   ========================================================= */
+
+const navigation = document.getElementById("mainNavigation");
+
+if (navigation) {
+
+  const navigationLinks =
+    navigation.querySelectorAll(".nav-link");
+
+  navigationLinks.forEach((link) => {
+
+    link.addEventListener("click", () => {
+
+      if (
+        window.innerWidth < 992 &&
+        navigation.classList.contains("show")
+      ) {
+
+        const collapse =
+          bootstrap.Collapse.getInstance(navigation) ||
+          new bootstrap.Collapse(
+            navigation,
+            { toggle: false }
+          );
+
+        collapse.hide();
+
+      }
+
+    });
+
+  });
+
+}
+
+
+/* =========================================================
+   ACTIVE NAVIGATION LINK
+   ========================================================= */
+
+const sections =
+  document.querySelectorAll("main section[id]");
+
+const navLinks =
+  document.querySelectorAll(".navbar .nav-link");
+
+function updateActiveNavigation() {
+
+  let currentSection = "";
+
+  sections.forEach((section) => {
+
+    const sectionTop =
+      section.offsetTop - 120;
+
+    if (window.scrollY >= sectionTop) {
+      currentSection = section.getAttribute("id");
+    }
+
+  });
+
+  navLinks.forEach((link) => {
+
+    link.classList.remove("active");
+
+    const target =
+      link.getAttribute("href");
+
+    if (target === `#${currentSection}`) {
+      link.classList.add("active");
+    }
+
+  });
+
+}
+
+window.addEventListener(
+  "scroll",
+  updateActiveNavigation,
+  { passive: true }
+);
+
+updateActiveNavigation();
+
+
+/* =========================================================
+   CONTACT FORM
+   ========================================================= */
+
+const contactForm =
+  document.getElementById("contactForm");
+
+const formMessage =
+  document.getElementById("formMessage");
+
+const buttonText =
+  document.querySelector(".button-text");
+
+const buttonLoading =
+  document.querySelector(".button-loading");
+
+
+if (contactForm) {
+
+  contactForm.addEventListener("submit", (event) => {
+
+    event.preventDefault();
+
+    /*
+      Bootstrap validation
+    */
+
+    if (!contactForm.checkValidity()) {
+
+      event.stopPropagation();
+
+      contactForm.classList.add("was-validated");
+
+      const firstInvalid =
+        contactForm.querySelector(":invalid");
+
+      if (firstInvalid) {
+        firstInvalid.focus();
+      }
+
+      return;
+    }
+
+    contactForm.classList.add("was-validated");
+
+
+    /*
+      Loading state
+    */
+
+    if (buttonText) {
+      buttonText.classList.add("d-none");
+    }
+
+    if (buttonLoading) {
+      buttonLoading.classList.remove("d-none");
+    }
+
+
+    /*
+      Demo submission.
+
+      Replace this section with your real form backend,
+      Formspree, Netlify Forms, API endpoint, etc.
+    */
+
+    setTimeout(() => {
+
+      if (buttonText) {
+        buttonText.classList.remove("d-none");
+      }
+
+      if (buttonLoading) {
+        buttonLoading.classList.add("d-none");
+      }
+
+      if (formMessage) {
+
+        formMessage.className =
+          "alert alert-success mt-4";
+
+        formMessage.innerHTML = `
+          <strong>Thanks!</strong>
+          Your enquiry has been prepared successfully.
+          Please connect this form to your preferred
+          email/form service before publishing.
+        `;
+
+      }
+
+      contactForm.reset();
+      contactForm.classList.remove("was-validated");
+
+    }, 900);
+
+  });
+
+}
+
+
+/* =========================================================
+   IMAGE ERROR FALLBACK
+   ========================================================= */
+
+document.querySelectorAll("img").forEach((image) => {
+
+  image.addEventListener("error", () => {
+
+    image.style.backgroundColor = "#eef3e5";
+
+    image.alt =
+      image.alt ||
+      "Olive Local Service";
+
+  });
+
+});
+  </script>
+
+</body>
+</html>
